@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Rödelheim",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Rödelheim tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; Rödelheim betreuen wir als Teil des nordwestlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Bei uns ist ein Wasserschaden aufgetreten. Was passiert zuerst?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in Rödelheim ab?",
+            "name": "Was gilt, wenn unser Haus in Alt-Rödelheim ein Kulturdenkmal ist?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir sehen uns zusätzlich alle offenen Schadensfälle an und führen sie zu Ende."
+              "text": "Bauliche Veränderungen an einem Kulturdenkmal, etwa an Fenstern, Fassade oder Dach, bedürfen nach dem Hessischen Denkmalschutzgesetz grundsätzlich einer Genehmigung der Denkmalschutzbehörde. Die Eigentümergemeinschaft sollte solche Maßnahmen deshalb frühzeitig mit dem Denkmalamt der Stadt Frankfurt abstimmen, bevor sie Aufträge vergibt. Ob ein Gebäude geschützt ist, lässt sich über das Denkmalverzeichnis klären."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ist Rödelheim gut an den öffentlichen Nahverkehr angebunden?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Am Bahnhof Rödelheim halten die S-Bahn-Linien S3, S4 und S5, zu Spitzenzeiten auch die Regionalbahn RB 15. Im Osten des Stadtteils fährt zusätzlich die U-Bahn-Linie U7."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Rödelheim</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,45 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Rödelheim im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Rödelheim ist ein Stadtteil im Frankfurter Westen an der Nidda mit historischem Ortskern, Mühlinsel und S-Bahn-Anschluss in Richtung Innenstadt und Taunus. Mehrere Wohnhäuser im Stadtteil sind als Kulturdenkmäler geschützt.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 7 (Mitte-West)</dd>
+            <dt>Lage</dt><dd>Rödelheim liegt im Westen Frankfurts an der Nidda, begrenzt im Westen von der A 5 und im Südwesten von der A 648; seit 1910 gehört es zur Stadt.</dd>
+            <dt>Nahverkehr</dt><dd>S-Bahn S3, S4 und S5 (Bahnhof Rödelheim, zu Spitzenzeiten zusätzlich RB 15); U7 im Osten des Stadtteils.</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Alt-Rödelheim: historischer Ortskern mit Bauten u. a. aus dem 18. Jahrhundert (z. B. Petrihaus, 1720, um 1820 umgebaut; Wohnhaus Assenheimer Straße 15)</li>
+            <li>Mühlinsel „Auf der Insel“ mit Wohnbebauung um 1830 (Wohnhaus Auf der Insel 16, Kulturdenkmal)</li>
+            <li>Bebauung vom Anfang des 20. Jahrhunderts, z. B. Mietshaus Röderichstraße 6 (1906, Kulturdenkmal)</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E34 „Rödelheim“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 17.05.1994 (gilt für den festgelegten Teilbereich)</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Rödelheim achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Einzelne Wohnhäuser im alten Ortskern und auf der Mühlinsel sind Kulturdenkmäler – Änderungen an Fassade, Fenstern oder Dach vorab mit der Denkmalbehörde klären.</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Lage an der Nidda: Gebäudeversicherung und Schutz vor Starkregen bzw. eindringendem Wasser bei der Instandhaltungsplanung mitdenken.</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Gemischter Altbaubestand (18. Jahrhundert bis frühes 20. Jahrhundert): realistische Erhaltungsrücklage und Bestandsaufnahme der Bausubstanz.</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-R%C3%B6delheim" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Rödelheim</a> · <a href="https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Frankfurt-R%C3%B6delheim" rel="noopener" target="_blank">de.wikipedia.org: Liste der Kulturdenkmäler in Frankfurt Rödelheim</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +319,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Kellerabdichtung und Feuchte dokumentieren, bevor ein Schaden eintritt.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Versicherungsschutz auf Deckungsumfang und Selbstbehalt prüfen, nicht nur auf Prämie.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Dach, Fassade, Stränge und Heizung mit Zeithorizont im Erhaltungsplan.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +367,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. Gebäude in wassernahen Lagen erzeugen erfahrungsgemäß mehr Schadens- und Versicherungsvorgänge als vergleichbare Häuser in anderen Lagen. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. Gebäude in wassernahen Lagen erzeugen erfahrungsgemäß mehr Schadens- und Versicherungsvorgänge als vergleichbare Häuser in anderen Lagen. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +385,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In Rödelheim hören wir häufig, dass Schäden schleppend gemeldet und Regulierungen nie zu Ende geführt wurden.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In Rödelheim hören wir häufig, dass Schäden schleppend gemeldet und Regulierungen nie zu Ende geführt wurden. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +400,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Zur laufenden Arbeit gehört die vollständige Abwicklung von Versicherungsfällen, von der Meldung bis zur Schlussabrechnung. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Zur laufenden Arbeit gehört die vollständige Abwicklung von Versicherungsfällen, von der Meldung bis zur Schlussabrechnung. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-hausen">WEG-Verwaltung in Hausen</a>,
             <a href="/weg-verwaltung-frankfurt-bockenheim">WEG-Verwaltung in Bockenheim</a> und
@@ -389,13 +425,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Rödelheim tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; Rödelheim betreuen wir als Teil des nordwestlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Bei uns ist ein Wasserschaden aufgetreten. Was passiert zuerst?</summary>
             <p>
               Zuerst wird die Ursache gestoppt und weiterer Schaden verhindert – diese Schadensminderung ist eine Pflicht der Gemeinschaft. Parallel melden wir den Schaden der Gebäudeversicherung und dokumentieren den Zustand. Erst danach wird über Umfang und Ausführung der Instandsetzung entschieden, nach Möglichkeit mit Freigabe des Versicherers. Diese Reihenfolge entscheidet darüber, was am Ende erstattet wird.
@@ -410,9 +439,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in Rödelheim ab?</summary>
+            <summary>Was gilt, wenn unser Haus in Alt-Rödelheim ein Kulturdenkmal ist?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir sehen uns zusätzlich alle offenen Schadensfälle an und führen sie zu Ende.
+              Bauliche Veränderungen an einem Kulturdenkmal, etwa an Fenstern, Fassade oder Dach, bedürfen nach dem Hessischen Denkmalschutzgesetz grundsätzlich einer Genehmigung der Denkmalschutzbehörde. Die Eigentümergemeinschaft sollte solche Maßnahmen deshalb frühzeitig mit dem Denkmalamt der Stadt Frankfurt abstimmen, bevor sie Aufträge vergibt. Ob ein Gebäude geschützt ist, lässt sich über das Denkmalverzeichnis klären.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Ist Rödelheim gut an den öffentlichen Nahverkehr angebunden?</summary>
+            <p>
+              Am Bahnhof Rödelheim halten die S-Bahn-Linien S3, S4 und S5, zu Spitzenzeiten auch die Regionalbahn RB 15. Im Osten des Stadtteils fährt zusätzlich die U-Bahn-Linie U7.
             </p>
           </details>
         </div>
@@ -446,13 +482,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +627,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +657,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +672,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

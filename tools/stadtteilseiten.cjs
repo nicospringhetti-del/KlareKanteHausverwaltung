@@ -27,6 +27,16 @@ const DATEN = [
   ...require("./daten-04-nordost.cjs"),
 ];
 
+/* Belegte Ortsprofile (Recherche mit Quellen), je slug. Fehlt ein Profil,
+   wird die Seite ohne Ortsprofil erzeugt. */
+const ORTSPROFILE = fs.existsSync(path.join(__dirname, "daten-ortsprofile.cjs"))
+  ? require("./daten-ortsprofile.cjs")
+  : [];
+for (const d of DATEN) {
+  const o = ORTSPROFILE.find((p) => p.slug === d.slug);
+  if (o) d.orte = o;
+}
+
 /* ---------------------------------------------------------------- Pruefung */
 const fehler = [];
 const gesehen = new Set();
@@ -121,7 +131,11 @@ let analytics = fs.readFileSync(analyticsPfad, "utf8");
 
 const basisPfade = ['/', '/404', '/datenschutz', '/impressum', '/support/', '/rueckruf',
   '/hausverwaltung-wechseln', '/mietverwaltung-frankfurt', '/verwaltungsbeirat-weg',
-  '/weg-jahresabrechnung', '/weg-verwaltung-kosten', '/weg-verwaltung-frankfurt'];
+  '/weg-jahresabrechnung', '/weg-verwaltung-kosten', '/weg-verwaltung-frankfurt',
+  '/hausverwaltung-nachfolge', '/ratgeber/', '/ratgeber/hausverwaltung-reagiert-nicht',
+  '/ratgeber/weg-verwalter-abberufen',
+  ...(fs.existsSync(path.join(__dirname, "daten-umland.cjs"))
+    ? require("./daten-umland.cjs").map((u) => `/${u.pfad}`) : [])];
 
 const alleP = [...basisPfade, ...alleSeitenPfade];
 
@@ -166,8 +180,13 @@ const neueEintraege = DATEN
 
 if (neueEintraege.length) {
   sitemap = sitemap.replace(/\r?\n?<\/urlset>\s*$/, "\r\n" + neueEintraege.join("\r\n") + "\r\n</urlset>\r\n");
-  if (!NUR_PRUEFEN) fs.writeFileSync(sitemapPfad, sitemap, "utf8");
 }
+/* lastmod der neu erzeugten Seiten auf heute setzen. */
+for (const d of DATEN) {
+  const re = new RegExp(`(/weg-verwaltung-frankfurt-${d.slug}</loc>\\s*<lastmod>)[^<]*(</lastmod>)`);
+  sitemap = sitemap.replace(re, `$1${heute}$2`);
+}
+if (!NUR_PRUEFEN) fs.writeFileSync(sitemapPfad, sitemap, "utf8");
 
 /* ------------------------------------------------------------------ Bericht */
 console.log(NUR_PRUEFEN ? "PRUEFLAUF – nichts geschrieben" : "geschrieben:");

@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Dornbusch",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Dornbusch tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; der Dornbusch ist von dort gut erreichbar. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Bis wann muss die Jahresabrechnung vorliegen?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG im Dornbusch ab?",
+            "name": "Gibt es im Dornbusch denkmalgeschützte Wohnhäuser?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir sehen uns die letzten Abrechnungen an und sagen offen, wenn Positionen nicht nachvollziehbar sind."
+              "text": "Ja, die Liste der Kulturdenkmäler nennt im Dornbusch unter anderem den Mietshausblock Am Dornbusch 18–20 (1912–14) und das Laubenganghaus Platenstraße 31–69 (1930/31). Für Veränderungen an Kulturdenkmälern ist nach dem Hessischen Denkmalschutzgesetz grundsätzlich eine Genehmigung erforderlich. Ob ein bestimmtes Gebäude betroffen ist, sollte im Einzelfall beim Denkmalamt geklärt werden."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was ist bei Gründerzeithäusern im Dichterviertel zu beachten?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ältere Mehrfamilienhäuser brauchen in der Regel eine sorgfältige Instandhaltungsplanung, etwa für Dach, Fassade, Leitungen und Treppenhäuser. Eine regelmäßige Begehung und eine ausreichende Erhaltungsrücklage helfen der Eigentümergemeinschaft, Maßnahmen rechtzeitig zu beschließen."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Dornbusch</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,46 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Dornbusch im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Dornbusch liegt nördlich der Frankfurter Innenstadt und ist über mehrere U-Bahn-Linien auf der Eschersheimer Landstraße angebunden. Der Wohnbestand reicht von Gründerzeitvierteln über die Wohnhausgruppe Raimundstraße der späten 1920er Jahre bis zur Albert-Schweitzer-Siedlung der 1950er Jahre.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 9 (Mitte-Nord)</dd>
+            <dt>Lage</dt><dd>Dornbusch liegt nördlich der Innenstadt zwischen Ginnheim, Eckenheim, Eschersheim, Westend und Nordend.</dd>
+            <dt>Nahverkehr</dt><dd>U-Bahn-Linien U1, U2, U3 und U8 auf der Eschersheimer Landstraße sowie U5 über Eckenheimer Landstraße und Marbachweg.</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Dichterviertel westlich der Eschersheimer Landstraße: Bebauung der Gründerzeit</li>
+            <li>Bertramsviertel südlich des Marbachwegs: Bebauung der Gründerzeit</li>
+            <li>Wohnhausgruppe Raimundstraße (u. a. Ernst May, Franz Roeckle, Bernhard Hermkes): 1926–1931, mit Laubenganghaus Platenstraße 31–69 (1930/31)</li>
+            <li>Albert-Schweitzer-Siedlung: 1950er Jahre</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E2 „Dornbusch-Siedlung – Änderung“: städtebauliche Eigenart und Milieuschutz (§ 172 Abs. 1 Nr. 1 und 2 BauGB), in Kraft seit 13.04.1999 (gilt für den festgelegten Teilbereich)</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Dornbusch achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Gründerzeitbestand im Dichter- und Bertramsviertel: Fassaden, Dächer und Leitungen alter Mehrfamilienhäuser vorausschauend instand halten.</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Einzelne Wohnbauten sind Kulturdenkmäler (z. B. Ledigenheim Platenstraße, Mietshausblock Am Dornbusch 18–20): Denkmalstatus vor Baumaßnahmen klären.</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Siedlungsbau der 1920er/30er und 1950er Jahre: energetische Modernisierung abgestimmt planen.</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Dornbusch" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Dornbusch</a> · <a href="https://de.wikipedia.org/wiki/Siedlung_Raimundstra%C3%9Fe" rel="noopener" target="_blank">de.wikipedia.org: Siedlung Raimundstraße</a> · <a href="https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Frankfurt-Dornbusch" rel="noopener" target="_blank">de.wikipedia.org: Liste der Kulturdenkmäler in Frankfurt Dornbusch</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +320,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Entwicklung der Erhaltungsrücklage über mehrere Jahre darstellen.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Jahresabrechnung nachvollziehbar gliedern – prüfbar auch ohne Vorkenntnisse.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Abweichungen gegenüber dem Vorjahr erklären, statt sie unkommentiert zu lassen.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +368,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. Eine sorgfältig aufbereitete Abrechnung ist Teil der laufenden Leistung und kein Zusatz, der gesondert berechnet wird. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. Eine sorgfältig aufbereitete Abrechnung ist Teil der laufenden Leistung und kein Zusatz, der gesondert berechnet wird. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +386,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. Im Dornbusch ist der häufigste Anlass, dass die Jahresabrechnung spät kommt und Rückfragen dazu unbeantwortet bleiben.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            Im Dornbusch ist der häufigste Anlass, dass die Jahresabrechnung spät kommt und Rückfragen dazu unbeantwortet bleiben. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +401,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Wirtschaftsplan, Buchhaltung und Jahresabrechnung erstellen wir so, dass sie ohne Vorkenntnisse prüfbar sind. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Wirtschaftsplan, Buchhaltung und Jahresabrechnung erstellen wir so, dass sie ohne Vorkenntnisse prüfbar sind. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-eschersheim">WEG-Verwaltung in Eschersheim</a>,
             <a href="/weg-verwaltung-frankfurt-ginnheim">WEG-Verwaltung in Ginnheim</a> und
@@ -389,13 +426,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Dornbusch tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; der Dornbusch ist von dort gut erreichbar. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Bis wann muss die Jahresabrechnung vorliegen?</summary>
             <p>
               Sie ist nach Ablauf des Wirtschaftsjahres zu erstellen und der Gemeinschaft zur Beschlussfassung vorzulegen. In der Praxis bedeutet das: so früh, dass die Eigentümer und der Beirat sie vor der Versammlung tatsächlich prüfen können. Wir legen die Unterlagen deshalb mit ausreichendem Vorlauf vor und nicht erst mit der Einladung.
@@ -410,9 +440,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG im Dornbusch ab?</summary>
+            <summary>Gibt es im Dornbusch denkmalgeschützte Wohnhäuser?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir sehen uns die letzten Abrechnungen an und sagen offen, wenn Positionen nicht nachvollziehbar sind.
+              Ja, die Liste der Kulturdenkmäler nennt im Dornbusch unter anderem den Mietshausblock Am Dornbusch 18–20 (1912–14) und das Laubenganghaus Platenstraße 31–69 (1930/31). Für Veränderungen an Kulturdenkmälern ist nach dem Hessischen Denkmalschutzgesetz grundsätzlich eine Genehmigung erforderlich. Ob ein bestimmtes Gebäude betroffen ist, sollte im Einzelfall beim Denkmalamt geklärt werden.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Was ist bei Gründerzeithäusern im Dichterviertel zu beachten?</summary>
+            <p>
+              Ältere Mehrfamilienhäuser brauchen in der Regel eine sorgfältige Instandhaltungsplanung, etwa für Dach, Fassade, Leitungen und Treppenhäuser. Eine regelmäßige Begehung und eine ausreichende Erhaltungsrücklage helfen der Eigentümergemeinschaft, Maßnahmen rechtzeitig zu beschließen.
             </p>
           </details>
         </div>
@@ -446,13 +483,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +628,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +658,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +673,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

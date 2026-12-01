@@ -1,0 +1,11 @@
+# GitHub Pages (Jekyll): interne Arbeitsdateien nicht veroeffentlichen.
+# Die Website selbst ist statisches HTML ohne Jekyll-Funktionen.
+exclude:
+  - README.md
+  - package.json
+  - package-lock.json
+  - node_modules
+  - tools
+  - tests
+  - docs
+  - serve.ps1

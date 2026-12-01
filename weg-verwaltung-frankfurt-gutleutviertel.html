@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Gutleutviertel",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter im Gutleutviertel tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; das Gutleutviertel und die Quartiere am Westhafen betreuen wir als Teil des innerstädtischen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Unser Haus ist von 2006. Brauchen wir überhaupt schon eine nennenswerte Rücklage?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG im Gutleutviertel ab?",
+            "name": "Welche Teile des Gutleutviertels stehen unter Milieuschutz?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Bei technisch ausgestatteten Anlagen prüfen wir zusätzlich, ob Wartungsverträge, Prüfprotokolle und Revisionsunterlagen vollständig übergeben werden."
+              "text": "Die Erhaltungssatzung Nr. 53 „Gutleutviertel“ umfasst mehrere Teilflächen südlich und südwestlich des Hauptbahnhofs. Dort bedürfen Rückbau, Änderung und Nutzungsänderung baulicher Anlagen einer Genehmigung. Die genaue Abgrenzung zeigt die Satzungskarte in planAS der Stadt Frankfurt."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was ist bei Wohnanlagen am Westhafen typisch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Die Gebäude am Westhafen entstanden überwiegend in den 2000er Jahren. Wichtige Themen sind die Wartung von Tiefgaragen, Aufzügen und Haustechnik sowie die regelmäßige Kontrolle von Fassaden und Abdichtungen."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Gutleutviertel</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,46 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Gutleutviertel im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Das Gutleutviertel verbindet ältere Wohnbebauung entlang der Gutleutstraße mit dem neuen Wohnquartier am Westhafen. Für Teile des älteren Bestands gilt seit 2018 eine Milieuschutzsatzung.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 1 (Innenstadt I)</dd>
+            <dt>Lage</dt><dd>Das Gutleutviertel liegt südlich der Gleise des Hauptbahnhofs am Main, zwischen Bahnhofsviertel im Osten, Gallus im Norden und Griesheim im Westen.</dd>
+            <dt>Nahverkehr</dt><dd>Straßenbahnlinien entlang der Gutleutstraße und am Hauptbahnhof; Buslinien; S-/U-Bahn am angrenzenden Hauptbahnhof</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Wohnbebauung seit dem Ende des 19. Jahrhunderts entlang der Gutleutstraße, im Umfeld von Gutleutkaserne (1877), Westhafen (1886) und Hauptbahnhof (1888)</li>
+            <li>Stadterneuerung bzw. Sanierung des Viertels ab 1984</li>
+            <li>Neubauquartier Westhafen mit Appartementhäusern und Marina, nach Beschluss von 1993 bis 2008 weitgehend fertiggestellt</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E40 „Gutleutviertel“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 04.04.2000 (gilt für den festgelegten Teilbereich)</li>
+            <li>Erhaltungssatzung E53 „Gutleutviertel“: Milieuschutz – Erhaltung der Zusammensetzung der Wohnbevölkerung (§ 172 Abs. 1 Nr. 2 BauGB), in Kraft seit 04.12.2018 (gilt für den festgelegten Teilbereich)</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Gutleutviertel achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Milieuschutz im Bestand rund um Gutleut- und Hafenstraße: Umbauten und Nutzungsänderungen sind genehmigungspflichtig</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Neubauten am Westhafen: Wassernähe, Tiefgaragen und technische Anlagen in Wartung und Rücklagenplanung berücksichtigen</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Ältere Bestände: Sanierung von Leitungen, Fenstern und Fassaden planen</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Gutleutviertel" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Gutleutviertel</a> · <a href="https://planas.frankfurt.de/infotool/getfile/E53_T-E53.pdf/T-E53.pdf" rel="noopener" target="_blank">planas.frankfurt.de: T E53</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +320,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Tiefgarage: Abdichtung, Entwässerung und Betonzustand regelmäßig prüfen lassen.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Wartungsverträge für Aufzug, Lüftung und Brandschutz auf Leistung und Preis prüfen.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Beim Altbestand: Dach, Fassade, Stränge und Heizung mit Zeithorizont benennen.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +368,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. Anlagen mit Tiefgarage, Aufzügen und gemeinschaftlicher Technik erzeugen mehr laufende Koordination als ein Wohnhaus ohne diese Bauteile. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. Anlagen mit Tiefgarage, Aufzügen und gemeinschaftlicher Technik erzeugen mehr laufende Koordination als ein Wohnhaus ohne diese Bauteile. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +386,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In den Hafenquartieren kommt häufig hinzu, dass Wartungsverträge seit der Erstbezugszeit unverändert laufen und niemand sie je geprüft hat.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In den Hafenquartieren kommt häufig hinzu, dass Wartungsverträge seit der Erstbezugszeit unverändert laufen und niemand sie je geprüft hat. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +401,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. In technisch anspruchsvollen Anlagen gehört die Verwaltung der Wartungsverträge und Prüffristen zur laufenden Arbeit dazu. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            In technisch anspruchsvollen Anlagen gehört die Verwaltung der Wartungsverträge und Prüffristen zur laufenden Arbeit dazu. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-gallus">WEG-Verwaltung im Gallus</a>,
             <a href="/weg-verwaltung-frankfurt-bahnhofsviertel">WEG-Verwaltung im Bahnhofsviertel</a> und
@@ -389,13 +426,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter im Gutleutviertel tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; das Gutleutviertel und die Quartiere am Westhafen betreuen wir als Teil des innerstädtischen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Unser Haus ist von 2006. Brauchen wir überhaupt schon eine nennenswerte Rücklage?</summary>
             <p>
               Ja, und zwar wegen der Technik. Aufzug, Lüftung, Pumpen, Brandmeldetechnik und die Abdichtung der Tiefgarage haben Lebensdauern von etwa fünfzehn bis dreißig Jahren. Bei einem Gebäude dieses Baujahrs laufen die ersten dieser Fristen jetzt ab. Wir benennen die absehbaren Austauschzeitpunkte mit Größenordnung, damit die Rücklage dazu passt, statt später eine Sonderumlage zu erzwingen.
@@ -410,9 +440,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG im Gutleutviertel ab?</summary>
+            <summary>Welche Teile des Gutleutviertels stehen unter Milieuschutz?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Bei technisch ausgestatteten Anlagen prüfen wir zusätzlich, ob Wartungsverträge, Prüfprotokolle und Revisionsunterlagen vollständig übergeben werden.
+              Die Erhaltungssatzung Nr. 53 „Gutleutviertel“ umfasst mehrere Teilflächen südlich und südwestlich des Hauptbahnhofs. Dort bedürfen Rückbau, Änderung und Nutzungsänderung baulicher Anlagen einer Genehmigung. Die genaue Abgrenzung zeigt die Satzungskarte in planAS der Stadt Frankfurt.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Was ist bei Wohnanlagen am Westhafen typisch?</summary>
+            <p>
+              Die Gebäude am Westhafen entstanden überwiegend in den 2000er Jahren. Wichtige Themen sind die Wartung von Tiefgaragen, Aufzügen und Haustechnik sowie die regelmäßige Kontrolle von Fassaden und Abdichtungen.
             </p>
           </details>
         </div>
@@ -446,13 +483,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +628,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +658,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +673,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

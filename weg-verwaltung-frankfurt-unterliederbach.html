@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Unterliederbach",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Unterliederbach tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; Unterliederbach betreuen wir als Teil des westlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Müssen wir unsere alte Heizung austauschen?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in Unterliederbach ab?",
+            "name": "Welche Besonderheiten gelten für Häuser in der Siedlung Heimchen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Steht eine große Maßnahme an, sehen wir uns zusätzlich an, welche Gutachten und Angebote bereits vorliegen."
+              "text": "Teile der Siedlung Heimchen sind als Gesamtanlage denkmalgeschützt. Änderungen am äußeren Erscheinungsbild können daher eine denkmalschutzrechtliche Genehmigung erfordern. Eigentümergemeinschaften sollten geplante Maßnahmen vorab mit der Denkmalbehörde klären."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Gilt in Unterliederbach eine Erhaltungssatzung?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Laut planAS ist die Erhaltungssatzung E11 „Unterliederbach“ zur Erhaltung der städtebaulichen Eigenart seit 2000 rechtsverbindlich. Im Geltungsbereich können bauliche Änderungen, Rückbau und Nutzungsänderungen genehmigungspflichtig sein. Die genaue Abgrenzung lässt sich über planAS oder beim Stadtplanungsamt prüfen."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Unterliederbach</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,47 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Unterliederbach im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Unterliederbach umfasst die denkmalgeschützte Arbeitersiedlung Heimchen, Wohnblocks der 1930er-Jahre, Nachkriegssiedlungen und die seit den 1990er-Jahren wachsende Parkstadt. Für Teile des Stadtteils gilt eine Erhaltungssatzung zur städtebaulichen Eigenart.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 6 (West)</dd>
+            <dt>Lage</dt><dd>Unterliederbach liegt im Nordwesten des Ortsbezirks West, geht im Südosten fließend in Höchst über und grenzt an Zeilsheim, Sossenheim sowie an Liederbach und Sulzbach im Main-Taunus-Kreis.</dd>
+            <dt>Nahverkehr</dt><dd>Station Unterliederbach an der Königsteiner Bahn (RB 12), keine S-Bahn-Station im Stadtteil; Buslinien u. a. M55, 50, 51, 58, 59 und X11; Anschluss an A 66 und B 8.</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Siedlung Heimchen – Arbeitersiedlung der Farbwerke Hoechst ab 1891; Gesamtanlage mit Bauten von 1912–1914 (u. a. Drossel-, Finken-, Nachtigallen-, Rotkehlchenweg)</li>
+            <li>Wohnblocks der Farbwerke an Liederbacher Straße und Karl-König-Weg – 1934–1936</li>
+            <li>Papageiensiedlung entlang der Autobahn – 1974 fertiggestellt, zugleich Lärmschutzbebauung</li>
+            <li>Parkstadt Unterliederbach nördlich des Silobads – ab den 1990er-Jahren, seit den 2010er-Jahren fortgesetzt</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E11 „Unterliederbach“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 28.11.2000 (gilt für den festgelegten Teilbereich)</li>
+            <li>Gesamtanlage Siedlung Heimchen (Arbeitersiedlung der Farbwerke Hoechst, 1912–1914)</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Unterliederbach achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Denkmalgerechte Instandhaltung in der Siedlung Heimchen</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Sanierungsbedarf bei Wohnanlagen der 1950er- bis 1970er-Jahre, etwa Fassade, Dach und Haustechnik</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Schallschutzaspekte bei Gebäuden entlang der Autobahn</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Unterliederbach" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Unterliederbach</a> · <a href="https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Frankfurt-Unterliederbach" rel="noopener" target="_blank">de.wikipedia.org: Liste der Kulturdenkmäler in Frankfurt Unterliederbach</a> · <a href="https://planas.frankfurt.de/wfs/erhaltungssatzungen?SERVICE=WFS&amp;VERSION=1.1.0&amp;REQUEST=GetFeature&amp;TYPENAME=e-rv" rel="noopener" target="_blank">planas.frankfurt.de: erhaltungssatzungen</a> · <a href="https://planas.frankfurt.de/?t=bau_planungsrecht&amp;l=e_rv&amp;hc=true&amp;c=466495.64,5550986.84&amp;e=466228,5550775,466763,5551199" rel="noopener" target="_blank">planas.frankfurt.de</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +321,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Fenster, Dämmung, Heizung und Balkone als Gesamtplan betrachten, nicht einzeln.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Betonbauteile und Balkone regelmäßig prüfen lassen – Schäden entwickeln sich langsam.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Fördermöglichkeiten vor der Beschlussfassung klären, nicht danach.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +369,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. In Phasen großer Modernisierungen steigt der Aufwand vorübergehend deutlich – das besprechen wir offen, statt es später nachzufordern. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. In Phasen großer Modernisierungen steigt der Aufwand vorübergehend deutlich – das besprechen wir offen, statt es später nachzufordern. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +387,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In Siedlungen dieses Baujahrs kommt häufig hinzu, dass notwendige Maßnahmen seit Jahren vertagt werden, weil niemand eine entscheidungsreife Grundlage vorlegt.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In Siedlungen dieses Baujahrs kommt häufig hinzu, dass notwendige Maßnahmen seit Jahren vertagt werden, weil niemand eine entscheidungsreife Grundlage vorlegt. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +402,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Bei Gemeinschaften vor großen Maßnahmen gehört die Vorbereitung entscheidungsreifer Varianten zur wichtigsten Arbeit. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Bei Gemeinschaften vor großen Maßnahmen gehört die Vorbereitung entscheidungsreifer Varianten zur wichtigsten Arbeit. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-hoechst">WEG-Verwaltung in Höchst</a>,
             <a href="/weg-verwaltung-frankfurt-sossenheim">WEG-Verwaltung in Sossenheim</a> und
@@ -389,13 +427,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Unterliederbach tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; Unterliederbach betreuen wir als Teil des westlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Müssen wir unsere alte Heizung austauschen?</summary>
             <p>
               Ob und wann ein Austausch verpflichtend ist, hängt von Anlagentyp, Alter und Betriebsweise ab und ist im Einzelfall zu prüfen. Unabhängig davon gilt: Eine Anlage aus den Siebzigerjahren ist technisch am Ende ihrer Nutzungsdauer. Sinnvoll ist, die Gebäudehülle vorher zu betrachten, weil eine neue Anlage sonst zu groß ausgelegt wird. Wir lassen die Situation fachlich bewerten und legen der Gemeinschaft Varianten mit Kosten vor.
@@ -410,9 +441,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in Unterliederbach ab?</summary>
+            <summary>Welche Besonderheiten gelten für Häuser in der Siedlung Heimchen?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Steht eine große Maßnahme an, sehen wir uns zusätzlich an, welche Gutachten und Angebote bereits vorliegen.
+              Teile der Siedlung Heimchen sind als Gesamtanlage denkmalgeschützt. Änderungen am äußeren Erscheinungsbild können daher eine denkmalschutzrechtliche Genehmigung erfordern. Eigentümergemeinschaften sollten geplante Maßnahmen vorab mit der Denkmalbehörde klären.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Gilt in Unterliederbach eine Erhaltungssatzung?</summary>
+            <p>
+              Laut planAS ist die Erhaltungssatzung E11 „Unterliederbach“ zur Erhaltung der städtebaulichen Eigenart seit 2000 rechtsverbindlich. Im Geltungsbereich können bauliche Änderungen, Rückbau und Nutzungsänderungen genehmigungspflichtig sein. Die genaue Abgrenzung lässt sich über planAS oder beim Stadtplanungsamt prüfen.
             </p>
           </details>
         </div>
@@ -446,13 +484,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +629,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +659,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +674,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

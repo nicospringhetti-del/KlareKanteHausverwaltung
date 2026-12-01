@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Nieder-Erlenbach",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Nieder-Erlenbach tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; Nieder-Erlenbach betreuen wir als nördlichsten Frankfurter Stadtteil. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Wo bekomme ich unsere Teilungserklärung her?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in Nieder-Erlenbach ab?",
+            "name": "Gilt in Nieder-Erlenbach eine Erhaltungssatzung?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir beginnen mit der Auswertung der Teilungserklärung, weil davon alles Weitere abhängt."
+              "text": "Ja, seit 1998 gilt die Erhaltungssatzung E26 „Nieder-Erlenbach“ zur Erhaltung der städtebaulichen Eigenart. In ihrem Geltungsbereich sind Rückbau, Änderung, Nutzungsänderung und Errichtung baulicher Anlagen grundsätzlich genehmigungspflichtig. Ob ein Grundstück betroffen ist, lässt sich im Planungsauskunftssystem planAS prüfen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie ist Nieder-Erlenbach an Bahn und Bus angebunden?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nieder-Erlenbach wird von mehreren Buslinien bedient. Die U-Bahn-Linie U2 ist über Nieder-Eschbach, die S-Bahn-Linie S6 über Berkersheim erreichbar."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Nieder-Erlenbach</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,42 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Nieder-Erlenbach im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Nieder-Erlenbach ist der nördlichste Stadtteil Frankfurts mit dörflich geprägtem Ortsbereich rund um Alt-Erlenbach. Für den Ort gilt seit 1998 eine Erhaltungssatzung zum Schutz der städtebaulichen Eigenart.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 13 (Nieder-Erlenbach)</dd>
+            <dt>Lage</dt><dd>Nieder-Erlenbach ist der nördlichste Stadtteil Frankfurts und grenzt an Nieder-Eschbach, Harheim, Bad Vilbel und Karben; seit 1972 gehört es zu Frankfurt.</dd>
+            <dt>Nahverkehr</dt><dd>Buslinien (u. a. 25 und 29); U2 über Nieder-Eschbach und S6 über Berkersheim erreichbar.</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Historischer Ortsbereich an der Straße Alt-Erlenbach mit Altem Rathaus, evangelischer Kirche und Lersner'schem Schloss</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E26 „Nieder-Erlenbach“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 20.01.1998 (gilt für den festgelegten Teilbereich)</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Nieder-Erlenbach achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Genehmigungspflicht für Rückbau, Änderung und Errichtung baulicher Anlagen im Geltungsbereich der Erhaltungssatzung E26</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Instandhaltung älterer, ortsbildprägender Bausubstanz im historischen Ortsbereich</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Nieder-Erlenbach" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Nieder Erlenbach</a> · <a href="https://planas.frankfurt.de/wfs/erhaltungssatzungen" rel="noopener" target="_blank">planas.frankfurt.de: erhaltungssatzungen</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +316,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Abweichungen zwischen Plan und tatsächlicher Nutzung benennen.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Zuordnung von Nebengebäuden, Hof, Zufahrt und Dachboden eindeutig festhalten.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Bei altem Bestand: Dach, Fassade, Stränge und Feuchte mit Zeithorizont planen.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +364,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. Bei Gemeinschaften mit unklarer oder veralteter Teilungserklärung fällt zu Beginn zusätzlicher Prüfaufwand an, den wir gesondert ausweisen. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. Bei Gemeinschaften mit unklarer oder veralteter Teilungserklärung fällt zu Beginn zusätzlicher Prüfaufwand an, den wir gesondert ausweisen. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +382,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In Nieder-Erlenbach ist ein häufiger Anlass, dass niemand mehr weiß, welche Flächen eigentlich wem zustehen.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In Nieder-Erlenbach ist ein häufiger Anlass, dass niemand mehr weiß, welche Flächen eigentlich wem zustehen. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +397,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Die Auswertung der Teilungserklärung und eine verständliche Zusammenfassung für alle Eigentümer gehören zum Beginn jeder Zusammenarbeit. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Die Auswertung der Teilungserklärung und eine verständliche Zusammenfassung für alle Eigentümer gehören zum Beginn jeder Zusammenarbeit. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-harheim">WEG-Verwaltung in Harheim</a>,
             <a href="/weg-verwaltung-frankfurt-nieder-eschbach">WEG-Verwaltung in Nieder-Eschbach</a> und
@@ -389,13 +422,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Nieder-Erlenbach tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; Nieder-Erlenbach betreuen wir als nördlichsten Frankfurter Stadtteil. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Wo bekomme ich unsere Teilungserklärung her?</summary>
             <p>
               Sie ist beim Grundbuchamt hinterlegt und liegt in der Regel auch den Eigentümern aus dem Kaufvertrag vor. Fehlt sie, lässt sie sich über das Grundbuchamt beschaffen. Wir übernehmen das bei einer Übernahme und werten das Dokument samt Aufteilungsplan aus.
@@ -410,9 +436,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in Nieder-Erlenbach ab?</summary>
+            <summary>Gilt in Nieder-Erlenbach eine Erhaltungssatzung?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir beginnen mit der Auswertung der Teilungserklärung, weil davon alles Weitere abhängt.
+              Ja, seit 1998 gilt die Erhaltungssatzung E26 „Nieder-Erlenbach“ zur Erhaltung der städtebaulichen Eigenart. In ihrem Geltungsbereich sind Rückbau, Änderung, Nutzungsänderung und Errichtung baulicher Anlagen grundsätzlich genehmigungspflichtig. Ob ein Grundstück betroffen ist, lässt sich im Planungsauskunftssystem planAS prüfen.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Wie ist Nieder-Erlenbach an Bahn und Bus angebunden?</summary>
+            <p>
+              Nieder-Erlenbach wird von mehreren Buslinien bedient. Die U-Bahn-Linie U2 ist über Nieder-Eschbach, die S-Bahn-Linie S6 über Berkersheim erreichbar.
             </p>
           </details>
         </div>
@@ -446,13 +479,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +624,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +654,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +669,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

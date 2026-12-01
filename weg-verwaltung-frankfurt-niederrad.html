@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Niederrad",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Niederrad tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; Niederrad ist über den Main gut erreichbar. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Unsere Anlage hat über sechzig Einheiten. Ist das für Sie zu groß?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in Niederrad ab?",
+            "name": "Was gilt für Eigentümer in der Siedlung Bruchfeldstraße?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Bei großen Anlagen sehen wir uns zusätzlich an, welche Beschlüsse offen sind und welche Dienstleisterverträge laufen."
+              "text": "Die 1927 errichtete Siedlung Bruchfeldstraße steht unter Denkmalschutz. Veränderungen am äußeren Erscheinungsbild wie neue Fenster, Dämmung oder Dacharbeiten bedürfen in der Regel einer denkmalrechtlichen Genehmigung. Eine frühzeitige Abstimmung mit der Denkmalbehörde ist empfehlenswert."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Welche Themen sind in größeren Wohnsiedlungen in Niederrad wichtig?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Siedlungen wie der Mainfeld- oder Adolf-Miersch-Siedlung stehen häufig energetische Modernisierung, Aufzüge und die Erneuerung der Haustechnik an. Eine mehrjährige Instandhaltungsplanung hilft, diese Maßnahmen wirtschaftlich zu bündeln."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Niederrad</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,47 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Niederrad im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Niederrad verbindet einen alten Ortskern mit der denkmalgeschützten Ernst-May-Siedlung Bruchfeldstraße, Siedlungen der Nachkriegszeit und dem Lyoner Quartier. Der Stadtteil ist überwiegend Wohngebiet und über S-Bahn und Straßenbahn gut angebunden.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 5 (Süd)</dd>
+            <dt>Lage</dt><dd>Niederrad liegt südlich des Mains gegenüber dem Gutleutviertel, zwischen Sachsenhausen im Osten und Süden und Schwanheim im Westen; im Süden grenzt der Stadtwald an.</dd>
+            <dt>Nahverkehr</dt><dd>S-Bahn S7, S8, S9 (Bahnhof Niederrad); Straßenbahn 12, 15, 19, 20, 21</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Alter Ortskern des 1900 eingemeindeten ehemaligen „Wäscherdorfs“</li>
+            <li>Siedlung Bruchfeldstraße („Zickzackhausen“), 1927 unter Ernst May im Rahmen des „Neuen Frankfurt“ errichtet</li>
+            <li>Adolf-Miersch-Siedlung und Mainfeld-Siedlung</li>
+            <li>Lyoner Quartier (frühere Bürostadt Niederrad, ab 1963) sowie Wohnungsbau auf dem früheren Lacroix-Gelände</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E13 „Niederrad“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 09.01.2001 (gilt für den festgelegten Teilbereich)</li>
+            <li>Siedlung Bruchfeldstraße („Zickzackhausen“) als Kulturdenkmal</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Niederrad achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Denkmalgeschützte Siedlung Bruchfeldstraße: Veränderungen an Fassaden, Fenstern und Dächern denkmalrechtlich abstimmen</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Großsiedlungen der Nachkriegszeit: energetische Sanierung, Aufzüge und Gebäudetechnik</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Neuere Wohnanlagen im Lyoner Quartier: Tiefgaragen, Haustechnik und Gewährleistung</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Niederrad" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Niederrad</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +321,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Bei denkmalgeschützten Siedlungen: Genehmigungsfragen vor dem Beschluss klären.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Außenanlagen, Wege und Bäume mit festem Turnus und benanntem Dienstleister.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Umgebaute Gebäude: Abnahme, Mängelliste und Gewährleistungsfristen lückenlos führen.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +369,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. Bei großen Anlagen sinkt der Betrag je Einheit, der Koordinationsaufwand für Außenanlagen, Technik und Versammlung steigt dagegen deutlich. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. Bei großen Anlagen sinkt der Betrag je Einheit, der Koordinationsaufwand für Außenanlagen, Technik und Versammlung steigt dagegen deutlich. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +387,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In großen Gemeinschaften kommt oft hinzu, dass Beschlüsse gefasst, aber über Jahre nicht umgesetzt wurden.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In großen Gemeinschaften kommt oft hinzu, dass Beschlüsse gefasst, aber über Jahre nicht umgesetzt wurden. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +402,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Bei großen Anlagen zählt daneben die Organisation: Außenanlagen, Heizzentrale, Dienstleister und eine Versammlung, die zu Entscheidungen führt. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Bei großen Anlagen zählt daneben die Organisation: Außenanlagen, Heizzentrale, Dienstleister und eine Versammlung, die zu Entscheidungen führt. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-sachsenhausen">WEG-Verwaltung in Sachsenhausen</a>,
             <a href="/weg-verwaltung-frankfurt-schwanheim">WEG-Verwaltung in Schwanheim</a> und
@@ -389,13 +427,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Niederrad tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; Niederrad ist über den Main gut erreichbar. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Unsere Anlage hat über sechzig Einheiten. Ist das für Sie zu groß?</summary>
             <p>
               Nein. Größere Gemeinschaften sind für uns ausdrücklich interessant, weil sich die Arbeit dort gut strukturieren lässt. Entscheidend ist die Vorbereitung: Beschlussvorlagen mit Angeboten und Kosten je Einheit, ein klarer Erhaltungsplan und eine Versammlung, die zu Entscheidungen führt statt zu Vertagungen.
@@ -410,9 +441,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in Niederrad ab?</summary>
+            <summary>Was gilt für Eigentümer in der Siedlung Bruchfeldstraße?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Bei großen Anlagen sehen wir uns zusätzlich an, welche Beschlüsse offen sind und welche Dienstleisterverträge laufen.
+              Die 1927 errichtete Siedlung Bruchfeldstraße steht unter Denkmalschutz. Veränderungen am äußeren Erscheinungsbild wie neue Fenster, Dämmung oder Dacharbeiten bedürfen in der Regel einer denkmalrechtlichen Genehmigung. Eine frühzeitige Abstimmung mit der Denkmalbehörde ist empfehlenswert.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Welche Themen sind in größeren Wohnsiedlungen in Niederrad wichtig?</summary>
+            <p>
+              In Siedlungen wie der Mainfeld- oder Adolf-Miersch-Siedlung stehen häufig energetische Modernisierung, Aufzüge und die Erneuerung der Haustechnik an. Eine mehrjährige Instandhaltungsplanung hilft, diese Maßnahmen wirtschaftlich zu bündeln.
             </p>
           </details>
         </div>
@@ -446,13 +484,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +629,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +659,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +674,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

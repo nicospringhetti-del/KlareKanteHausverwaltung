@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Zeilsheim",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Zeilsheim tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; Zeilsheim betreuen wir als Teil des westlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Der Garten vor unserer Wohnung gehört uns doch, oder?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in Zeilsheim ab?",
+            "name": "Können wir in der Kolonie Zeilsheim Fenster oder Fassaden einfach erneuern?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Bei Anlagen mit Freiflächen prüfen wir zusätzlich, ob Sondernutzungsrechte und Pflegeverträge dokumentiert sind."
+              "text": "Die Kolonie ist als Gesamtanlage denkmalgeschützt. Maßnahmen, die das Erscheinungsbild verändern, können deshalb einer denkmalschutzrechtlichen Genehmigung bedürfen. Es ist ratsam, die Abstimmung mit der Denkmalbehörde vor dem Beschluss der Eigentümergemeinschaft einzuholen und das Ergebnis in die Beschlussvorlage aufzunehmen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Welche Erhaltungssatzung gilt in Zeilsheim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Laut planAS gilt die Erhaltungssatzung E16 „Zeilsheim“ zur Erhaltung der städtebaulichen Eigenart, rechtsverbindlich seit 1993. Im Geltungsbereich können Rückbau, Änderung, Nutzungsänderung und Neubau baulicher Anlagen einer Genehmigung bedürfen. Ob ein Grundstück betroffen ist, sollte im Einzelfall geprüft werden."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Zeilsheim</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,46 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Zeilsheim im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Zeilsheim ist bekannt für die Kolonie, eine Arbeitersiedlung der Farbwerke Höchst im Gartenstadtstil, die als Gesamtanlage unter Denkmalschutz steht. Daneben prägen Siedlungen der 1930er- und 1950er-Jahre den Wohnbestand.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 6 (West)</dd>
+            <dt>Lage</dt><dd>Zeilsheim liegt am westlichen Stadtrand zwischen Unterliederbach, Höchst und Sindlingen; die A 66 bildet die nördliche und westliche Grenze zu Kriftel, Hofheim und Liederbach.</dd>
+            <dt>Nahverkehr</dt><dd>S-Bahn S2 am Bahnhof Frankfurt-Zeilsheim (seit 2007); Buslinien 53, X53, M55 und 57.</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Kolonie (Neu-Zeilsheim) – ab 1899 von den Farbwerken Höchst als Arbeitersiedlung im Gartenstadtstil errichtet, Bauzeit laut Denkmalliste 1900–1925</li>
+            <li>Steinrutsch am Welschgraben – in den 1930er-Jahren entstanden, heute überwiegend Einfamilienhäuser</li>
+            <li>Friedenau – um 1950 erbaut, Hochhaus um 1969</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E16 „Zeilsheim“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 27.04.1993 (gilt für den festgelegten Teilbereich)</li>
+            <li>Gesamtanlage Kolonie Zeilsheim (u. a. Braunschweiger, Coburger, Dessauer, Eisenacher, Erfurter, Frankenthaler, Jenaer Weg, Neu-Zeilsheim, Pfaffenwiese, West-Höchster Straße; 1900–1925)</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Zeilsheim achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Erhalt des einheitlichen Erscheinungsbilds der Klinkerbauten in der denkmalgeschützten Kolonie</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Sanierungs- und Energiemaßnahmen im Rahmen von Denkmalschutz und Erhaltungssatzung</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Instandhaltung von Wohnhochhaus und Nachkriegsbauten in Friedenau</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Zeilsheim" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Zeilsheim</a> · <a href="https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Frankfurt-Zeilsheim" rel="noopener" target="_blank">de.wikipedia.org: Liste der Kulturdenkmäler in Frankfurt Zeilsheim</a> · <a href="https://planas.frankfurt.de/wfs/erhaltungssatzungen?SERVICE=WFS&amp;VERSION=1.1.0&amp;REQUEST=GetFeature&amp;TYPENAME=e-rv" rel="noopener" target="_blank">planas.frankfurt.de: erhaltungssatzungen</a> · <a href="https://planas.frankfurt.de/?t=bau_planungsrecht&amp;l=e_rv&amp;hc=true&amp;c=463730.05,5549362.75&amp;e=463455,5549134,464005,5549591" rel="noopener" target="_blank">planas.frankfurt.de</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +320,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Pflegepflicht und Kostentragung für Freiflächen eindeutig zuordnen.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Verkehrssicherungspflicht bei Bäumen: regelmäßige Kontrolle dokumentieren.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Dach, Fassade, Fenster und Heizung mit Zeithorizont im Erhaltungsplan.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +368,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. Anlagen mit größeren Freiflächen erzeugen laufende Pflege- und Kontrollaufgaben, die in einem reinen Geschosswohnbau nicht anfallen. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. Anlagen mit größeren Freiflächen erzeugen laufende Pflege- und Kontrollaufgaben, die in einem reinen Geschosswohnbau nicht anfallen. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +386,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In Zeilsheim kommt häufig hinzu, dass seit Jahren nach Gewohnheit abgerechnet wird und niemand mehr weiß, was in der Teilungserklärung tatsächlich steht.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In Zeilsheim kommt häufig hinzu, dass seit Jahren nach Gewohnheit abgerechnet wird und niemand mehr weiß, was in der Teilungserklärung tatsächlich steht. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +401,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Bei Anlagen mit Gärten und Sondernutzungsrechten gehört die saubere Zuordnung von Nutzung, Pflege und Kosten zur laufenden Arbeit. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Bei Anlagen mit Gärten und Sondernutzungsrechten gehört die saubere Zuordnung von Nutzung, Pflege und Kosten zur laufenden Arbeit. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-sindlingen">WEG-Verwaltung in Sindlingen</a>,
             <a href="/weg-verwaltung-frankfurt-unterliederbach">WEG-Verwaltung in Unterliederbach</a> und
@@ -389,13 +426,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Zeilsheim tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; Zeilsheim betreuen wir als Teil des westlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Der Garten vor unserer Wohnung gehört uns doch, oder?</summary>
             <p>
               Nutzen dürfen Sie ihn, wenn Ihnen ein Sondernutzungsrecht zusteht – gehören tut die Fläche aber in aller Regel weiterhin der Gemeinschaft. Diese Unterscheidung ist wichtig: Sie bestimmt, was Sie dort verändern dürfen, wer die Pflege übernimmt und wer größere Maßnahmen bezahlt. Maßgeblich ist die Teilungserklärung; wir stellen den Inhalt für alle nachvollziehbar zusammen.
@@ -410,9 +440,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in Zeilsheim ab?</summary>
+            <summary>Können wir in der Kolonie Zeilsheim Fenster oder Fassaden einfach erneuern?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Bei Anlagen mit Freiflächen prüfen wir zusätzlich, ob Sondernutzungsrechte und Pflegeverträge dokumentiert sind.
+              Die Kolonie ist als Gesamtanlage denkmalgeschützt. Maßnahmen, die das Erscheinungsbild verändern, können deshalb einer denkmalschutzrechtlichen Genehmigung bedürfen. Es ist ratsam, die Abstimmung mit der Denkmalbehörde vor dem Beschluss der Eigentümergemeinschaft einzuholen und das Ergebnis in die Beschlussvorlage aufzunehmen.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Welche Erhaltungssatzung gilt in Zeilsheim?</summary>
+            <p>
+              Laut planAS gilt die Erhaltungssatzung E16 „Zeilsheim“ zur Erhaltung der städtebaulichen Eigenart, rechtsverbindlich seit 1993. Im Geltungsbereich können Rückbau, Änderung, Nutzungsänderung und Neubau baulicher Anlagen einer Genehmigung bedürfen. Ob ein Grundstück betroffen ist, sollte im Einzelfall geprüft werden.
             </p>
           </details>
         </div>
@@ -446,13 +483,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +628,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +658,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +673,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

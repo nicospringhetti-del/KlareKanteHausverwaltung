@@ -62,15 +62,96 @@ function cards(list) {
 
 function nachbarLinks(nachbarn) {
   const parts = nachbarn.map(
-    (n) => `<a href="/weg-verwaltung-frankfurt-${n.slug}">WEG-Verwaltung ${n.label}</a>`
+    (n) => `<a href="/${n.pfad || `weg-verwaltung-frankfurt-${n.slug}`}">WEG-Verwaltung ${n.label}</a>`
   );
   return parts.slice(0, -1).join(",\n            ") + " und\n            " + parts[parts.length - 1];
 }
 
+/* Sichtbarer Brotkrumenpfad (passt zur BreadcrumbList im JSON-LD). */
+function breadcrumbHtml(ort, umland) {
+  const mitte = umland
+    ? ""
+    : `
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>`;
+  return `    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>${mitte}
+      <span aria-current="page">${ort}</span>
+    </nav>`;
+}
+
+/* Ortsprofil aus tools/daten-ortsprofile.cjs – nur belegte Angaben, Quellen sichtbar. */
+function ortsprofilHtml(ort, o) {
+  if (!o) return "";
+  const li = (arr) => arr.map((t) => `            <li>${t}</li>`).join("\n");
+  const quellen = (o.quellen || [])
+    .map((u) => {
+      let host = u;
+      try {
+        const x = new URL(u);
+        host = x.hostname.replace(/^www\./, "");
+        const seg = decodeURIComponent(x.pathname.split("/").filter(Boolean).pop() || "")
+          .replace(/\.(html?|php|pdf)$/i, "").replace(/[_-]+/g, " ").trim();
+        if (seg && seg.length <= 60 && !/^\d+$/.test(seg)) host += ": " + seg;
+      } catch (e) { /* bleibt */ }
+      return `<a href="${encodeURI(decodeURI(u)).replace(/&/g, "&amp;")}" rel="noopener" target="_blank">${host.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</a>`;
+    })
+    .filter((v, i, a) => a.indexOf(v) === i)
+    .join(" · ");
+  const schutz = (o.schutz && o.schutz.length)
+    ? `
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+${li(o.schutz)}
+          </ul>`
+    : "";
+  return `
+    <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">${ort} im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> ${o.kurzGesagt}</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            ${o.kreis ? `<dt>Kreis</dt><dd>${o.kreis}</dd>` : `<dt>Ortsbezirk</dt><dd>${o.ortsbezirk}</dd>`}
+            <dt>Lage</dt><dd>${o.lage}</dd>${o.stadtteile && o.stadtteile.length ? `
+            <dt>Stadtteile</dt><dd>${o.stadtteile.join(", ")}</dd>` : ""}
+            <dt>Nahverkehr</dt><dd>${o.oepnv}</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+${li(o.wohnbestand)}
+          </ul>${schutz}
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in ${ort} achten sollten</h3>
+        <ul class="advantage-list">
+${o.weg_themen.map((t) => `          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>${t}</li>`).join("\n")}
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: ${quellen}. Stand: ${o.stand}.</p>
+      </div>
+    </section>
+`;
+}
+
 function render(d) {
-  const url = `${BASE}/weg-verwaltung-frankfurt-${d.slug}`;
-  const titel = `WEG-Verwaltung Frankfurt-${d.ort} | Klare Kante`;
-  const h1Ort = d.h1Ort || `Frankfurt-${d.ort}`;
+  /* Mit Ortsprofil: die beiden formelhaften FAQ (Taetigkeit, Wechselablauf – erste und
+     letzte) durch zwei ortsspezifische Fragen ersetzen. */
+  if (!d.umland && d.orte && Array.isArray(d.orte.faqNeu) && d.orte.faqNeu.length >= 2) {
+    d = { ...d, faq: [d.faq[1], d.faq[2], ...d.orte.faqNeu.slice(0, 2)] };
+  }
+  /* Umlandseiten (d.umland) nutzen dieselbe Vorlage mit eigenem Pfad und ohne Frankfurt-Bezug. */
+  const ortVoll = d.ortVoll || `Frankfurt-${d.ort}`;
+  const pfad = d.pfad || `weg-verwaltung-frankfurt-${d.slug}`;
+  const stadt = d.stadt || "Frankfurt am Main";
+  const url = `${BASE}/${pfad}`;
+  const titel = `WEG-Verwaltung ${ortVoll} | Klare Kante`;
+  const h1Ort = d.h1Ort || `${ortVoll}`;
 
   return `<!DOCTYPE html>
 <html lang="de">
@@ -80,7 +161,7 @@ function render(d) {
 
   <!-- ====================================================================
        SEO / META  ·  Stadtteilseite ${d.ort}
-       Rollenverteilung: Diese Seite traegt „WEG-Verwaltung Frankfurt-${d.ort}“,
+       Rollenverteilung: Diese Seite traegt „WEG-Verwaltung ${ortVoll}“,
        „WEG-Verwalter ${d.ort}“ und „Hausverwaltung ${d.ort}“.
        Die fachliche Tiefe liegt auf /weg-verwaltung-frankfurt, die breiten
        Ortsbegriffe auf der Startseite. Inhaltlicher Eigenwert dieser Seite:
@@ -101,7 +182,7 @@ function render(d) {
   <meta property="og:image" content="${BASE}/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Klare Kante Hausverwaltung – WEG-Verwaltung Frankfurt-${d.ort}" />
+  <meta property="og:image:alt" content="Klare Kante Hausverwaltung – WEG-Verwaltung ${ortVoll}" />
   <meta property="og:url" content="${url}" />
   <meta property="og:site_name" content="Klare Kante Hausverwaltung" />
   <meta property="og:type" content="website" />
@@ -112,7 +193,7 @@ function render(d) {
   <meta name="twitter:title" content="${titel}" />
   <meta name="twitter:description" content="${d.metaDesc}" />
   <meta name="twitter:image" content="${BASE}/og-image.png" />
-  <meta name="twitter:image:alt" content="Klare Kante Hausverwaltung – WEG-Verwaltung Frankfurt-${d.ort}" />
+  <meta name="twitter:image:alt" content="Klare Kante Hausverwaltung – WEG-Verwaltung ${ortVoll}" />
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -144,15 +225,15 @@ function render(d) {
             "name": "Startseite",
             "item": "${BASE}/"
           },
-          {
+${d.umland ? "" : `          {
             "@type": "ListItem",
             "position": 2,
             "name": "WEG-Verwaltung Frankfurt",
             "item": "${BASE}/weg-verwaltung-frankfurt"
           },
-          {
+`}          {
             "@type": "ListItem",
-            "position": 3,
+            "position": ${d.umland ? 2 : 3},
             "name": "${d.ort}",
             "item": "${url}"
           }
@@ -161,20 +242,24 @@ function render(d) {
       {
         "@type": "Service",
         "@id": "${url}#service",
-        "name": "WEG-Verwaltung Frankfurt-${d.ort}",
+        "name": "WEG-Verwaltung ${ortVoll}",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "${BASE}/#business"
+          "@type": "LocalBusiness",
+          "@id": "${BASE}/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
-          "name": "Frankfurt-${d.ort}",
+${d.umland ? `          "@type": "City",
+          "name": "${stadt}"
+        },` : `          "name": "${ortVoll}",
           "containedInPlace": {
             "@type": "City",
-            "name": "Frankfurt am Main"
+            "name": "${stadt}"
           }
-        },
-        "description": "WEG-Verwaltung für Wohnungseigentümergemeinschaften in Frankfurt-${d.ort} – mit festem Ansprechpartner, klaren Abläufen und digitalem Eigentümerportal."
+        },`}
+        "description": "WEG-Verwaltung für Wohnungseigentümergemeinschaften in ${ortVoll} – mit festem Ansprechpartner, klaren Abläufen und digitalem Eigentümerportal."
       },
       {
         "@type": [
@@ -256,13 +341,15 @@ ${faqJson(d.faq, 10)}
 
   <main id="main" tabindex="-1">
 
+${breadcrumbHtml(d.ort, d.umland)}
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
     <section class="hero" id="start">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="section-kicker reveal" data-delay="1">WEG-Verwaltung · Frankfurt-${d.ort}</p>
+          <p class="section-kicker reveal" data-delay="1">WEG-Verwaltung · ${ortVoll}</p>
           <h1 class="hero-title hero-title-long reveal" data-delay="1">
             WEG-Verwaltung<br />in ${h1Ort}.
           </h1>
@@ -293,7 +380,7 @@ ${faqJson(d.faq, 10)}
         </div>
       </div>
     </section>
-
+${ortsprofilHtml(d.ort, d.orte)}${d.umland ? "" : `
     <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
@@ -311,7 +398,7 @@ ${faqJson(d.faq, 10)}
         </div>
 
         <ul class="advantage-list">
-${bullets(d.s1Bullets)}
+${bullets(d.s1Bullets.filter((b) => !/^Wir koordinieren geeignete Fachbetriebe/.test(b)))}
         </ul>
       </div>
     </section>
@@ -333,7 +420,7 @@ ${bullets(d.s1Bullets)}
 ${cards(d.s2Cards)}
         </div>
       </div>
-    </section>
+    </section>`}
 
     <!-- ==================================================================
          KOSTEN  ·  ehrlich eingeordnet
@@ -344,10 +431,7 @@ ${cards(d.s2Cards)}
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. ${d.kostenSatz} Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. ${d.kostenSatz} Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -365,10 +449,7 @@ ${cards(d.s2Cards)}
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. ${d.wechselSatz}
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            ${d.wechselSatz} Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -383,13 +464,9 @@ ${cards(d.s2Cards)}
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. ${d.leistungenSatz} Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            ${d.leistungenSatz} Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             ${nachbarLinks(d.nachbarn)}. Eine Übersicht aller Stadtteile steht auf der
             <a href="/weg-verwaltung-frankfurt#stadtteile">Seite zur WEG-Verwaltung in Frankfurt</a>.
@@ -461,8 +538,8 @@ ${faqHtml(d.faq)}
              ============================================================== -->
         <form class="contact-form reveal" id="kontaktformular" novalidate>
           <input type="hidden" name="access_key" value="e74979e2-07bd-44d9-beed-bf163b020360" />
-          <input type="hidden" name="subject" value="Neue Anfrage: WEG-Verwaltung Frankfurt-${d.ort}" />
-          <input type="hidden" name="kanal" value="Anzeigen-Zielseite WEG-Verwaltung Frankfurt-${d.ort}" />
+          <input type="hidden" name="subject" value="Neue Anfrage: WEG-Verwaltung ${ortVoll}" />
+          <input type="hidden" name="kanal" value="Anzeigen-Zielseite WEG-Verwaltung ${ortVoll}" />
           <input type="checkbox" name="botcheck" class="hidden-field" tabindex="-1" autocomplete="off" />
 
           <!-- Steuert, welche Felder unten eingeblendet werden (siehe script.js).
@@ -616,6 +693,8 @@ ${faqHtml(d.faq)}
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -651,4 +730,4 @@ ${faqHtml(d.faq)}
 `;
 }
 
-module.exports = { render, BASE };
+module.exports = { render, BASE, breadcrumbHtml, ortsprofilHtml };
