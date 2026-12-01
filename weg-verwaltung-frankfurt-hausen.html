@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Hausen",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Hausen tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; Hausen betreuen wir als Teil des nordwestlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Unsere Heizkosten steigen stark. Woran kann das liegen?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in Hausen ab?",
+            "name": "Worauf sollten Eigentümergemeinschaften in Hochhäusern der 1960er/70er Jahre achten?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir erstellen zu Beginn eine vollständige Vertragsübersicht mit Laufzeiten und Kündigungsfristen."
+              "text": "Bei Gebäuden dieser Zeit stehen häufig größere Erhaltungsmaßnahmen an, etwa an Aufzügen, Leitungen, Fassaden oder beim Brandschutz. Eine vorausschauende Instandhaltungsplanung und eine angemessene Erhaltungsrücklage helfen, Sonderumlagen zu begrenzen. Welche Maßnahmen konkret nötig sind, sollte im Einzelfall von Fachleuten geprüft werden."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie ist Hausen an die Innenstadt angebunden?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hausen wird seit 1986 von der U-Bahn erschlossen; heute fahren dort die Linien U6 und U7 in Richtung Hauptwache."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Hausen</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,46 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Hausen im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Hausen liegt im Frankfurter Nordwesten zwischen Nidda und Volkspark Niddatal und ist über die U-Bahn-Linien U6 und U7 an die Innenstadt angebunden. Prägend sind neben dem alten Ortskern Siedlungen aus den 1930er sowie den 1960er und 1970er Jahren.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 7 (Mitte-West)</dd>
+            <dt>Lage</dt><dd>Hausen liegt rund 4,5 km nordwestlich der Innenstadt zwischen Praunheim, Bockenheim, Rödelheim (jenseits der Nidda) und Ginnheim (jenseits des Volksparks Niddatal).</dd>
+            <dt>Nahverkehr</dt><dd>U-Bahn-Linien U6 und U7 (seit 1986).</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Willi-Brundert-Siedlung: teilweise 1933–1935 errichtet, 1972 erweitert</li>
+            <li>Siedlung Langweidenstraße: 1961–1973 mit drei- bis fünfgeschossigen Wohnhäusern und fünf Hochhäusern</li>
+            <li>Körner-Siedlung (ehemalige Fischstein Housing Area der US-Streitkräfte), ab 1995 von der städtischen Wohnungsgesellschaft vom Bund übernommen</li>
+            <li>Alt-Hausen mit Einzeldenkmälern wie dem evangelischen Pfarrhaus (1775/76)</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E22 „Hausen“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 09.09.2003 (gilt für den festgelegten Teilbereich)</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Hausen achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Großsiedlung Langweidenstraße mit Hochhäusern (1961–1973): Themen wie Aufzüge, Brandschutz und Sanierung von Fassaden und Leitungen aus den 1960er/70er Jahren.</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Nachkriegs- und Vorkriegsbestand (Willi-Brundert-Siedlung): energetische Modernisierung und Instandhaltungsplanung über mehrere Jahre.</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Nähe zur Nidda und zum Volkspark Niddatal: Gebäudeversicherung und Starkregenvorsorge prüfen.</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Hausen" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Hausen</a> · <a href="https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Frankfurt-Hausen" rel="noopener" target="_blank">de.wikipedia.org: Liste der Kulturdenkmäler in Frankfurt Hausen</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +320,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Messdienstleistung und Abrechnung auf Richtigkeit und Konditionen kontrollieren.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Zustand und Einstellung der Heizzentrale fachlich bewerten lassen.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Verbrauchsentwicklung über mehrere Jahre beobachten statt nur den Jahreswert.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +368,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. Anlagen mit gemeinsamer Wärmeversorgung bringen zusätzliche Abrechnungs- und Vertragsarbeit mit sich, die bei dezentraler Beheizung entfällt. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. Anlagen mit gemeinsamer Wärmeversorgung bringen zusätzliche Abrechnungs- und Vertragsarbeit mit sich, die bei dezentraler Beheizung entfällt. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +386,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In Hausen ist ein häufiger Anlass, dass die Heizkostenabrechnung seit Jahren niemand mehr erklärt hat.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In Hausen ist ein häufiger Anlass, dass die Heizkostenabrechnung seit Jahren niemand mehr erklärt hat. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +401,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Bei gemeinsamer Wärmeversorgung gehören Vertragskontrolle und Prüfung der Heizkostenabrechnung zur laufenden Arbeit. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Bei gemeinsamer Wärmeversorgung gehören Vertragskontrolle und Prüfung der Heizkostenabrechnung zur laufenden Arbeit. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-praunheim">WEG-Verwaltung in Praunheim</a>,
             <a href="/weg-verwaltung-frankfurt-roedelheim">WEG-Verwaltung in Rödelheim</a> und
@@ -389,13 +426,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Hausen tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; Hausen betreuen wir als Teil des nordwestlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Unsere Heizkosten steigen stark. Woran kann das liegen?</summary>
             <p>
               Es kommen mehrere Ursachen in Betracht, und sie lassen sich trennen: gestiegene Energiepreise, eine schlecht eingestellte oder alternde Anlage, ein Leck im Verteilnetz, ein veränderter Verteilerschlüssel oder ein Fehler in der Abrechnung. Wir vergleichen die Verbrauchsentwicklung über mehrere Jahre, prüfen die Abrechnung nach und lassen die Anlage bewerten, bevor über eine Investition gesprochen wird.
@@ -410,9 +440,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in Hausen ab?</summary>
+            <summary>Worauf sollten Eigentümergemeinschaften in Hochhäusern der 1960er/70er Jahre achten?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir erstellen zu Beginn eine vollständige Vertragsübersicht mit Laufzeiten und Kündigungsfristen.
+              Bei Gebäuden dieser Zeit stehen häufig größere Erhaltungsmaßnahmen an, etwa an Aufzügen, Leitungen, Fassaden oder beim Brandschutz. Eine vorausschauende Instandhaltungsplanung und eine angemessene Erhaltungsrücklage helfen, Sonderumlagen zu begrenzen. Welche Maßnahmen konkret nötig sind, sollte im Einzelfall von Fachleuten geprüft werden.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Wie ist Hausen an die Innenstadt angebunden?</summary>
+            <p>
+              Hausen wird seit 1986 von der U-Bahn erschlossen; heute fahren dort die Linien U6 und U7 in Richtung Hauptwache.
             </p>
           </details>
         </div>
@@ -446,13 +483,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +628,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +658,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +673,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

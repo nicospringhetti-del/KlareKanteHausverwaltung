@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Sossenheim",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Sossenheim tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; Sossenheim betreuen wir als Teil des westlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Bei uns wurden Beschlüsse gefasst, die nie umgesetzt wurden. Was können wir tun?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in Sossenheim ab?",
+            "name": "Worauf sollten Eigentümergemeinschaften in Wohnanlagen der 1960er- und 1970er-Jahre achten?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir erstellen zusätzlich eine Übersicht der offenen Beschlüsse, damit die Gemeinschaft sieht, was tatsächlich noch aussteht."
+              "text": "Bei Gebäuden dieser Bauzeit stehen häufig Fassade, Dach, Fenster und Haustechnik zur Erneuerung an. Eine vorausschauende Instandhaltungsplanung hilft, Maßnahmen zu priorisieren und die Erhaltungsrücklage passend zu bemessen. Welche Maßnahmen konkret nötig sind, sollte durch eine fachkundige Bestandsaufnahme ermittelt werden."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Gilt in Sossenheim eine Erhaltungssatzung?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Laut planAS ist die Erhaltungssatzung E38 „Sossenheim“ zur Erhaltung der städtebaulichen Eigenart seit 2000 rechtsverbindlich. Ob ein bestimmtes Grundstück in ihrem Geltungsbereich liegt, lässt sich über planAS oder beim Stadtplanungsamt prüfen. Im Geltungsbereich können Rückbau, Änderung und Nutzungsänderung baulicher Anlagen genehmigungspflichtig sein."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Sossenheim</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,46 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Sossenheim im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Sossenheim wird von Großsiedlungen der 1960er- und 1970er-Jahre wie der Henry-Dunant- und der Robert-Dißmann-Siedlung sowie dem Westpark aus den 1990er-Jahren geprägt. Für einen Teil des Stadtteils gilt eine Erhaltungssatzung zur städtebaulichen Eigenart.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 6 (West)</dd>
+            <dt>Lage</dt><dd>Sossenheim liegt nördlich der Nidda zwischen Unterliederbach und Höchst im Westen, Rödelheim im Osten sowie Griesheim und Nied im Süden; im Nordwesten bildet die A 66, im Osten die A 5 die Grenze.</dd>
+            <dt>Nahverkehr</dt><dd>Keine S-Bahn-Station; Busachsen u. a. M55 (rund um die Uhr), 50, 56, 58 sowie Expressbus X11 als Ersatz der Regionalbahn auf der Sodener Bahn; geplant ist die Anbindung über die Regionaltangente West.</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Henry-Dunant-Siedlung im Westen – 1961 von der Neuen Heimat errichtet</li>
+            <li>Robert-Dißmann-Siedlung nordwestlich des Ortskerns – 1975 gebaut</li>
+            <li>Westpark – 1993 auf dem Gelände der ehemaligen Großmolkerei MoHa entstanden</li>
+            <li>Siedlung Im Mittleren Sand am Unterfeld – Mitte des 20. Jahrhunderts</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E38 „Sossenheim“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 28.11.2000 (gilt für den festgelegten Teilbereich)</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Sossenheim achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Instandhaltung und energetische Modernisierung großer Wohnanlagen der 1960er- und 1970er-Jahre</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Langfristige Rücklagenplanung für Fassade, Dach, Aufzüge und Haustechnik</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Genehmigungsvorbehalte der Erhaltungssatzung bei baulichen Änderungen</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Sossenheim" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Sossenheim</a> · <a href="https://planas.frankfurt.de/wfs/erhaltungssatzungen?SERVICE=WFS&amp;VERSION=1.1.0&amp;REQUEST=GetFeature&amp;TYPENAME=e-rv" rel="noopener" target="_blank">planas.frankfurt.de: erhaltungssatzungen</a> · <a href="https://planas.frankfurt.de/?t=bau_planungsrecht&amp;l=e_rv&amp;hc=true&amp;c=468956.61,5551952.56&amp;e=468695,5551717,469218,5552189" rel="noopener" target="_blank">planas.frankfurt.de</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +320,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Absehbare Maßnahmen mit Zeithorizont in den Erhaltungsplan aufnehmen.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Erhaltungsrücklage an diesem Plan ausrichten statt an einer Faustformel.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Gefasste Beschlüsse mit Termin, Zuständigkeit und Stand nachhalten.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +368,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. Der Aufwand hängt stark davon ab, wie viele offene Vorgänge eine Gemeinschaft bei der Übernahme mitbringt – wir schätzen das nach der Sichtung ein und nicht vorher. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. Der Aufwand hängt stark davon ab, wie viele offene Vorgänge eine Gemeinschaft bei der Übernahme mitbringt – wir schätzen das nach der Sichtung ein und nicht vorher. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +386,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In Sossenheim ist der mit Abstand häufigste Grund, dass gefasste Beschlüsse über Jahre nicht umgesetzt wurden.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In Sossenheim ist der mit Abstand häufigste Grund, dass gefasste Beschlüsse über Jahre nicht umgesetzt wurden. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +401,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Zur laufenden Arbeit gehört, jeden gefassten Beschluss mit Termin und Zuständigkeit nachzuhalten, bis er ausgeführt ist. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Zur laufenden Arbeit gehört, jeden gefassten Beschluss mit Termin und Zuständigkeit nachzuhalten, bis er ausgeführt ist. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-unterliederbach">WEG-Verwaltung in Unterliederbach</a>,
             <a href="/weg-verwaltung-frankfurt-roedelheim">WEG-Verwaltung in Rödelheim</a> und
@@ -389,13 +426,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Sossenheim tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; Sossenheim betreuen wir als Teil des westlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Bei uns wurden Beschlüsse gefasst, die nie umgesetzt wurden. Was können wir tun?</summary>
             <p>
               Zunächst sollte jemand eine vollständige Liste erstellen: welche Beschlüsse gefasst wurden, wann, und was davon tatsächlich erledigt ist. Diese Liste ist oft ernüchternd und zugleich die Grundlage, um aufzuräumen. Wir erstellen sie bei einer Übernahme von uns aus und legen sie der Gemeinschaft vor, bevor wir über Neues sprechen.
@@ -410,9 +440,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in Sossenheim ab?</summary>
+            <summary>Worauf sollten Eigentümergemeinschaften in Wohnanlagen der 1960er- und 1970er-Jahre achten?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir erstellen zusätzlich eine Übersicht der offenen Beschlüsse, damit die Gemeinschaft sieht, was tatsächlich noch aussteht.
+              Bei Gebäuden dieser Bauzeit stehen häufig Fassade, Dach, Fenster und Haustechnik zur Erneuerung an. Eine vorausschauende Instandhaltungsplanung hilft, Maßnahmen zu priorisieren und die Erhaltungsrücklage passend zu bemessen. Welche Maßnahmen konkret nötig sind, sollte durch eine fachkundige Bestandsaufnahme ermittelt werden.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Gilt in Sossenheim eine Erhaltungssatzung?</summary>
+            <p>
+              Laut planAS ist die Erhaltungssatzung E38 „Sossenheim“ zur Erhaltung der städtebaulichen Eigenart seit 2000 rechtsverbindlich. Ob ein bestimmtes Grundstück in ihrem Geltungsbereich liegt, lässt sich über planAS oder beim Stadtplanungsamt prüfen. Im Geltungsbereich können Rückbau, Änderung und Nutzungsänderung baulicher Anlagen genehmigungspflichtig sein.
             </p>
           </details>
         </div>
@@ -446,13 +483,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +628,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +658,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +673,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

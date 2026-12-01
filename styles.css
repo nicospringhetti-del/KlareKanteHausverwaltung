@@ -646,3 +646,27 @@ main:focus { outline: none; }
   .consent-banner { padding: 1rem 1.15rem; }
   .consent-actions { flex-direction: column; }
 }
+
+
+/* =====================================================================
+   Brotkrumenpfad und Ortsprofil (Stadtteilseiten, Dezember 2026)
+   ===================================================================== */
+.breadcrumb { padding-top: 1rem; font-size: 0.85rem; color: var(--ink-soft); }
+.breadcrumb a { color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; }
+.breadcrumb a:hover { color: var(--ink); }
+.breadcrumb [aria-current="page"] { color: var(--ink); }
+.ortsprofil-kurz { border-left: 3px solid var(--clay); padding-left: 1rem; }
+.ortsprofil-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 2rem; margin: 1.5rem 0 2rem; }
+.ortsprofil-facts { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 0.6rem 1.25rem; align-content: start; }
+.ortsprofil-facts dt { font-weight: 600; }
+.ortsprofil-facts dd { margin: 0; color: var(--ink-soft); }
+.ortsprofil-h { font-size: 1.05rem; margin: 0 0 0.6rem; }
+.ortsprofil-list { margin: 0 0 1.25rem; padding-left: 1.1rem; color: var(--ink-soft); }
+.ortsprofil-list li { margin-bottom: 0.35rem; }
+.ortsprofil-quellen { font-size: 0.8rem; color: var(--ink-soft); margin-top: 1.5rem; overflow-wrap: anywhere; }
+.ortsprofil-quellen a { color: var(--ink-soft); }
+@media (max-width: 760px) {
+  .ortsprofil-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .ortsprofil-facts { grid-template-columns: 1fr; gap: 0.15rem; }
+  .ortsprofil-facts dd { margin-bottom: 0.6rem; }
+}

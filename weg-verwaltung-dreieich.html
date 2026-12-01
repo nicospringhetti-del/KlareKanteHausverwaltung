@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ====================================================================
+       SEO / META  ·  Stadtteilseite Dreieich
+       Rollenverteilung: Diese Seite traegt „WEG-Verwaltung Dreieich“,
+       „WEG-Verwalter Dreieich“ und „Hausverwaltung Dreieich“.
+       Die fachliche Tiefe liegt auf /weg-verwaltung-frankfurt, die breiten
+       Ortsbegriffe auf der Startseite. Inhaltlicher Eigenwert dieser Seite:
+       Villenkolonie Buchschlag als Gesamtanlage und Altstadt Dreieichenhain mit Satzung.
+       Bewusst KEINE Kopie der Frankfurt- oder einer anderen Stadtteilseite.
+       Erzeugt aus tools/stadtteil-daten.cjs – Aenderungen dort vornehmen.
+       ==================================================================== -->
+  <title>WEG-Verwaltung Dreieich | Klare Kante</title>
+  <meta name="description" content="WEG-Verwaltung in Dreieich: zertifizierter Verwalter (§ 26a WEG) – Sprendlingen, Buchschlag, Dreieichenhain, Götzenhain und Offenthal." />
+  <link rel="canonical" href="https://klarekante-hausverwaltung.de/weg-verwaltung-dreieich" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#2e2a63" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="WEG-Verwaltung Dreieich | Klare Kante" />
+  <meta property="og:description" content="WEG-Verwaltung in Dreieich: zertifizierter Verwalter (§ 26a WEG) – Sprendlingen, Buchschlag, Dreieichenhain, Götzenhain und Offenthal." />
+  <meta property="og:image" content="https://klarekante-hausverwaltung.de/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Klare Kante Hausverwaltung – WEG-Verwaltung Dreieich" />
+  <meta property="og:url" content="https://klarekante-hausverwaltung.de/weg-verwaltung-dreieich" />
+  <meta property="og:site_name" content="Klare Kante Hausverwaltung" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_DE" />
+
+  <!-- Twitter/X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WEG-Verwaltung Dreieich | Klare Kante" />
+  <meta name="twitter:description" content="WEG-Verwaltung in Dreieich: zertifizierter Verwalter (§ 26a WEG) – Sprendlingen, Buchschlag, Dreieichenhain, Götzenhain und Offenthal." />
+  <meta name="twitter:image" content="https://klarekante-hausverwaltung.de/og-image.png" />
+  <meta name="twitter:image:alt" content="Klare Kante Hausverwaltung – WEG-Verwaltung Dreieich" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="mask-icon" href="/mask-icon.svg" color="#000000" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+
+  <script>document.documentElement.classList.add("js");</script>
+
+  <link rel="stylesheet" href="fonts.css" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Strukturierte Daten: Breadcrumb + Service + WebPage/FAQPage.
+       Der Betrieb (#business) ist auf der Startseite definiert und wird hier
+       nur per @id referenziert. Alle FAQ-Antworten stehen sichtbar auf der
+       Seite. Keine erfundenen Angaben. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://klarekante-hausverwaltung.de/weg-verwaltung-dreieich#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Startseite",
+            "item": "https://klarekante-hausverwaltung.de/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Dreieich",
+            "item": "https://klarekante-hausverwaltung.de/weg-verwaltung-dreieich"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://klarekante-hausverwaltung.de/weg-verwaltung-dreieich#service",
+        "name": "WEG-Verwaltung Dreieich",
+        "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
+        "provider": {
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
+        },
+        "areaServed": {
+          "@type": "Place",
+          "@type": "City",
+          "name": "Dreieich"
+        },
+        "description": "WEG-Verwaltung für Wohnungseigentümergemeinschaften in Dreieich – mit festem Ansprechpartner, klaren Abläufen und digitalem Eigentümerportal."
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://klarekante-hausverwaltung.de/weg-verwaltung-dreieich#webpage",
+        "url": "https://klarekante-hausverwaltung.de/weg-verwaltung-dreieich",
+        "name": "WEG-Verwaltung Dreieich | Klare Kante",
+        "description": "WEG-Verwaltung in Dreieich: zertifizierter Verwalter (§ 26a WEG) – Sprendlingen, Buchschlag, Dreieichenhain, Götzenhain und Offenthal.",
+        "inLanguage": "de-DE",
+        "isPartOf": {
+          "@id": "https://klarekante-hausverwaltung.de/#website"
+        },
+        "about": {
+          "@id": "https://klarekante-hausverwaltung.de/#business"
+        },
+        "mainContentOfPage": {
+          "@id": "https://klarekante-hausverwaltung.de/weg-verwaltung-dreieich#service"
+        },
+        "breadcrumb": {
+          "@id": "https://klarekante-hausverwaltung.de/weg-verwaltung-dreieich#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Was gilt für Wohngebäude in der Altstadt von Dreieichenhain?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Für die historische Altstadt besteht eine Gestaltungs- und Erhaltungssatzung (Stand 22.04.1999). Sie soll Ortsbild und Bausubstanz schützen und zugleich zeitgemäßes Wohnen ermöglichen. Welche Maßnahmen genehmigungspflichtig sind, ergibt sich aus dem Satzungstext; eine Abstimmung mit der Stadt vor dem Beschluss ist sinnvoll."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Steht Buchschlag unter Denkmalschutz?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Die Villenkolonie Buchschlag ist als Gesamtanlage in der Denkmalliste geführt. Sie wurde 1904 gegründet und nach einem Bebauungsplan von Friedrich Pützer aus dem Jahr 1905 angelegt. Bei Veränderungen an Gebäuden in der Gesamtanlage kann eine denkmalrechtliche Genehmigung erforderlich sein."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Gibt es in Dreieich Vorgaben für Vorgärten?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja, die Stadt hat 2023 eine Vorgartensatzung erlassen, die für alle Ortsteile gilt – Buchschlag, Dreieichenhain, Götzenhain, Offenthal und Sprendlingen. Bei der Umgestaltung von Außenanlagen sollte eine Eigentümergemeinschaft die Vorgaben vorab prüfen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Betreuen Sie Eigentümergemeinschaften in Dreieich von Frankfurt aus?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Unser Büro liegt in der Rhönstraße im Frankfurter Ostend. Eigentümerversammlungen, Objektbegehungen und Termine mit Handwerkern in Dreieich finden vor Ort statt; Unterlagen, Abrechnungen und Vorgänge stehen allen Eigentümern im digitalen Eigentümerportal zur Verfügung."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script src="/analytics.js"></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Klare Kante Hausverwaltung – Startseite">
+        <span class="brand-logo-plate">
+          <img class="brand-logo" src="/brand/logo-wordmark-black.svg" alt="Klare Kante Hausverwaltung" width="257" height="74" fetchpriority="high" />
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung</a>
+        <a href="/mietverwaltung-frankfurt">Mietverwaltung</a>
+        <a href="/#leistungen">Leistungen</a>
+        <a href="/#prinzipien">Prinzipien</a>
+        <a href="/#vorteile">Vorteile</a>
+        <a href="/#ablauf">Ablauf</a>
+        <a href="/#ueber">Über uns</a>
+        <a href="/#faq">FAQ</a>
+        <a href="https://portal.klarekante-hausverwaltung.de" target="_blank" rel="noopener noreferrer" class="nav-portal">Kundenportal</a>
+        <a href="#kontakt-cta" class="nav-cta">Kontakt</a>
+      </nav>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <a href="/#leistungen">Leistungen</a>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a>
+      <a href="/mietverwaltung-frankfurt">Mietverwaltung Frankfurt</a>
+      <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>
+      <a href="/#prinzipien">Prinzipien</a>
+      <a href="/#vorteile">Vorteile</a>
+      <a href="/#ablauf">Ablauf</a>
+      <a href="/#ueber">Über uns</a>
+      <a href="/#faq">FAQ</a>
+      <a href="https://portal.klarekante-hausverwaltung.de" target="_blank" rel="noopener noreferrer" class="mobile-nav-portal">Kundenportal</a>
+      <a href="#kontakt-cta">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Dreieich</span>
+    </nav>
+
+    <!-- ==================================================================
+         HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
+         ================================================================== -->
+    <section class="hero" id="start">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="section-kicker reveal" data-delay="1">WEG-Verwaltung · Dreieich</p>
+          <h1 class="hero-title hero-title-long reveal" data-delay="1">
+            WEG-Verwaltung<br />in Dreieich.
+          </h1>
+          <p class="hero-lead reveal" data-delay="2">
+            Dreieich liegt südlich von Frankfurt und ist über die S6 in Buchschlag und die Dreieichbahn angebunden.
+          </p>
+          <p class="hero-lead-support reveal" data-delay="2">
+            Die Villenkolonie Buchschlag steht als Gesamtanlage unter Denkmalschutz, für die Altstadt von Dreieichenhain gilt eine Gestaltungs- und Erhaltungssatzung – das betrifft Fassaden, Dächer und Vorgärten. Zertifizierter Verwalter nach § 26a WEG, Erlaubnis nach § 34c GewO, fester Ansprechpartner und alle Unterlagen jederzeit im digitalen Eigentümerportal.
+          </p>
+          <div class="hero-actions reveal" data-delay="3">
+            <a href="#kontakt-cta" class="btn btn-primary">Kostenloses Erstgespräch</a>
+            <a href="tel:+496986007411" class="btn btn-ghost">069 8600 7411</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="2" aria-hidden="true">
+          <div class="facade">
+            <span class="win on"></span><span class="win"></span><span class="win"></span><span class="win on"></span>
+            <span class="win"></span><span class="win on clay"></span><span class="win"></span><span class="win"></span>
+            <span class="win"></span><span class="win"></span><span class="win on"></span><span class="win"></span>
+            <span class="win on"></span><span class="win"></span><span class="win"></span><span class="win on"></span>
+            <span class="win"></span><span class="win on"></span><span class="win"></span><span class="win"></span>
+          </div>
+          <div class="facade-tag">
+            <span class="tag-num">§ 26a</span>
+            <span class="tag-label">zertifiziert<br />nach WEG</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Dreieich im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Dreieich liegt südlich von Frankfurt und ist über die S6 in Buchschlag und die Dreieichbahn angebunden. Die Villenkolonie Buchschlag steht als Gesamtanlage unter Denkmalschutz, für die Altstadt von Dreieichenhain gilt eine Gestaltungs- und Erhaltungssatzung.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Kreis</dt><dd>Kreis Offenbach</dd>
+            <dt>Lage</dt><dd>Dreieich liegt südlich von Frankfurt – der Stadtteil Sprendlingen etwa 10 km entfernt – und grenzt im Norden an Neu-Isenburg, im Nordosten an Offenbach und im Westen an Langen.</dd>
+            <dt>Stadtteile</dt><dd>Sprendlingen, Buchschlag, Dreieichenhain, Götzenhain, Offenthal</dd>
+            <dt>Nahverkehr</dt><dd>S6 ab Bahnhof Buchschlag nach Frankfurt; Dreieichbahn RB 61 im Stundentakt über Offenthal, Götzenhain, Dreieichenhain, Sprendlingen und Buchschlag bis Frankfurt Hauptbahnhof.</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Villenkolonie Buchschlag: 1904 von Jakob Latscha gegründet, Bebauungsplan von Friedrich Pützer (1905) nach englischem Gartenstadt-Vorbild, Jugendstilvillen im Ortskern erhalten</li>
+            <li>Historische Altstadt Dreieichenhain rund um die Burg Hayn (Turmburg aus dem 11. Jahrhundert)</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Gestaltungs- und Erhaltungssatzung für die historische Altstadt von Dreieichenhain (22.04.1999)</li>
+            <li>Denkmalschutz: Gesamtanlage Villenkolonie Buchschlag (frühes Beispiel der deutschen Gartenstadtbewegung)</li>
+            <li>Vorgartensatzung der Stadt Dreieich für alle Ortsteile (2023)</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Dreieich achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Gestaltungs- und Erhaltungssatzung Altstadt Dreieichenhain: Vorgaben vor Beschlüssen über Fassade, Dach oder Fenster prüfen</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Gesamtanlage Villenkolonie Buchschlag: Jugendstilbauten nur in Abstimmung mit der Denkmalschutzbehörde verändern</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Stadtweite Vorgartensatzung: bei Neugestaltung von Außenanlagen und Stellplätzen berücksichtigen</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Dreieich" rel="noopener" target="_blank">de.wikipedia.org: Dreieich</a> · <a href="https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Dreieich" rel="noopener" target="_blank">de.wikipedia.org: Liste der Kulturdenkmäler in Dreieich</a> · <a href="https://www.dreieich.de/rathaus-service/stadtpolitik-stadtrecht/stadtrecht/stadtrecht-satzung/6-bau-und-wohnungswesen/6.007-0-gestaltungs-und-erhaltungssatzung-fuer-die-historische-altstadt-von-dreieichenhain-22.04.1999.pdf?cid=101" rel="noopener" target="_blank">dreieich.de</a> · <a href="https://www.dreieich.de/rathaus-service/stadtpolitik-stadtrecht/stadtrecht/stadtrecht-satzung/6-bau-und-wohnungswesen/6.009-vorgartensatzung-der-stadt-dreieich-fuer-alle-ortsteile-2023.pdf?cid=1f7b" rel="noopener" target="_blank">dreieich.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+
+    <!-- ==================================================================
+         KOSTEN  ·  ehrlich eingeordnet
+         ================================================================== -->
+    <section class="section" id="kosten-dreieich">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Kosten</p>
+          <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
+          <p class="section-intro">
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. Häuser in der Villenkolonie oder der Altstadt brauchen mehr Abstimmung als jüngere Anlagen – das sprechen wir vor dem Angebot offen an. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+          </p>
+          <div class="hero-actions">
+            <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         WECHSEL  ·  Hauptintention in diesem Stadtteil
+         ================================================================== -->
+    <section class="section advantages" id="wechsel-dreieich">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Verwalterwechsel</p>
+          <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
+          <p class="section-intro">
+            Der Wechsel wird in der Versammlung beschlossen; danach übernehmen wir Unterlagen, Konten und Vorgänge geordnet. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         LEISTUNGEN KOMPAKT
+         ================================================================== -->
+    <section class="section" id="leistungen-dreieich">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Leistungen</p>
+          <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
+          <p class="section-intro">
+            In Dreieich prüfen wir bei Maßnahmen an Fassade, Dach oder Vorgarten vorab die geltenden Satzungen. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
+          </p>
+          <p class="section-intro">
+            In der Nachbarschaft finden Sie
+            <a href="/weg-verwaltung-neu-isenburg">WEG-Verwaltung in Neu-Isenburg</a>,
+            <a href="/weg-verwaltung-offenbach">WEG-Verwaltung in Offenbach</a> und
+            <a href="/weg-verwaltung-frankfurt-sachsenhausen">WEG-Verwaltung in Frankfurt-Sachsenhausen</a>. Eine Übersicht aller Stadtteile steht auf der
+            <a href="/weg-verwaltung-frankfurt#stadtteile">Seite zur WEG-Verwaltung in Frankfurt</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         FAQ  ·  eigenstaendig, Dreieich-spezifisch
+         ================================================================== -->
+    <section class="section faq" id="faq-dreieich">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Häufige Fragen</p>
+          <h2 class="section-title">WEG-Verwaltung in Dreieich –<br />häufige Fragen.</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Was gilt für Wohngebäude in der Altstadt von Dreieichenhain?</summary>
+            <p>
+              Für die historische Altstadt besteht eine Gestaltungs- und Erhaltungssatzung (Stand 22.04.1999). Sie soll Ortsbild und Bausubstanz schützen und zugleich zeitgemäßes Wohnen ermöglichen. Welche Maßnahmen genehmigungspflichtig sind, ergibt sich aus dem Satzungstext; eine Abstimmung mit der Stadt vor dem Beschluss ist sinnvoll.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Steht Buchschlag unter Denkmalschutz?</summary>
+            <p>
+              Die Villenkolonie Buchschlag ist als Gesamtanlage in der Denkmalliste geführt. Sie wurde 1904 gegründet und nach einem Bebauungsplan von Friedrich Pützer aus dem Jahr 1905 angelegt. Bei Veränderungen an Gebäuden in der Gesamtanlage kann eine denkmalrechtliche Genehmigung erforderlich sein.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Gibt es in Dreieich Vorgaben für Vorgärten?</summary>
+            <p>
+              Ja, die Stadt hat 2023 eine Vorgartensatzung erlassen, die für alle Ortsteile gilt – Buchschlag, Dreieichenhain, Götzenhain, Offenthal und Sprendlingen. Bei der Umgestaltung von Außenanlagen sollte eine Eigentümergemeinschaft die Vorgaben vorab prüfen.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Betreuen Sie Eigentümergemeinschaften in Dreieich von Frankfurt aus?</summary>
+            <p>
+              Ja. Unser Büro liegt in der Rhönstraße im Frankfurter Ostend. Eigentümerversammlungen, Objektbegehungen und Termine mit Handwerkern in Dreieich finden vor Ort statt; Unterlagen, Abrechnungen und Vorgänge stehen allen Eigentümern im digitalen Eigentümerportal zur Verfügung.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         KONTAKT-CTA
+         ================================================================== -->
+    <section class="section contact" id="kontakt-cta">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <p class="section-kicker light">Kontakt</p>
+          <h2 class="section-title light">Ihre WEG in Dreieich –<br />sprechen wir darüber.</h2>
+          <p class="contact-intro">
+            Ein kurzes Erstgespräch kostet nichts und verpflichtet zu nichts. Danach wissen
+            Sie, ob die Zusammenarbeit passt – und wir, was Ihre Gemeinschaft braucht.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="c-label">Telefon</span>
+              <a href="tel:+496986007411">069 8600 7411</a>
+            </li>
+            <li>
+              <span class="c-label">E-Mail</span>
+              <a href="mailto:info@klarekante-hausverwaltung.de">info@klarekante-hausverwaltung.de</a>
+            </li>
+            <li>
+              <span class="c-label">Adresse</span>
+              <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
+            </li>
+            <li>
+              <span class="c-label">Erreichbar</span>
+              <span>Mo–Fr 09:00–17:00 Uhr</span>
+            </li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="/weg-verwaltung-frankfurt" class="btn btn-ghost">WEG-Verwaltung Frankfurt</a>
+          </div>
+        </div>
+
+        <!-- ==============================================================
+             KONTAKTFORMULAR
+             Versand über Web3Forms (api.web3forms.com) – siehe script.js.
+             Die Feldnamen (name-Attribute) erscheinen so in der
+             Anfrage-E-Mail. Pflichtfelder sind zusätzlich zur nativen
+             HTML-Validierung in script.js abgesichert (feldbezogene
+             Fehlermeldungen, Fokussprung).
+             ============================================================== -->
+        <form class="contact-form reveal" id="kontaktformular" novalidate>
+          <input type="hidden" name="access_key" value="e74979e2-07bd-44d9-beed-bf163b020360" />
+          <input type="hidden" name="subject" value="Neue Anfrage: WEG-Verwaltung Dreieich" />
+          <input type="hidden" name="kanal" value="Anzeigen-Zielseite WEG-Verwaltung Dreieich" />
+          <input type="checkbox" name="botcheck" class="hidden-field" tabindex="-1" autocomplete="off" />
+
+          <!-- Steuert, welche Felder unten eingeblendet werden (siehe script.js).
+               Ausgeblendete Felder werden zusaetzlich disabled und landen
+               dadurch nicht in der Anfrage-E-Mail. -->
+          <div class="field">
+            <label for="leistungsart">Gewünschte Leistung <span class="req" aria-hidden="true">*</span></label>
+            <select id="leistungsart" name="leistungsart" required aria-required="true">
+              <option value="" disabled>Bitte wählen</option>
+              <option value="WEG-Verwaltung" selected>WEG-Verwaltung (Eigentümergemeinschaft)</option>
+              <option value="Mietverwaltung Mehrfamilienhaus">Mietverwaltung – ganzes Mehrfamilienhaus</option>
+              <option value="Verwaltung einzelner Eigentumswohnungen">Verwaltung einzelner Eigentumswohnungen</option>
+              <option value="Noch unklar">Noch unklar – bitte beraten Sie mich</option>
+            </select>
+            <span class="field-error" id="err-leistungsart" hidden></span>
+          </div>
+
+          <div class="field">
+            <label for="name">Name <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-required="true" placeholder="Ihr Name" />
+            <span class="field-error" id="err-name" hidden></span>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="email">E-Mail <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-required="true" placeholder="ihre@email.de" />
+              <span class="field-error" id="err-email" hidden></span>
+            </div>
+            <div class="field">
+              <label for="telefon">Telefon <span class="field-opt">(optional)</span></label>
+              <input type="tel" id="telefon" name="telefon" autocomplete="tel" placeholder="Für einen Rückruf" />
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="plz">PLZ oder Stadtteil der Immobilie <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="plz" name="plz_stadtteil" required aria-required="true" placeholder="z. B. Ihre PLZ oder Dreieich" />
+              <span class="field-error" id="err-plz" hidden></span>
+            </div>
+            <div class="field">
+              <label for="einheiten">Anzahl der <span id="label-einheiten">Einheiten</span> <span class="req" aria-hidden="true">*</span></label>
+              <select id="einheiten" name="anzahl_einheiten" required aria-required="true">
+                <option value="" selected disabled>Bitte wählen</option>
+                <option value="1–10">1–10</option>
+                <option value="11–25">11–25</option>
+                <option value="26–50">26–50</option>
+                <option value="über 50">über 50</option>
+              </select>
+              <span class="field-error" id="err-einheiten" hidden></span>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field" data-fuer="WEG-Verwaltung Verwaltung einzelner Eigentumswohnungen Noch unklar">
+              <label for="status">Aktueller Verwaltungsstatus <span class="field-opt">(optional)</span></label>
+              <select id="status" name="verwaltungsstatus">
+                <option value="" selected>Bitte wählen</option>
+                <option value="Verwalterwechsel geplant">Verwalterwechsel geplant</option>
+                <option value="Verwalter gekündigt">Verwalter gekündigt</option>
+                <option value="Neubau / Erstbestellung">Neubau / Erstbestellung</option>
+                <option value="Erste Orientierung">Erste Orientierung</option>
+                <option value="Sonstiges">Sonstiges</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="zeitpunkt">Gewünschter Übernahmezeitpunkt <span class="field-opt">(optional)</span></label>
+              <select id="zeitpunkt" name="uebernahmezeitpunkt">
+                <option value="" selected>Bitte wählen</option>
+                <option value="So bald wie möglich">So bald wie möglich</option>
+                <option value="In den nächsten 3 Monaten">In den nächsten 3 Monaten</option>
+                <option value="In 3–6 Monaten">In 3–6 Monaten</option>
+                <option value="Noch offen">Noch offen</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-row" data-fuer="Mietverwaltung Mehrfamilienhaus Verwaltung einzelner Eigentumswohnungen">
+            <div class="field">
+              <label for="eigentuemer">Eigentümerstruktur <span class="field-opt">(optional)</span></label>
+              <select id="eigentuemer" name="eigentuemerstruktur">
+                <option value="" selected>Bitte wählen</option>
+                <option value="Einzelner Eigentümer">Einzelner Eigentümer</option>
+                <option value="Eigentümerfamilie / Erbengemeinschaft">Eigentümerfamilie / Erbengemeinschaft</option>
+                <option value="Gesellschaft (z. B. GbR, GmbH)">Gesellschaft (z. B. GbR, GmbH)</option>
+                <option value="Sonstiges">Sonstiges</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="leerstand">Aktueller Leerstand <span class="field-opt">(optional)</span></label>
+              <select id="leerstand" name="leerstand">
+                <option value="" selected>Bitte wählen</option>
+                <option value="Kein Leerstand">Kein Leerstand</option>
+                <option value="1 Wohnung">1 Wohnung</option>
+                <option value="2–3 Wohnungen">2–3 Wohnungen</option>
+                <option value="Mehr als 3 Wohnungen">Mehr als 3 Wohnungen</option>
+                <option value="Weiß ich nicht genau">Weiß ich nicht genau</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field" data-fuer="Mietverwaltung Mehrfamilienhaus Verwaltung einzelner Eigentumswohnungen">
+            <label for="mieterwechsel">Steht ein Mieterwechsel an? <span class="field-opt">(optional)</span></label>
+            <select id="mieterwechsel" name="mieterwechsel">
+              <option value="" selected>Bitte wählen</option>
+              <option value="Ja, kurzfristig">Ja, kurzfristig</option>
+              <option value="Ja, im Lauf des Jahres">Ja, im Lauf des Jahres</option>
+              <option value="Derzeit nicht absehbar">Derzeit nicht absehbar</option>
+              <option value="Weiß ich nicht genau">Weiß ich nicht genau</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="nachricht">Nachricht <span class="field-opt">(optional)</span></label>
+            <textarea id="nachricht" name="nachricht" rows="5" placeholder="Optional: Beschreiben Sie kurz Ihr Anliegen – z. B. Lage der Immobilie, aktuelle Situation und was Sie sich von uns wünschen."></textarea>
+          </div>
+
+          <p class="form-required-hint"><span class="req" aria-hidden="true">*</span> Pflichtfeld</p>
+
+          <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
+
+          <p class="form-privacy-note">
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Weitere Informationen finden Sie in unserer
+            <a href="/datenschutz">Datenschutzerklärung</a>.
+          </p>
+
+          <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo-plate">
+          <img class="brand-logo footer-logo" src="/brand/logo-wordmark-black.svg" alt="" width="222" height="64" loading="lazy" />
+        </span>
+        <p class="footer-claim">Keine Ausreden. Keine leeren Versprechen. Klare Kommunikation. Klare Entscheidungen. Klare Ergebnisse.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer-Navigation">
+        <a href="/">Hausverwaltung Frankfurt</a>
+        <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a>
+        <a href="/mietverwaltung-frankfurt">Mietverwaltung Frankfurt</a>
+        <a href="/weg-verwaltung-frankfurt#stadtteile">Alle Stadtteile</a>
+        <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>
+        <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
+        <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
+        <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
+        <a href="/#leistungen">Leistungen</a>
+        <a href="/#ueber">Über uns</a>
+        <a href="#kontakt-cta">Kontakt</a>
+      </nav>
+
+      <nav class="footer-legal" aria-label="Rechtliches">
+        <a href="/impressum">Impressum</a>
+        <a href="/datenschutz">Datenschutz</a>
+        <a href="support/">Support</a>
+        <a href="#" data-consent-open>Cookie-Einstellungen</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
+    </div>
+  </footer>
+
+  <div id="consent-banner" class="consent-banner" role="dialog" aria-label="Einwilligung zur Werbemessung" hidden>
+    <p>
+      Wir möchten messen, ob Anfragen über unsere Google-Anzeigen zustande kommen. Dafür setzt
+      Google Cookies. Das geschieht nur mit Ihrer Einwilligung, die Sie jederzeit widerrufen
+      können. <a href="/datenschutz#google-ads">Details in der Datenschutzerklärung</a>
+    </p>
+    <div class="consent-actions">
+      <button type="button" id="consent-decline" class="btn btn-ghost">Ablehnen</button>
+      <button type="button" id="consent-accept" class="btn btn-ghost">Akzeptieren</button>
+    </div>
+  </div>
+  <script src="consent.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ====================================================================
+       SEO / META  ·  Ratgeber-Übersicht (/ratgeber/)
+       Sammelseite für die Ratgeberartikel. Neue Artikel hier als Karte
+       ergänzen und aus „In Vorbereitung“ entfernen; zusätzlich im JSON-LD
+       (hasPart/ItemList) nachtragen.
+       Alle Pfade absolut, weil die Seite im Unterordner /ratgeber/ liegt.
+       ==================================================================== -->
+  <title>Ratgeber für Wohnungseigentümer | Klare Kante</title>
+  <meta name="description" content="Ratgeber für Wohnungseigentümer und Beiräte: verständliche Artikel zu Verwalterwechsel, Abberufung und WEG-Recht – fachlich geprüft, mit Gesetzesbezug." />
+  <link rel="canonical" href="https://klarekante-hausverwaltung.de/ratgeber/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#2e2a63" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ratgeber für Wohnungseigentümer | Klare Kante" />
+  <meta property="og:description" content="Verständliche Artikel für Wohnungseigentümer und Verwaltungsbeiräte – zu Verwalterwechsel, Abberufung und den Regeln des WEG." />
+  <meta property="og:image" content="https://klarekante-hausverwaltung.de/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Klare Kante Hausverwaltung – WEG-Verwaltung in Frankfurt am Main" />
+  <meta property="og:url" content="https://klarekante-hausverwaltung.de/ratgeber/" />
+  <meta property="og:site_name" content="Klare Kante Hausverwaltung" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_DE" />
+
+  <!-- Twitter/X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ratgeber für Wohnungseigentümer | Klare Kante" />
+  <meta name="twitter:description" content="Verständliche Artikel für Wohnungseigentümer und Verwaltungsbeiräte – zu Verwalterwechsel, Abberufung und den Regeln des WEG." />
+  <meta name="twitter:image" content="https://klarekante-hausverwaltung.de/og-image.png" />
+  <meta name="twitter:image:alt" content="Klare Kante Hausverwaltung – WEG-Verwaltung in Frankfurt am Main" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="mask-icon" href="/mask-icon.svg" color="#000000" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+
+  <script>document.documentElement.classList.add("js");</script>
+
+  <link rel="stylesheet" href="/fonts.css" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- Ratgeber-Karten: zweispaltig, Titel als Link. -->
+  <style>
+    .ratgeber-cards { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 760px) { .ratgeber-cards { grid-template-columns: 1fr; } }
+    .ratgeber-cards .card h3 a { text-decoration: none; }
+    .ratgeber-cards .card h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .ratgeber-cards .card .card-more { margin-top: 1rem; font-family: var(--font-mono); font-size: 0.85rem; }
+    .ratgeber-cards .card .card-more a { color: var(--sage-deep); }
+  </style>
+
+  <!-- Strukturierte Daten: CollectionPage + BreadcrumbList.
+       Der Betrieb (#business) ist auf der Startseite definiert und wird hier
+       nur per @id referenziert. Nur veröffentlichte Artikel sind gelistet. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://klarekante-hausverwaltung.de/ratgeber/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://klarekante-hausverwaltung.de/" },
+          { "@type": "ListItem", "position": 2, "name": "Ratgeber", "item": "https://klarekante-hausverwaltung.de/ratgeber/" }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://klarekante-hausverwaltung.de/ratgeber/#webpage",
+        "url": "https://klarekante-hausverwaltung.de/ratgeber/",
+        "name": "Ratgeber für Wohnungseigentümer | Klare Kante",
+        "description": "Ratgeber für Wohnungseigentümer und Beiräte: verständliche Artikel zu Verwalterwechsel, Abberufung und WEG-Recht – fachlich geprüft, mit Gesetzesbezug.",
+        "inLanguage": "de-DE",
+        "isPartOf": { "@id": "https://klarekante-hausverwaltung.de/#website" },
+        "publisher": { "@id": "https://klarekante-hausverwaltung.de/#business" },
+        "breadcrumb": { "@id": "https://klarekante-hausverwaltung.de/ratgeber/#breadcrumb" },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "url": "https://klarekante-hausverwaltung.de/ratgeber/hausverwaltung-reagiert-nicht", "name": "Hausverwaltung reagiert nicht – was Eigentümer und Beirat tun können" },
+            { "@type": "ListItem", "position": 2, "url": "https://klarekante-hausverwaltung.de/ratgeber/weg-verwalter-abberufen", "name": "WEG-Verwalter abberufen: Wann und wie (§ 26 Abs. 3 WEG)" }
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+  <script src="/analytics.js"></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <!-- Körnung / Textur-Overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ====================================================================
+       HEADER / NAVIGATION
+       ==================================================================== -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Klare Kante Hausverwaltung – Startseite">
+        <span class="brand-logo-plate">
+          <img class="brand-logo" src="/brand/logo-wordmark-black.svg" alt="Klare Kante Hausverwaltung" width="257" height="74" fetchpriority="high" />
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung</a>
+        <a href="/mietverwaltung-frankfurt">Mietverwaltung</a>
+        <a href="/#leistungen">Leistungen</a>
+        <a href="/#prinzipien">Prinzipien</a>
+        <a href="/#vorteile">Vorteile</a>
+        <a href="/#ablauf">Ablauf</a>
+        <a href="/#ueber">Über uns</a>
+        <a href="/#faq">FAQ</a>
+        <a href="https://portal.klarekante-hausverwaltung.de" target="_blank" rel="noopener noreferrer" class="nav-portal">Kundenportal</a>
+        <a href="/#kontakt" class="nav-cta">Kontakt</a>
+      </nav>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <a href="/#leistungen">Leistungen</a>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a>
+      <a href="/mietverwaltung-frankfurt">Mietverwaltung Frankfurt</a>
+      <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>
+      <a href="/#prinzipien">Prinzipien</a>
+      <a href="/#vorteile">Vorteile</a>
+      <a href="/#ablauf">Ablauf</a>
+      <a href="/#ueber">Über uns</a>
+      <a href="/#faq">FAQ</a>
+      <a href="https://portal.klarekante-hausverwaltung.de" target="_blank" rel="noopener noreferrer" class="mobile-nav-portal">Kundenportal</a>
+      <a href="/#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Ratgeber</span>
+    </nav>
+
+    <!-- ==================================================================
+         EINLEITUNG + ARTIKEL
+         ================================================================== -->
+    <section class="section" id="ratgeber">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ratgeber · Wohnungseigentum</p>
+          <h1 class="section-title">Ratgeber für<br />Wohnungseigentümer.</h1>
+          <p class="section-intro">
+            Hier erklären wir Fragen, die Eigentümer und Verwaltungsbeiräte im Alltag einer
+            Eigentümergemeinschaft beschäftigen – verständlich, mit Bezug auf den Gesetzestext
+            und fachlich geprüft von Nico Springhetti, zertifizierter Verwalter nach § 26a WEG.
+          </p>
+          <p class="section-intro">
+            Die Artikel sind allgemeine Information und ersetzen keine Rechtsberatung. Für Ihre
+            konkrete Situation sprechen Sie uns gern an.
+          </p>
+        </div>
+
+        <div class="cards ratgeber-cards">
+          <article class="card reveal">
+            <span class="card-num">01</span>
+            <h3><a href="/ratgeber/hausverwaltung-reagiert-nicht">Hausverwaltung reagiert nicht – was Eigentümer und Beirat tun können</a></h3>
+            <p>Wie Sie Anliegen dokumentieren, den Beirat einbinden, eine Versammlung verlangen und notfalls ohne den Verwalter einberufen – mit den Regeln aus § 24 WEG.</p>
+            <p class="card-more"><a href="/ratgeber/hausverwaltung-reagiert-nicht">Artikel lesen</a></p>
+          </article>
+
+          <article class="card reveal" data-delay="1">
+            <span class="card-num">02</span>
+            <h3><a href="/ratgeber/weg-verwalter-abberufen">WEG-Verwalter abberufen: Wann und wie (§ 26 Abs. 3 WEG)</a></h3>
+            <p>Abberufung jederzeit per Beschluss, Vertragsende nach spätestens sechs Monaten: Ablauf in Schritten, Checkliste für die Einladung und häufige Fehler.</p>
+            <p class="card-more"><a href="/ratgeber/weg-verwalter-abberufen">Artikel lesen</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         IN VORBEREITUNG  (nur Titel, bewusst nicht verlinkt)
+         ================================================================== -->
+    <section class="section advantages" id="in-vorbereitung">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">In Vorbereitung</p>
+          <h2 class="section-title">Weitere Themen<br />in Vorbereitung.</h2>
+          <p class="section-intro">
+            Diese Artikel schreiben wir gerade. Bis dahin finden Sie Grundlagen auf den Seiten
+            <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>,
+            <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a> und
+            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
+          </p>
+        </div>
+
+        <ul class="advantage-list">
+          <li><span class="a-mark" aria-hidden="true"></span>Jahresabrechnung fehlt – was Eigentümer tun können</li>
+          <li><span class="a-mark" aria-hidden="true"></span>Checkliste Verwalterwechsel</li>
+          <li><span class="a-mark" aria-hidden="true"></span>Verwalterangebote vergleichen</li>
+          <li><span class="a-mark" aria-hidden="true"></span>Versammlung einberufen ohne Verwalter</li>
+          <li><span class="a-mark" aria-hidden="true"></span>Zertifizierter Verwalter (§ 26a WEG)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         WECHSELANGEBOT  (Formular liegt auf der Startseite – hier verlinkt)
+         ================================================================== -->
+    <section class="section contact" id="angebot">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <p class="section-kicker light">Wechselangebot</p>
+          <h2 class="section-title light">Unterlagen für ein<br />Wechselangebot senden.</h2>
+          <p class="contact-intro">
+            Ihre Gemeinschaft denkt über eine neue Verwaltung nach? Für ein Angebot genügen wenige
+            Angaben: Anzahl der Einheiten, Lage der Immobilie, aktuelle Jahresabrechnung oder
+            Wirtschaftsplan und – falls vorhanden – die Teilungserklärung.
+          </p>
+          <p class="contact-intro">
+            Sie sind selbst Verwalter und suchen eine Nachfolge für Ihren Bestand? Dazu mehr unter
+            <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="c-label">Telefon</span>
+              <a href="tel:+496986007411">069 8600 7411</a>
+            </li>
+            <li>
+              <span class="c-label">E-Mail</span>
+              <a href="mailto:info@klarekante-hausverwaltung.de">info@klarekante-hausverwaltung.de</a>
+            </li>
+            <li>
+              <span class="c-label">Adresse</span>
+              <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
+            </li>
+            <li>
+              <span class="c-label">Geschäftszeiten</span>
+              <span>Mo–Fr 09:00–17:00 Uhr</span>
+            </li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="/#kontakt" class="btn btn-primary">Unterlagen für ein Wechselangebot senden</a>
+            <a href="/" class="btn btn-ghost">Zur Startseite</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================================================================
+       FOOTER
+       ================================================================== -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo-plate">
+          <img class="brand-logo footer-logo" src="/brand/logo-wordmark-black.svg" alt="" width="222" height="64" loading="lazy" />
+        </span>
+        <p class="footer-claim">Keine Ausreden. Keine leeren Versprechen. Klare Kommunikation. Klare Entscheidungen. Klare Ergebnisse.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer-Navigation">
+        <a href="/">Hausverwaltung Frankfurt</a>
+        <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a>
+        <a href="/mietverwaltung-frankfurt">Mietverwaltung Frankfurt</a>
+        <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>
+        <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
+        <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
+        <a href="/#leistungen">Leistungen</a>
+        <a href="/#ueber">Über uns</a>
+        <a href="/#kontakt">Kontakt</a>
+      </nav>
+
+      <nav class="footer-legal" aria-label="Rechtliches">
+        <a href="/impressum">Impressum</a>
+        <a href="/datenschutz">Datenschutz</a>
+        <a href="/support/">Support</a>
+        <a href="#" data-consent-open>Cookie-Einstellungen</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+    </div>
+  </footer>
+
+  <div id="consent-banner" class="consent-banner" role="dialog" aria-label="Einwilligung zur Werbemessung" hidden>
+    <p>
+      Wir möchten messen, ob Anfragen über unsere Google-Anzeigen zustande kommen. Dafür setzt
+      Google Cookies. Das geschieht nur mit Ihrer Einwilligung, die Sie jederzeit widerrufen
+      können. <a href="/datenschutz#google-ads">Details in der Datenschutzerklärung</a>
+    </p>
+    <div class="consent-actions">
+      <button type="button" id="consent-decline" class="btn btn-ghost">Ablehnen</button>
+      <button type="button" id="consent-accept" class="btn btn-ghost">Akzeptieren</button>
+    </div>
+  </div>
+  <script src="/consent.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>

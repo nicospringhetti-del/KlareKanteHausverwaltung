@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Altstadt",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in der Frankfurter Altstadt tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend, die Altstadt ist von dort in wenigen Minuten erreichbar. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "In unserem Haus gibt es eine Gaststätte im Erdgeschoss. Wie wird abgerechnet?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in der Altstadt ab?",
+            "name": "Welche Gebäude prägen den Wohnungsbestand der Altstadt?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir übernehmen die Abstimmung mit der bisherigen Verwaltung und sagen offen, wenn Unterlagen fehlen."
+              "text": "Nach der Zerstörung 1944 wurde die Altstadt in den 1950er Jahren überwiegend mit schlichten Wohnbauten neu bebaut. Hinzu kommen die rekonstruierte Ostzeile am Römerberg aus den 1980er Jahren und die Häuser des Dom-Römer-Projekts, die 2018 fertiggestellt wurden."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was ist bei Arbeiten an Häusern in der Altstadt organisatorisch zu beachten?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Die Altstadt ist eng bebaut und stark besucht. Anlieferungen, Gerüste und Container müssen meist mit der Stadt abgestimmt werden, und Bewohner sowie Gewerbemieter sollten früh informiert werden."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Altstadt</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,41 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Altstadt im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Die Altstadt besteht überwiegend aus Wohnbauten des Wiederaufbaus der 1950er Jahre, ergänzt durch die rekonstruierte Römerberg-Ostzeile und die zwischen 2012 und 2018 entstandene Neue Altstadt. Durch die zentrale Lage sind Logistik und Erhaltung besonderer Bauteile wichtige Themen.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 1 (Innenstadt I)</dd>
+            <dt>Lage</dt><dd>Die Altstadt ist mit rund 0,5 km² der kleinste Frankfurter Stadtteil; sie liegt am nördlichen Mainufer, wird von der Innenstadt umschlossen und liegt Sachsenhausen gegenüber.</dd>
+            <dt>Nahverkehr</dt><dd>U4 und U5 (Dom/Römer); Straßenbahn 11, 12 und 14 (Altstadtstrecke Bethmannstraße–Braubachstraße–Battonnstraße); S-/U-Bahn-Knoten Hauptwache und Konstablerwache in der Nähe</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Schlichte Wohn- und Zweckbauten aus dem Wiederaufbau der 1950er Jahre nach der weitgehenden Zerstörung im März 1944</li>
+            <li>Rekonstruierte Fachwerkhäuser der Römerberg-Ostzeile (1981–1983)</li>
+            <li>Neue Altstadt aus dem Dom-Römer-Projekt (2012–2018) mit 35 Häusern, davon 15 Rekonstruktionen und 20 Neubauten</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Altstadt achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>1950er-Jahre-Wiederaufbau: Sanierung von Fenstern, Dächern, Leitungen und Dämmung planen</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Rekonstruierte Fachwerk- und Neubauten in der Neuen Altstadt: besondere Bauteile und Materialien in der Wartung berücksichtigen</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Lage im touristischen Zentrum: Zugänglichkeit für Handwerker, Anlieferung und Müllentsorgung organisieren</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Altstadt" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Altstadt</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +315,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Bei Gestaltungs- oder Denkmalauflagen: Genehmigungsfrage vor dem Beschluss klären.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Enge Baustellen: Gerüst, Anlieferung und Zufahrt früh mit der Stadt abstimmen.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Bauliche Veränderungen sauber beschließen und dokumentieren.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +363,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. In kleinen Gemeinschaften mit Gewerbeanteil kommt die Abrechnungslogik hinzu: Mehrere Kostenkreise bedeuten mehr Aufwand als ein reines Wohnhaus gleicher Größe. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. In kleinen Gemeinschaften mit Gewerbeanteil kommt die Abrechnungslogik hinzu: Mehrere Kostenkreise bedeuten mehr Aufwand als ein reines Wohnhaus gleicher Größe. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +381,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In der Altstadt kommt oft hinzu, dass die Abrechnung der Gewerbeeinheit seit Jahren nicht mehr zur Teilungserklärung passt und niemand es bemerkt hat.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In der Altstadt kommt oft hinzu, dass die Abrechnung der Gewerbeeinheit seit Jahren nicht mehr zur Teilungserklärung passt und niemand es bemerkt hat. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +396,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Bei gemischt genutzten Häusern gehört die saubere Trennung der Kostenkreise für Wohnen und Gewerbe zur laufenden Arbeit dazu. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Bei gemischt genutzten Häusern gehört die saubere Trennung der Kostenkreise für Wohnen und Gewerbe zur laufenden Arbeit dazu. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-innenstadt">WEG-Verwaltung in der Innenstadt</a>,
             <a href="/weg-verwaltung-frankfurt-bahnhofsviertel">WEG-Verwaltung im Bahnhofsviertel</a> und
@@ -389,13 +421,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in der Frankfurter Altstadt tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend, die Altstadt ist von dort in wenigen Minuten erreichbar. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>In unserem Haus gibt es eine Gaststätte im Erdgeschoss. Wie wird abgerechnet?</summary>
             <p>
               Maßgeblich ist die Teilungserklärung. Sie legt fest, welche Kosten nach Miteigentumsanteilen verteilt werden und welche die Gewerbeeinheit allein trägt – etwa bei getrennter Technik oder eigenem Zugang. Wir rechnen danach ab und weisen darauf hin, wenn die Regelung erkennbar nicht mehr zur tatsächlichen Nutzung passt. Eine Änderung der Verteilung beschließt die Gemeinschaft, nicht der Verwalter.
@@ -410,9 +435,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in der Altstadt ab?</summary>
+            <summary>Welche Gebäude prägen den Wohnungsbestand der Altstadt?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir übernehmen die Abstimmung mit der bisherigen Verwaltung und sagen offen, wenn Unterlagen fehlen.
+              Nach der Zerstörung 1944 wurde die Altstadt in den 1950er Jahren überwiegend mit schlichten Wohnbauten neu bebaut. Hinzu kommen die rekonstruierte Ostzeile am Römerberg aus den 1980er Jahren und die Häuser des Dom-Römer-Projekts, die 2018 fertiggestellt wurden.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Was ist bei Arbeiten an Häusern in der Altstadt organisatorisch zu beachten?</summary>
+            <p>
+              Die Altstadt ist eng bebaut und stark besucht. Anlieferungen, Gerüste und Container müssen meist mit der Stadt abgestimmt werden, und Bewohner sowie Gewerbemieter sollten früh informiert werden.
             </p>
           </details>
         </div>
@@ -446,13 +478,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +623,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +653,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +668,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Riederwald",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Riederwald tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend und damit in unmittelbarer Nachbarschaft. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind kurzfristig möglich."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Sind die Fenster Gemeinschaftseigentum oder gehören sie zur Wohnung?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG im Riederwald ab?",
+            "name": "Welche Satzung gilt für die westliche Riederwaldsiedlung?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir erfassen zu Beginn den Zustand der Gebäudehülle, damit die Erhaltungsplanung auf Tatsachen beruht."
+              "text": "Seit 2005 gilt die Erhaltungssatzung E43 „Westliche Riederwaldsiedlung“. Sie dient sowohl dem Erhalt der städtebaulichen Eigenart als auch dem Erhalt der Zusammensetzung der Wohnbevölkerung (§ 172 Abs. 1 Nr. 1 und Nr. 2 BauGB). Dadurch können bauliche Maßnahmen und bestimmte Modernisierungen genehmigungspflichtig sein; die Einzelheiten sollten vorab mit der Stadt geklärt werden."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was ist bei Arbeiten an denkmalgeschützten Häusern im Riederwald zu beachten?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Der älteste, westliche Teil der Siedlung steht seit 2006 unter Denkmalschutz. Veränderungen an Kulturdenkmälern bedürfen nach dem Hessischen Denkmalschutzgesetz in der Regel einer Genehmigung der Denkmalschutzbehörde. Eigentümergemeinschaften sollten diese Abstimmung vor der Beschlussfassung über konkrete Maßnahmen einplanen."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Riederwald</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,47 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Riederwald im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Der Riederwald ist eine Arbeitersiedlung, die ab 1909 entstand und 1926/27 nach einem Entwurf von Ernst May ergänzt wurde. Der westliche Siedlungsteil steht unter Denkmalschutz und liegt zugleich im Geltungsbereich einer Erhaltungssatzung, die auch dem Milieuschutz dient.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 11 (Ost)</dd>
+            <dt>Lage</dt><dd>Der Riederwald liegt im Frankfurter Osten zwischen Seckbach im Norden, Fechenheim im Süden, Bornheim im Nordwesten und dem Ostpark jenseits der A 661.</dd>
+            <dt>Nahverkehr</dt><dd>U-Bahn-Linien U4 und U7 (Stationen Johanna-Tesch-Platz und Schäfflestraße).</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Älteste, westliche Riederwaldsiedlung des Volks-, Bau- und Sparvereins (ab 1909): zweigeschossige Doppelhausgruppen mit Mansarddächern im „Heimatstil“</li>
+            <li>Expressionistische Mehrgeschosshäuser mit torartigen Durchgängen (ab 1914 bis in die 1920er Jahre)</li>
+            <li>Ergänzung nach Gesamtentwurf von Ernst May und Herbert Boehm (1926/27) im Ostteil, vor allem um die Lassallestraße, mit Engelsplatz</li>
+            <li>Wiederaufbau durch die Aktienbaugesellschaft für kleine Wohnungen (1949–1955)</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E43 „Westliche Riederwaldsiedlung“: städtebauliche Eigenart und Milieuschutz (§ 172 Abs. 1 Nr. 1 und 2 BauGB), in Kraft seit 18.01.2005 (gilt für den festgelegten Teilbereich)</li>
+            <li>Denkmalschutz für den ältesten, westlichen Teil der Riederwaldsiedlung seit März 2006 (laut Ernst-May-Gesellschaft)</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Riederwald achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Doppelter Genehmigungsvorbehalt in der westlichen Siedlung: städtebauliche Erhaltung und Milieuschutz (Zusammensetzung der Wohnbevölkerung)</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Denkmalrechtliche Abstimmung bei Dach-, Fenster- und Fassadenarbeiten im denkmalgeschützten Siedlungsteil</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Sanierung historischer Bausubstanz von 1909 bis 1955 (Mansarddächer, Mauerwerk, Haustechnik)</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Riederwald" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Riederwald</a> · <a href="https://ernst-may-gesellschaft.de/fileadmin/Redakteure/Seiten_Anlagen/DNF/Wohnsiedlungen/Riederwald/riederwald_A4.pdf" rel="noopener" target="_blank">ernst-may-gesellschaft.de: riederwald A4</a> · <a href="https://planas.frankfurt.de/wfs/erhaltungssatzungen" rel="noopener" target="_blank">planas.frankfurt.de: erhaltungssatzungen</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +321,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Schallschutzklasse und Wärmeschutz gemeinsam festlegen, nicht nacheinander.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Lüftungskonzept mitdenken: dichte Fenster verändern das Feuchteverhalten im Haus.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Dach, Fassade und Heizung in dieselbe Erhaltungsplanung aufnehmen.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +369,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. In kleineren Gemeinschaften wie hier verteilt sich der Grundaufwand auf wenige Einheiten, was den Betrag je Einheit erhöht. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. In kleineren Gemeinschaften wie hier verteilt sich der Grundaufwand auf wenige Einheiten, was den Betrag je Einheit erhöht. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +387,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. Im Riederwald kommt häufig hinzu, dass über Jahre einzeln getauscht wurde und die Gemeinschaft jetzt ein uneinheitliches Gebäude hat.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            Im Riederwald kommt häufig hinzu, dass über Jahre einzeln getauscht wurde und die Gemeinschaft jetzt ein uneinheitliches Gebäude hat. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +402,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Bei Maßnahmen an der Gebäudehülle legen wir die Anforderungen fest, bevor Angebote eingeholt werden. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Bei Maßnahmen an der Gebäudehülle legen wir die Anforderungen fest, bevor Angebote eingeholt werden. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-fechenheim">WEG-Verwaltung in Fechenheim</a>,
             <a href="/weg-verwaltung-frankfurt-seckbach">WEG-Verwaltung in Seckbach</a> und
@@ -389,13 +427,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Riederwald tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend und damit in unmittelbarer Nachbarschaft. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind kurzfristig möglich.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Sind die Fenster Gemeinschaftseigentum oder gehören sie zur Wohnung?</summary>
             <p>
               In aller Regel gehören Fenster einschließlich Rahmen zum Gemeinschaftseigentum, weil sie Teil der Gebäudehülle sind – unabhängig davon, dass nur eine Wohnung sie nutzt. Abweichende Regelungen in der Teilungserklärung sind möglich und kommen vor. Wir prüfen den konkreten Wortlaut, denn davon hängt ab, wer den Austausch bezahlt.
@@ -410,9 +441,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG im Riederwald ab?</summary>
+            <summary>Welche Satzung gilt für die westliche Riederwaldsiedlung?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir erfassen zu Beginn den Zustand der Gebäudehülle, damit die Erhaltungsplanung auf Tatsachen beruht.
+              Seit 2005 gilt die Erhaltungssatzung E43 „Westliche Riederwaldsiedlung“. Sie dient sowohl dem Erhalt der städtebaulichen Eigenart als auch dem Erhalt der Zusammensetzung der Wohnbevölkerung (§ 172 Abs. 1 Nr. 1 und Nr. 2 BauGB). Dadurch können bauliche Maßnahmen und bestimmte Modernisierungen genehmigungspflichtig sein; die Einzelheiten sollten vorab mit der Stadt geklärt werden.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Was ist bei Arbeiten an denkmalgeschützten Häusern im Riederwald zu beachten?</summary>
+            <p>
+              Der älteste, westliche Teil der Siedlung steht seit 2006 unter Denkmalschutz. Veränderungen an Kulturdenkmälern bedürfen nach dem Hessischen Denkmalschutzgesetz in der Regel einer Genehmigung der Denkmalschutzbehörde. Eigentümergemeinschaften sollten diese Abstimmung vor der Beschlussfassung über konkrete Maßnahmen einplanen.
             </p>
           </details>
         </div>
@@ -446,13 +484,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +629,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +659,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +674,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

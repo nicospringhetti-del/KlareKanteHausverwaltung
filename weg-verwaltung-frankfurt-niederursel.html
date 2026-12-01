@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Niederursel",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Niederursel tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; Niederursel betreuen wir als Teil des nördlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Ich wohne nicht in Frankfurt. Wie bleibe ich informiert?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in Niederursel ab?",
+            "name": "Was ist bei Häusern im alten Ortskern von Niederursel zu beachten?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir stellen die Unterlagen anschließend digital bereit, damit alle Eigentümer unabhängig vom Wohnort Zugriff haben."
+              "text": "Im Ortskern stehen viele Gebäude unter Denkmalschutz. Veränderungen an geschützten Gebäuden bedürfen nach dem Hessischen Denkmalschutzgesetz grundsätzlich einer Genehmigung. Eigentümergemeinschaften sollten vor einem Beschluss über Fenster-, Dach- oder Fassadenarbeiten klären, ob ihr Gebäude betroffen ist."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Welche U-Bahn-Linien fahren in Niederursel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Niederursel halten die Linien U3, U8 und U9; die Station Niederursel liegt im alten Ortskern."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Niederursel</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,47 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Niederursel im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Niederursel im Frankfurter Nordwesten verbindet einen historischen Ortskern mit vielen denkmalgeschützten Häusern mit Teilen der Nordweststadt und dem Mertonviertel. Die U-Bahn-Linien U3, U8 und U9 binden den Stadtteil an.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 8 (Nord-West)</dd>
+            <dt>Lage</dt><dd>Niederursel liegt am Unterlauf des Urselbachs im Frankfurter Nordwesten und grenzt an Steinbach, Oberursel, Kalbach-Riedberg, Eschersheim, Heddernheim und Praunheim.</dd>
+            <dt>Nahverkehr</dt><dd>U-Bahn-Linien U3, U8 und U9 (Station Niederursel im alten Ortskern).</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Historischer Ortskern mit barocken Rathäusern (1716 und 1718) und zahlreichen denkmalgeschützten Häusern</li>
+            <li>Nordweststadt: in den 1960er Jahren errichtete Großsiedlung, die teilweise auf Niederurseler Gemarkung liegt</li>
+            <li>Siedlung Wiesenau mit Villen aus der Zeit um 1910 (Jugendstil, Neorenaissance, Neoklassizismus)</li>
+            <li>Mertonviertel (Stadtbezirk Riedwiese-Mertonviertel)</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E27 „Niederursel“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 23.12.2008 (gilt für den festgelegten Teilbereich)</li>
+            <li>Historischer Ortskern Niederursel – laut Liste der Kulturdenkmäler das größte geschlossene Ensemble denkmalgeschützter Häuser in Frankfurt</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Niederursel achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Denkmalgeschützte Häuser im Ortskern: bauliche Veränderungen vorab mit der Denkmalbehörde abstimmen.</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Nordweststadt-Bestand der 1960er Jahre: Sanierung von Haustechnik, Fassaden und Gemeinschaftsflächen planen.</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Sehr unterschiedliche Baualter im Stadtteil: Instandhaltungsplanung und Rücklagen am konkreten Gebäude ausrichten.</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Niederursel" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Niederursel</a> · <a href="https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Frankfurt-Niederursel" rel="noopener" target="_blank">de.wikipedia.org: Liste der Kulturdenkmäler in Frankfurt Niederursel</a> · <a href="https://de.wikipedia.org/wiki/Frankfurt-Nordweststadt" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Nordweststadt</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +321,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Unterlagen digital bereitstellen, damit auch auswärtige Eigentümer sie einsehen können.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Einladungen und Beschlussvorlagen so aufbereiten, dass Vertretung möglich ist.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Erreichbarkeit nicht an Öffnungszeiten vor Ort binden.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +369,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. Gemeinschaften mit vielen auswärtigen Eigentümern erzeugen mehr schriftliche Abstimmung, dafür weniger kurzfristige Vor-Ort-Termine. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. Gemeinschaften mit vielen auswärtigen Eigentümern erzeugen mehr schriftliche Abstimmung, dafür weniger kurzfristige Vor-Ort-Termine. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +387,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In Niederursel hören wir häufig, dass auswärtige Eigentümer über Monate keine Antwort bekommen haben.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In Niederursel hören wir häufig, dass auswärtige Eigentümer über Monate keine Antwort bekommen haben. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +402,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Dass alle Unterlagen jederzeit digital einsehbar sind, ist bei verstreuter Eigentümerschaft kein Komfort, sondern Voraussetzung. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Dass alle Unterlagen jederzeit digital einsehbar sind, ist bei verstreuter Eigentümerschaft kein Komfort, sondern Voraussetzung. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-riedberg">WEG-Verwaltung am Riedberg</a>,
             <a href="/weg-verwaltung-frankfurt-heddernheim">WEG-Verwaltung in Heddernheim</a> und
@@ -389,13 +427,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Niederursel tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; Niederursel betreuen wir als Teil des nördlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Ich wohne nicht in Frankfurt. Wie bleibe ich informiert?</summary>
             <p>
               Über das digitale Eigentümerportal: Dort liegen Jahresabrechnung, Wirtschaftsplan, Protokolle, Beschlüsse und Verträge jederzeit abrufbar. Einladungen und Beschlussvorlagen bereiten wir so auf, dass Sie auch ohne Teilnahme entscheiden können, wie Sie vertreten werden möchten. Rückfragen beantworten wir schriftlich.
@@ -410,9 +441,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in Niederursel ab?</summary>
+            <summary>Was ist bei Häusern im alten Ortskern von Niederursel zu beachten?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir stellen die Unterlagen anschließend digital bereit, damit alle Eigentümer unabhängig vom Wohnort Zugriff haben.
+              Im Ortskern stehen viele Gebäude unter Denkmalschutz. Veränderungen an geschützten Gebäuden bedürfen nach dem Hessischen Denkmalschutzgesetz grundsätzlich einer Genehmigung. Eigentümergemeinschaften sollten vor einem Beschluss über Fenster-, Dach- oder Fassadenarbeiten klären, ob ihr Gebäude betroffen ist.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Welche U-Bahn-Linien fahren in Niederursel?</summary>
+            <p>
+              In Niederursel halten die Linien U3, U8 und U9; die Station Niederursel liegt im alten Ortskern.
             </p>
           </details>
         </div>
@@ -446,13 +484,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +629,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +659,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +674,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

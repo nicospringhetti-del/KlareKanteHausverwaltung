@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Ginnheim",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Ginnheim tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; Ginnheim betreuen wir als Teil des nördlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Warum wird ein Teil der Heizkosten nach Fläche und nicht nach Verbrauch verteilt?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in Ginnheim ab?",
+            "name": "Ist die Siedlung Höhenblick denkmalgeschützt?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir prüfen zu Beginn die Verträge mit Messdienstleister und Wärmeversorger auf Laufzeit und Konditionen."
+              "text": "Die Siedlung Höhenblick ist in der Liste der Kulturdenkmäler in Frankfurt-Ginnheim aufgeführt. Veränderungen an Kulturdenkmälern bedürfen nach dem Hessischen Denkmalschutzgesetz grundsätzlich einer Genehmigung. Vor Fenstertausch, Dämmung oder Fassadenarbeiten sollte die Eigentümergemeinschaft daher den Denkmalstatus und die Anforderungen mit dem Denkmalamt klären."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was ist die Steubensiedlung in Ginnheim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Die Friedrich-Wilhelm-von-Steuben-Siedlung wurde 1954/55 für die US-Streitkräfte errichtet und umfasst 17 Gebäude mit 268 Wohnungen. Wie bei vielen Bauten dieser Zeit stehen dort typischerweise Fragen der energetischen Modernisierung und der Erneuerung der Haustechnik an."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Ginnheim</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,47 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Ginnheim im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Ginnheim liegt im Frankfurter Nordwesten oberhalb der Nidda und ist über U1, U9 und die Straßenbahn 16 angebunden. Prägend sind die Ernst-May-Siedlung Höhenblick aus den 1920er Jahren und Wohnsiedlungen der 1950er Jahre.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 9 (Mitte-Nord)</dd>
+            <dt>Lage</dt><dd>Ginnheim liegt etwa 3 km nordwestlich der Hauptwache auf einer Terrasse südlich der Nidda, zwischen Eschersheim, Dornbusch, Bockenheim, Hausen und Praunheim.</dd>
+            <dt>Nahverkehr</dt><dd>U-Bahn-Linien U1 und U9 sowie Straßenbahnlinie 16, jeweils mit Endpunkt in Ginnheim.</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Siedlung Höhenblick (Ernst May, „Neues Frankfurt“): 1926/27, rund 100 Einfamilienhäuser an Fuchshohl, Kurhessenstraße und Höhenblick</li>
+            <li>Friedrich-Wilhelm-von-Steuben-Siedlung: 1954/55 für die US-Streitkräfte gebaut, 17 Gebäude mit 268 Wohnungen</li>
+            <li>Wohnsiedlung Friede (Hügelstraße): nach dem Zweiten Weltkrieg von der Bank deutscher Länder errichtet</li>
+            <li>Alt-Ginnheim mit Fränkischer Hofreite Woogstraße 43 (17. Jahrhundert)</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E20 „Ginnheim“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 20.01.1998 (gilt für den festgelegten Teilbereich)</li>
+            <li>Siedlung Höhenblick (1926/27) – in der Liste der Kulturdenkmäler in Frankfurt-Ginnheim aufgeführt</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Ginnheim achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Denkmalgeschützte Siedlung Höhenblick: Fenster, Dämmung und Fassaden nur nach Abstimmung mit der Denkmalbehörde ändern.</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Ehemalige US-Siedlung der 1950er Jahre: Modernisierung von Gebäudehülle und Haustechnik planvoll angehen.</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Historische Einzelbauten im Ortskern: Denkmalstatus vor jeder Baumaßnahme klären.</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Ginnheim" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Ginnheim</a> · <a href="https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Frankfurt-Ginnheim" rel="noopener" target="_blank">de.wikipedia.org: Liste der Kulturdenkmäler in Frankfurt Ginnheim</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +321,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Verteilerschlüssel und Grundkostenanteil auf Zulässigkeit und Plausibilität prüfen.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Zählerstände, Ausfälle und Schätzungen dokumentieren und hinterfragen.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Heizungsanlage, Fenster und Gebäudehülle als Zusammenhang planen.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +369,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. Anlagen mit zentraler Wärmeversorgung und Verbrauchserfassung erzeugen zusätzlichen Prüf- und Abrechnungsaufwand. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. Anlagen mit zentraler Wärmeversorgung und Verbrauchserfassung erzeugen zusätzlichen Prüf- und Abrechnungsaufwand. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +387,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In Ginnheim ist ein häufiger Anlass, dass die Jahresabrechnung Jahr für Jahr unverständlich bleibt und Nachfragen nicht beantwortet werden.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In Ginnheim ist ein häufiger Anlass, dass die Jahresabrechnung Jahr für Jahr unverständlich bleibt und Nachfragen nicht beantwortet werden. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +402,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Die Prüfung der Heizkostenabrechnung vor Übernahme in die Jahresabrechnung gehört bei zentral beheizten Anlagen zur laufenden Arbeit. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Die Prüfung der Heizkostenabrechnung vor Übernahme in die Jahresabrechnung gehört bei zentral beheizten Anlagen zur laufenden Arbeit. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-dornbusch">WEG-Verwaltung im Dornbusch</a>,
             <a href="/weg-verwaltung-frankfurt-eschersheim">WEG-Verwaltung in Eschersheim</a> und
@@ -389,13 +427,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Ginnheim tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; Ginnheim betreuen wir als Teil des nördlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Warum wird ein Teil der Heizkosten nach Fläche und nicht nach Verbrauch verteilt?</summary>
             <p>
               Weil ein Teil der Wärme unabhängig vom individuellen Verbrauch entsteht: Leitungsverluste, beheizte Gemeinschaftsflächen, Bereitstellung der Anlage. Die Heizkostenverordnung gibt deshalb vor, dass ein Teil nach Verbrauch und ein Teil nach Fläche oder umbautem Raum verteilt wird, innerhalb bestimmter Grenzen. Welcher Schlüssel für Ihre Anlage gilt und ob er zulässig ist, prüfen wir und weisen ihn in der Abrechnung aus.
@@ -410,9 +441,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in Ginnheim ab?</summary>
+            <summary>Ist die Siedlung Höhenblick denkmalgeschützt?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir prüfen zu Beginn die Verträge mit Messdienstleister und Wärmeversorger auf Laufzeit und Konditionen.
+              Die Siedlung Höhenblick ist in der Liste der Kulturdenkmäler in Frankfurt-Ginnheim aufgeführt. Veränderungen an Kulturdenkmälern bedürfen nach dem Hessischen Denkmalschutzgesetz grundsätzlich einer Genehmigung. Vor Fenstertausch, Dämmung oder Fassadenarbeiten sollte die Eigentümergemeinschaft daher den Denkmalstatus und die Anforderungen mit dem Denkmalamt klären.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Was ist die Steubensiedlung in Ginnheim?</summary>
+            <p>
+              Die Friedrich-Wilhelm-von-Steuben-Siedlung wurde 1954/55 für die US-Streitkräfte errichtet und umfasst 17 Gebäude mit 268 Wohnungen. Wie bei vielen Bauten dieser Zeit stehen dort typischerweise Fragen der energetischen Modernisierung und der Erneuerung der Haustechnik an.
             </p>
           </details>
         </div>
@@ -446,13 +484,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +629,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +659,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +674,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

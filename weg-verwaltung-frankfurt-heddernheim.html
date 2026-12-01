@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Heddernheim",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Heddernheim tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; Heddernheim und die angrenzende Nordweststadt betreuen wir als Teil des nördlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Was passiert, wenn ein Eigentümer sein Hausgeld nicht zahlt?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in Heddernheim ab?",
+            "name": "Steht die Römerstadt unter Denkmalschutz?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir stellen zu Beginn den Stand der Konten, der Rücklage und der offenen Forderungen fest und legen ihn der Gemeinschaft vor."
+              "text": "Ja, die Siedlung Römerstadt ist als Gesamtanlage in der Liste der Kulturdenkmäler aufgeführt. Für Veränderungen am äußeren Erscheinungsbild, etwa an Fenstern, Fassaden oder Dächern, ist deshalb in der Regel eine denkmalschutzrechtliche Genehmigung erforderlich. Eigentümergemeinschaften sollten Maßnahmen frühzeitig mit dem Denkmalamt der Stadt Frankfurt abstimmen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Gehört die Nordweststadt zu Heddernheim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Die Nordweststadt ist kein eigener Stadtteil. Sie liegt auf den Gemarkungen von Heddernheim und Niederursel sowie zu einem kleinen Teil von Praunheim und gehört politisch zum Ortsbezirk 8."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Heddernheim</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,48 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Heddernheim im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Heddernheim liegt im Frankfurter Nordwesten an der Nidda und ist mit fünf U-Bahn-Linien gut angebunden. Die Ernst-May-Siedlung Römerstadt und der historische Ortskern stehen als Gesamtanlagen unter Denkmalschutz, hinzu kommt ein Teil der Nordweststadt.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 8 (Nord-West)</dd>
+            <dt>Lage</dt><dd>Heddernheim liegt am rechten Ufer eines Niddabogens zwischen Niederursel und Praunheim im Norden und Westen und Eschersheim auf der anderen Niddaseite.</dd>
+            <dt>Nahverkehr</dt><dd>U-Bahn-Linien U1, U2, U3, U8 und U9 (u. a. Heddernheim, Zeilweg, Sandelmühle, Heddernheimer Landstraße, Nordwestzentrum, Römerstadt).</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Siedlung Römerstadt (Ernst May): Ende der 1920er Jahre, im westlichen Stadtbezirk</li>
+            <li>Nordweststadt (Planung Walter Schwagenscheidt und Tassilo Sittmann): in den 1960er Jahren errichtet, liegt überwiegend auf Heddernheimer und Niederurseler Gemarkung</li>
+            <li>Historischer Ortskern Alt-Heddernheim mit dem Neuen Schloss (Haupttrakt 1740)</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E23 „Heddernheim“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 01.12.2009 (gilt für den festgelegten Teilbereich)</li>
+            <li>Erhaltungssatzung E7 „Behelfsheime und Gedenkstätte "Arbeitserziehungslager Heddernheim" Am Oberschelder Weg“: städtebauliche Eigenart und Milieuschutz (§ 172 Abs. 1 Nr. 1 und 2 BauGB), in Kraft seit 30.04.1991 (gilt für den festgelegten Teilbereich)</li>
+            <li>Gesamtanlage Siedlung Römerstadt (u. a. Am Forum, An der Ringmauer, Hadrianstraße, Im Burgfeld, Im Heidenfeld, In der Römerstadt, Mithrasstraße)</li>
+            <li>Gesamtanlage Historischer Ortskern Heddernheim (Alt-Heddernheim, Diezer Straße, Oranienstraße)</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Heddernheim achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Römerstadt und alter Ortskern sind Gesamtanlagen: Fenster, Fassaden, Dächer und Dämmung nur nach Abstimmung mit der Denkmalbehörde ändern.</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Großsiedlung Nordweststadt aus den 1960er Jahren: Modernisierungsbedarf an Gebäudetechnik und Gebäudehülle planvoll angehen.</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Lage am Niddabogen: Versicherungsschutz und Vorsorge gegen Starkregen und Wassereintritt prüfen.</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Heddernheim" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Heddernheim</a> · <a href="https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Frankfurt-Heddernheim" rel="noopener" target="_blank">de.wikipedia.org: Liste der Kulturdenkmäler in Frankfurt Heddernheim</a> · <a href="https://de.wikipedia.org/wiki/Frankfurt-Nordweststadt" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Nordweststadt</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +322,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Rückstände früh und konsequent anmahnen – im Interesse aller Zahlenden.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Erhaltungsrücklage getrennt führen und ihre Entwicklung transparent ausweisen.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Große Maßnahmen auf Liquidität und Finanzierbarkeit prüfen, bevor beschlossen wird.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +370,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. In großen Gemeinschaften sinkt der Betrag je Einheit, der Aufwand für Buchhaltung, Zahlungsüberwachung und Mahnwesen steigt dagegen mit der Zahl der Einheiten. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. In großen Gemeinschaften sinkt der Betrag je Einheit, der Aufwand für Buchhaltung, Zahlungsüberwachung und Mahnwesen steigt dagegen mit der Zahl der Einheiten. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +388,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In großen Anlagen kommt häufig hinzu, dass Rückstände über Jahre aufgelaufen sind, ohne dass jemand sie verfolgt hat.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In großen Anlagen kommt häufig hinzu, dass Rückstände über Jahre aufgelaufen sind, ohne dass jemand sie verfolgt hat. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +403,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Buchhaltung, Zahlungsüberwachung und ein geordnetes Mahnwesen gehören bei größeren Gemeinschaften zum Kern der laufenden Arbeit. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Buchhaltung, Zahlungsüberwachung und ein geordnetes Mahnwesen gehören bei größeren Gemeinschaften zum Kern der laufenden Arbeit. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-niederursel">WEG-Verwaltung in Niederursel</a>,
             <a href="/weg-verwaltung-frankfurt-praunheim">WEG-Verwaltung in Praunheim</a> und
@@ -389,13 +428,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Heddernheim tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; Heddernheim und die angrenzende Nordweststadt betreuen wir als Teil des nördlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Was passiert, wenn ein Eigentümer sein Hausgeld nicht zahlt?</summary>
             <p>
               Zunächst erinnern wir zeitnah und sachlich, denn häufig ist es ein Versehen. Bleibt der Rückstand, folgt ein gestuftes Mahnverfahren. Für weitergehende Schritte braucht es einen Beschluss der Gemeinschaft; bis dahin informieren wir über die Höhe der offenen Forderungen. Entscheidend ist die Geschwindigkeit: Je früher reagiert wird, desto seltener wird daraus ein größerer Ausfall.
@@ -410,9 +442,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in Heddernheim ab?</summary>
+            <summary>Steht die Römerstadt unter Denkmalschutz?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir stellen zu Beginn den Stand der Konten, der Rücklage und der offenen Forderungen fest und legen ihn der Gemeinschaft vor.
+              Ja, die Siedlung Römerstadt ist als Gesamtanlage in der Liste der Kulturdenkmäler aufgeführt. Für Veränderungen am äußeren Erscheinungsbild, etwa an Fenstern, Fassaden oder Dächern, ist deshalb in der Regel eine denkmalschutzrechtliche Genehmigung erforderlich. Eigentümergemeinschaften sollten Maßnahmen frühzeitig mit dem Denkmalamt der Stadt Frankfurt abstimmen.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Gehört die Nordweststadt zu Heddernheim?</summary>
+            <p>
+              Die Nordweststadt ist kein eigener Stadtteil. Sie liegt auf den Gemarkungen von Heddernheim und Niederursel sowie zu einem kleinen Teil von Praunheim und gehört politisch zum Ortsbezirk 8.
             </p>
           </details>
         </div>
@@ -446,13 +485,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +630,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +660,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +675,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

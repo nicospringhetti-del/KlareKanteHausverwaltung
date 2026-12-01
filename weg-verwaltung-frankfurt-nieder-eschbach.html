@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Nieder-Eschbach",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Nieder-Eschbach tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; Nieder-Eschbach betreuen wir als Teil des nördlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Meine Wohnungstür ist defekt. Zahlt das die Gemeinschaft?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in Nieder-Eschbach ab?",
+            "name": "Was ist bei großen Wohnanlagen aus den 1970er Jahren wie am Ben-Gurion-Ring typisch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir werten zu Beginn die Teilungserklärung aus und stellen die Abgrenzung für alle verständlich zusammen."
+              "text": "In Anlagen dieser Bauzeit stehen häufig Erneuerungen von Aufzügen, Fassaden, Dächern und zentraler Haustechnik an. Wegen der Größe solcher Anlagen ist eine langfristige Instandhaltungsplanung mit nachvollziehbarer Priorisierung besonders wichtig. Die Entscheidung über Maßnahmen trifft die Eigentümerversammlung."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Gilt in Nieder-Eschbach eine Erhaltungssatzung?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Für Nieder-Eschbach besteht seit 1993 ein Aufstellungsbeschluss für die Erhaltungssatzung E25, die im städtischen Datensatz als „im Verfahren“ geführt wird. Eine rechtsverbindliche Satzung ist dort derzeit nicht ausgewiesen. Den aktuellen Stand kann man im Planungsauskunftssystem planAS prüfen."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Nieder-Eschbach</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,45 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Nieder-Eschbach im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Nieder-Eschbach verbindet einen geschlossenen historischen Ortskern mit Nachkriegsbebauung und der Großsiedlung am Ben-Gurion-Ring. Mit U2 und U9 ist der Stadtteil an das Frankfurter U-Bahn-Netz angeschlossen.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 15 (Nieder-Eschbach)</dd>
+            <dt>Lage</dt><dd>Nieder-Eschbach liegt am nördlichen Stadtrand zwischen Bonames im Süden, Kalbach-Riedberg im Westen, Nieder-Erlenbach im Osten und Bad Homburg im Norden; seit 1972 gehört es zu Frankfurt.</dd>
+            <dt>Nahverkehr</dt><dd>U-Bahn-Linien U2 (Richtung Bad Homburg-Gonzenheim) und U9 (Endhaltestelle Nieder-Eschbach), ergänzend Buslinien.</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Geschlossener historischer Ortskern westlich des Eschbachs mit evangelischer Pfarrkirche (1617–1618)</li>
+            <li>Nachkriegsbebauung zwischen Ortskern, Taunusbahn und Homburger Landstraße</li>
+            <li>Siedlung Ben-Gurion-Ring („Am Bügel“, 1976–1977) mit rund 80 Wohngebäuden und etwa 1.350 Wohnungen</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E25 „Nieder-Eschbach“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), im Verfahren, noch nicht rechtsverbindlich (gilt für den festgelegten Teilbereich)</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Nieder-Eschbach achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Instandhaltung großer Wohnanlagen der 1970er Jahre (Aufzüge, Fassaden, Haustechnik)</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Verfahrensstand der Erhaltungssatzung E25 bei Umbauten im alten Ortskern beachten</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Rücklagenplanung für Nachkriegsbestand zwischen Ortskern und Homburger Landstraße</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Nieder-Eschbach" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Nieder Eschbach</a> · <a href="https://planas.frankfurt.de/wfs/erhaltungssatzungen" rel="noopener" target="_blank">planas.frankfurt.de: erhaltungssatzungen</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +319,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Vor jeder Beauftragung klären, wer die Kosten trägt.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Strittige Fälle schriftlich entscheiden und begründen, nicht nebenbei zusagen.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Erhaltungsplan für das Gemeinschaftseigentum mit Zeithorizont führen.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +367,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. Bei sehr großen Anlagen sinkt der Betrag je Einheit deutlich, der Aufwand für Buchhaltung und Abstimmung steigt dagegen mit der Zahl der Einheiten. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. Bei sehr großen Anlagen sinkt der Betrag je Einheit deutlich, der Aufwand für Buchhaltung und Abstimmung steigt dagegen mit der Zahl der Einheiten. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +385,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In Nieder-Eschbach hören wir häufig, dass Reparaturen mal so und mal anders abgerechnet wurden, ohne erkennbare Linie.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In Nieder-Eschbach hören wir häufig, dass Reparaturen mal so und mal anders abgerechnet wurden, ohne erkennbare Linie. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +400,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Vor jeder Beauftragung klären wir die Zuordnung zu Gemeinschafts- oder Sondereigentum und halten sie fest. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Vor jeder Beauftragung klären wir die Zuordnung zu Gemeinschafts- oder Sondereigentum und halten sie fest. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-harheim">WEG-Verwaltung in Harheim</a>,
             <a href="/weg-verwaltung-frankfurt-bonames">WEG-Verwaltung in Bonames</a> und
@@ -389,13 +425,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Nieder-Eschbach tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; Nieder-Eschbach betreuen wir als Teil des nördlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Meine Wohnungstür ist defekt. Zahlt das die Gemeinschaft?</summary>
             <p>
               Häufig teilweise: Die Außenseite der Wohnungseingangstür wird vielfach dem Gemeinschaftseigentum zugeordnet, die Innenseite und manche Beschläge dem Sondereigentum. Weil die Teilungserklärung davon abweichen kann, prüfen wir im Einzelfall den Wortlaut und sagen Ihnen vor der Beauftragung, wer welchen Teil trägt.
@@ -410,9 +439,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in Nieder-Eschbach ab?</summary>
+            <summary>Was ist bei großen Wohnanlagen aus den 1970er Jahren wie am Ben-Gurion-Ring typisch?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir werten zu Beginn die Teilungserklärung aus und stellen die Abgrenzung für alle verständlich zusammen.
+              In Anlagen dieser Bauzeit stehen häufig Erneuerungen von Aufzügen, Fassaden, Dächern und zentraler Haustechnik an. Wegen der Größe solcher Anlagen ist eine langfristige Instandhaltungsplanung mit nachvollziehbarer Priorisierung besonders wichtig. Die Entscheidung über Maßnahmen trifft die Eigentümerversammlung.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Gilt in Nieder-Eschbach eine Erhaltungssatzung?</summary>
+            <p>
+              Für Nieder-Eschbach besteht seit 1993 ein Aufstellungsbeschluss für die Erhaltungssatzung E25, die im städtischen Datensatz als „im Verfahren“ geführt wird. Eine rechtsverbindliche Satzung ist dort derzeit nicht ausgewiesen. Den aktuellen Stand kann man im Planungsauskunftssystem planAS prüfen.
             </p>
           </details>
         </div>
@@ -446,13 +482,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +627,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +657,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +672,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Bergen-Enkheim",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Bergen-Enkheim tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; Bergen-Enkheim betreuen wir als Teil des östlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Unser Wasserverbrauch ist stark gestiegen. Woran kann das liegen?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in Bergen-Enkheim ab?",
+            "name": "Welche Erhaltungssatzungen gelten in Bergen-Enkheim?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir sehen uns zu Beginn die Betriebskosten der letzten Jahre an und benennen auffällige Entwicklungen."
+              "text": "Für Bergen gilt die Erhaltungssatzung E31 in der Fassung der 1. Änderung (rechtsverbindlich seit 2014), für Enkheim die Erhaltungssatzung E32 (seit 2009). Beide dienen dem Erhalt der städtebaulichen Eigenart; Rückbau, Änderung, Nutzungsänderung und Errichtung baulicher Anlagen sind in ihrem Geltungsbereich grundsätzlich genehmigungspflichtig. Die genaue Abgrenzung lässt sich im Planungsauskunftssystem planAS einsehen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was sollte eine Eigentümergemeinschaft vor einer Fassadensanierung im Ortskern klären?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Liegt das Gebäude im Geltungsbereich einer Erhaltungssatzung, sollte vor dem Beschluss geprüft werden, ob die Maßnahme eine Genehmigung nach § 172 BauGB erfordert. Bei eingetragenen Kulturdenkmälern kommen denkmalrechtliche Anforderungen hinzu. Eine frühzeitige Abstimmung mit den Behörden erleichtert Planung und Vergabe."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Bergen-Enkheim</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,46 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Bergen-Enkheim im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Bergen-Enkheim ist seit 1977 Frankfurts östlichster Stadtteil und besteht aus den historischen Ortskernen Bergen und Enkheim. Für beide Ortskerne gelten Erhaltungssatzungen, die U4 und U7 enden in Enkheim.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 16 (Bergen-Enkheim)</dd>
+            <dt>Lage</dt><dd>Bergen-Enkheim ist seit 1977 der östlichste Stadtteil Frankfurts und grenzt an Seckbach, Fechenheim, Maintal-Bischofsheim, Bad Vilbel und Niederdorfelden.</dd>
+            <dt>Nahverkehr</dt><dd>U-Bahn-Linien U7 und U4 (Endstation Enkheim), ergänzend zahlreiche Buslinien.</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Historischer Ortskern Bergen mit gotischem Rathaus (Baubeginn um 1300), Weißem Turm (1472) und Schelmenburg</li>
+            <li>Ortskern Enkheim</li>
+            <li>Wohnlage am Berger Hang (Südseite des Berger Rückens)</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E31 „Bergen – 1. Änderung“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 08.04.2014 (gilt für den festgelegten Teilbereich)</li>
+            <li>Erhaltungssatzung E32 „Enkheim“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 01.09.2009 (gilt für den festgelegten Teilbereich)</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Bergen-Enkheim achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Genehmigungspflicht nach den Erhaltungssatzungen Bergen und Enkheim bei sichtbaren baulichen Änderungen</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Instandhaltung historischer Bausubstanz in den Ortskernen</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Abstimmung von Modernisierungen (Fenster, Dach, Fassade) mit den gestalterischen Erhaltungszielen</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Bergen-Enkheim" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Bergen Enkheim</a> · <a href="https://planas.frankfurt.de/wfs/erhaltungssatzungen" rel="noopener" target="_blank">planas.frankfurt.de: erhaltungssatzungen</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +320,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Allgemeinstrom, Wasserverbrauch und Müllmengen auf Plausibilität kontrollieren.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Versicherungen auf Deckung und Prämie prüfen, nicht automatisch verlängern.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Dach, Fassade, Fenster und Heizung mit Zeithorizont im Erhaltungsplan.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +368,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. Unser Honorar bemisst sich nach Einheiten und Aufwand und nicht an einer Beteiligung an den Betriebskosten – wir verdienen nichts daran, wenn sie hoch bleiben. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. Unser Honorar bemisst sich nach Einheiten und Aufwand und nicht an einer Beteiligung an den Betriebskosten – wir verdienen nichts daran, wenn sie hoch bleiben. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +386,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In Bergen-Enkheim hören wir häufig, dass die Jahresabrechnung Jahr für Jahr steigt, ohne dass jemand erklären kann, warum.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In Bergen-Enkheim hören wir häufig, dass die Jahresabrechnung Jahr für Jahr steigt, ohne dass jemand erklären kann, warum. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +401,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Zur laufenden Arbeit gehört, die Betriebskosten jährlich zu vergleichen und auffällige Entwicklungen nachzugehen. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Zur laufenden Arbeit gehört, die Betriebskosten jährlich zu vergleichen und auffällige Entwicklungen nachzugehen. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-seckbach">WEG-Verwaltung in Seckbach</a>,
             <a href="/weg-verwaltung-frankfurt-fechenheim">WEG-Verwaltung in Fechenheim</a> und
@@ -389,13 +426,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Bergen-Enkheim tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; Bergen-Enkheim betreuen wir als Teil des östlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Unser Wasserverbrauch ist stark gestiegen. Woran kann das liegen?</summary>
             <p>
               Am häufigsten an einem Leck in der Leitung, einer durchlaufenden Toilette in einer Einheit, einem defekten Zähler oder an der Bewässerung der Außenanlagen. Wir vergleichen die Werte über mehrere Jahre, lassen bei Verdacht eine Leckortung durchführen und gehen der Ursache nach, statt den Betrag einfach umzulegen.
@@ -410,9 +440,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in Bergen-Enkheim ab?</summary>
+            <summary>Welche Erhaltungssatzungen gelten in Bergen-Enkheim?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir sehen uns zu Beginn die Betriebskosten der letzten Jahre an und benennen auffällige Entwicklungen.
+              Für Bergen gilt die Erhaltungssatzung E31 in der Fassung der 1. Änderung (rechtsverbindlich seit 2014), für Enkheim die Erhaltungssatzung E32 (seit 2009). Beide dienen dem Erhalt der städtebaulichen Eigenart; Rückbau, Änderung, Nutzungsänderung und Errichtung baulicher Anlagen sind in ihrem Geltungsbereich grundsätzlich genehmigungspflichtig. Die genaue Abgrenzung lässt sich im Planungsauskunftssystem planAS einsehen.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Was sollte eine Eigentümergemeinschaft vor einer Fassadensanierung im Ortskern klären?</summary>
+            <p>
+              Liegt das Gebäude im Geltungsbereich einer Erhaltungssatzung, sollte vor dem Beschluss geprüft werden, ob die Maßnahme eine Genehmigung nach § 172 BauGB erfordert. Bei eingetragenen Kulturdenkmälern kommen denkmalrechtliche Anforderungen hinzu. Eine frühzeitige Abstimmung mit den Behörden erleichtert Planung und Vergabe.
             </p>
           </details>
         </div>
@@ -446,13 +483,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +628,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +658,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +673,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

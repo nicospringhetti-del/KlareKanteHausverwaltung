@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Frankfurter Berg",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter am Frankfurter Berg tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; den Frankfurter Berg betreuen wir als Teil des nördlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Kann die Gemeinschaft einen Treppenlift verhindern?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG am Frankfurter Berg ab?",
+            "name": "Welche Gebäudetypen prägen den Frankfurter Berg?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir nehmen offene Anträge einzelner Eigentümer mit auf, damit sie nicht erneut liegen bleiben."
+              "text": "Der Stadtteil umfasst Siedlungsbau aus den 1930er Jahren, Reihenhauszeilen der Nachkriegszeit, Hochhäuser ab 1966 sowie neuere Wohnanlagen auf dem Gelände der ehemaligen Edwards-Kaserne. Entsprechend unterschiedlich sind die Instandhaltungsschwerpunkte der einzelnen Gemeinschaften."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Worauf kommt es bei Eigentümergemeinschaften in Hochhäusern an?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Hochhäusern sind technische Anlagen wie Aufzüge, Brandschutzeinrichtungen und zentrale Haustechnik regelmäßig zu warten und zu prüfen. Eine langfristige Instandhaltungs- und Rücklagenplanung erleichtert die Finanzierung größerer Maßnahmen. Welche Pflichten im Einzelfall bestehen, ergibt sich aus den jeweiligen gesetzlichen und behördlichen Vorgaben."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Frankfurter Berg</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,42 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Frankfurter Berg im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Der Frankfurter Berg ist von Siedlungen aus mehreren Jahrzehnten geprägt – von der Siedlung um 1937 über Nachkriegsbauten bis zu Wohnanlagen auf dem früheren Kasernengelände. Der Bahnhof Frankfurter Berg bindet den Stadtteil an die S6 an.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 10 (Nord-Ost)</dd>
+            <dt>Lage</dt><dd>Der Frankfurter Berg liegt im Frankfurter Norden zwischen Bonames (jenseits der Nidda), Preungesheim, Eckenheim, Eschersheim (westlich der A 661) und Berkersheim.</dd>
+            <dt>Nahverkehr</dt><dd>S-Bahn-Linie S6 (Bahnhof Frankfurter Berg), ergänzend Buslinien; eine Verlängerung der U5 bis zur S-Bahn-Station ist geplant.</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Siedlung Frankfurter Berg (um 1937, nach dem Reichsheimstättengesetz)</li>
+            <li>Bizonale Siedlung (ab 1948, Reihenhauszeilen ab 1953)</li>
+            <li>Siedlung Berkersheimer Weg (ab 1966) mit Hochhäusern an der Julius-Brecht-Straße und Heinrich-Plett-Straße</li>
+            <li>Ehemalige Edwards-Kaserne und Edwards Housing: Umnutzung ab 1992/2001 mit Eigentums- und Mietwohnungen</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Frankfurter Berg achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Instandhaltung und Modernisierung von Hochhäusern der 1960er Jahre (Aufzüge, Haustechnik, Fassade)</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Pflege und Erneuerung von Reihenhausanlagen der Nachkriegszeit</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Instandhaltungsplanung für Wohnanlagen auf dem Gelände der ehemaligen Edwards-Kaserne (ab 2001)</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurter_Berg" rel="noopener" target="_blank">de.wikipedia.org: Frankfurter Berg</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +316,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Kostentragung im Beschluss ausdrücklich regeln, einschließlich Unterhalt und Rückbau.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Technische Machbarkeit vorab prüfen lassen – nicht jede Lösung passt in jedes Treppenhaus.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Fördermöglichkeiten vor der Beschlussfassung klären.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +364,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. In Gemeinschaften mit laufenden Umbauvorhaben entsteht zeitweise erhöhter Abstimmungsaufwand, den wir offen einschätzen. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. In Gemeinschaften mit laufenden Umbauvorhaben entsteht zeitweise erhöhter Abstimmungsaufwand, den wir offen einschätzen. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +382,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. Am Frankfurter Berg kommt häufig hinzu, dass Anträge einzelner Eigentümer über Jahre vertagt wurden, weil niemand sie entscheidungsreif aufbereitet hat.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            Am Frankfurter Berg kommt häufig hinzu, dass Anträge einzelner Eigentümer über Jahre vertagt wurden, weil niemand sie entscheidungsreif aufbereitet hat. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +397,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Anträge auf barrierefreie Umbauten bereiten wir so auf, dass die Versammlung über eine konkrete Lösung entscheiden kann. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Anträge auf barrierefreie Umbauten bereiten wir so auf, dass die Versammlung über eine konkrete Lösung entscheiden kann. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-bonames">WEG-Verwaltung in Bonames</a>,
             <a href="/weg-verwaltung-frankfurt-preungesheim">WEG-Verwaltung in Preungesheim</a> und
@@ -389,13 +422,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter am Frankfurter Berg tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; den Frankfurter Berg betreuen wir als Teil des nördlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich – für das richtige Objekt fahren wir auch quer durch die Stadt.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Kann die Gemeinschaft einen Treppenlift verhindern?</summary>
             <p>
               Dem Grunde nach kann sie Maßnahmen, die der Barrierefreiheit dienen, nicht einfach ablehnen. Über die Ausführung entscheidet sie aber: welche Lösung, an welcher Stelle, in welcher Bauart, unter welchen Auflagen des Brandschutzes. Die Kosten trägt in der Regel derjenige, der die Maßnahme verlangt. Wir bereiten den Antrag technisch und wirtschaftlich auf, damit über eine konkrete Lösung abgestimmt wird.
@@ -410,9 +436,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG am Frankfurter Berg ab?</summary>
+            <summary>Welche Gebäudetypen prägen den Frankfurter Berg?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Wir nehmen offene Anträge einzelner Eigentümer mit auf, damit sie nicht erneut liegen bleiben.
+              Der Stadtteil umfasst Siedlungsbau aus den 1930er Jahren, Reihenhauszeilen der Nachkriegszeit, Hochhäuser ab 1966 sowie neuere Wohnanlagen auf dem Gelände der ehemaligen Edwards-Kaserne. Entsprechend unterschiedlich sind die Instandhaltungsschwerpunkte der einzelnen Gemeinschaften.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Worauf kommt es bei Eigentümergemeinschaften in Hochhäusern an?</summary>
+            <p>
+              In Hochhäusern sind technische Anlagen wie Aufzüge, Brandschutzeinrichtungen und zentrale Haustechnik regelmäßig zu warten und zu prüfen. Eine langfristige Instandhaltungs- und Rücklagenplanung erleichtert die Finanzierung größerer Maßnahmen. Welche Pflichten im Einzelfall bestehen, ergibt sich aus den jeweiligen gesetzlichen und behördlichen Vorgaben.
             </p>
           </details>
         </div>
@@ -446,13 +479,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +624,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +654,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +669,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 

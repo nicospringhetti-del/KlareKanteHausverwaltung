@@ -1,0 +1,150 @@
+/* Umlandseiten (Ring 1 um Frankfurt). Ortsangaben stehen belegt in
+   tools/daten-umland-ortsprofile.cjs; hier nur die Texte der Seite.
+   Keine Referenzen, keine Fahrzeit-Versprechen, keine erfundenen Zahlen. */
+"use strict";
+
+const fa = (ort, wo) => ({
+  q: `Betreuen Sie Eigentümergemeinschaften ${wo} von Frankfurt aus?`,
+  a: `Ja. Unser Büro liegt in der Rhönstraße im Frankfurter Ostend. Eigentümerversammlungen, Objektbegehungen und Termine mit Handwerkern ${wo} finden vor Ort statt; Unterlagen, Abrechnungen und Vorgänge stehen allen Eigentümern im digitalen Eigentümerportal zur Verfügung.`,
+});
+
+const basis = (o) => ({
+  umland: true,
+  pfad: `weg-verwaltung-${o.slug}`,
+  tagNum: "§ 26a",
+  tagLabel: "zertifiziert<br />nach WEG",
+  s1Kicker: "-", s1Title: "-", s1P1: "-", s1P2: "-", s1Bullets: ["-", "-", "-", "-", "-"],
+  s2Kicker: "-", s2Title: "-", s2Intro: "-", s2Cards: [{ h: "-", p: "-" }, { h: "-", p: "-" }, { h: "-", p: "-" }],
+  ...o,
+});
+
+module.exports = [
+  basis({
+    slug: "offenbach", ort: "Offenbach", ortVoll: "Offenbach am Main", h1Ort: "Offenbach am Main", stadt: "Offenbach am Main",
+    eigenwert: "Gründerzeit, Denkmal-Gesamtanlagen und Gestaltungssatzungen in Bürgel und Bieber.",
+    metaDesc: "WEG-Verwaltung in Offenbach am Main: zertifizierter Verwalter (§ 26a WEG) – Gründerzeithäuser, Denkmal-Gesamtanlagen, Satzungen in Bürgel und Bieber.",
+    heroLead: "Offenbach grenzt direkt an Frankfurt – vom Mathildenviertel und dem Westend mit Bauten des Historismus bis zum neuen Hafenquartier.",
+    heroSupport: "Viele Häuser liegen in einer Denkmal-Gesamtanlage oder im Geltungsbereich einer Gestaltungssatzung. Wer Fassade, Fenster oder Dach erneuern will, klärt die Genehmigung am besten vor dem Beschluss.",
+    kostenSatz: "Gemeinschaften in Denkmal-Gesamtanlagen haben oft mehr Abstimmungsaufwand mit den Behörden – das sprechen wir vor dem Angebot offen an.",
+    wechselSatz: "Ein Wechsel nach Offenbach funktioniert wie überall: Beschluss in der Versammlung, dann geordnete Übergabe von Unterlagen, Konten und laufenden Vorgängen.",
+    leistungenSatz: "In Offenbach gehört dazu, Sanierungen in Gesamtanlagen frühzeitig mit der Denkmalbehörde abzustimmen.",
+    nachbarn: [
+      { slug: "oberrad", label: "in Frankfurt-Oberrad" },
+      { slug: "fechenheim", label: "in Frankfurt-Fechenheim" },
+      { pfad: "weg-verwaltung-neu-isenburg", slug: "neu-isenburg", label: "in Neu-Isenburg" },
+    ],
+    extraFaq: fa("Offenbach", "in Offenbach"),
+  }),
+  basis({
+    slug: "bad-vilbel", ort: "Bad Vilbel", ortVoll: "Bad Vilbel", h1Ort: "Bad Vilbel", stadt: "Bad Vilbel",
+    eigenwert: "Fachwerkkern, Nachkriegssiedlung Heilsberg und Neubaugebiete wie Dortelweil-West.",
+    metaDesc: "WEG-Verwaltung in Bad Vilbel: zertifizierter Verwalter (§ 26a WEG) – vom Fachwerkkern über den Heilsberg bis Dortelweil-West, mit digitalem Portal.",
+    heroLead: "Bad Vilbel grenzt auf drei Seiten an Frankfurt und reicht vom Fachwerkkern über die Nachkriegssiedlung Heilsberg bis zu Neubaugebieten wie Dortelweil-West.",
+    heroSupport: "Diese Mischung bedeutet sehr unterschiedliche Instandhaltungsfragen: vom Fachwerk in der Gesamtanlage bis zur Erstverwaltung einer jungen Wohnanlage.",
+    kostenSatz: "Junge Anlagen mit laufenden Gewährleistungsfristen und Altbauten im Denkmalbereich verursachen unterschiedlichen Aufwand – das fließt ehrlich ins Angebot ein.",
+    wechselSatz: "Auch in Bad Vilbel beschließt die Gemeinschaft den Wechsel in der Versammlung; danach übernehmen wir Unterlagen, Konten und offene Vorgänge geordnet.",
+    leistungenSatz: "Bei neueren Anlagen in Bad Vilbel behalten wir zusätzlich Gewährleistungsfristen im Blick.",
+    nachbarn: [
+      { slug: "berkersheim", label: "in Frankfurt-Berkersheim" },
+      { slug: "bergen-enkheim", label: "in Bergen-Enkheim" },
+      { slug: "harheim", label: "in Frankfurt-Harheim" },
+    ],
+    extraFaq: fa("Bad Vilbel", "in Bad Vilbel"),
+  }),
+  basis({
+    slug: "bad-homburg", ort: "Bad Homburg", ortVoll: "Bad Homburg vor der Höhe", h1Ort: "Bad Homburg", stadt: "Bad Homburg vor der Höhe",
+    eigenwert: "Kurviertel, Altstadt und Neustadt als Gesamtanlagen, Baugestaltungssatzungen in mehreren Stadtteilen.",
+    metaDesc: "WEG-Verwaltung in Bad Homburg: zertifizierter Verwalter (§ 26a WEG) – Kurviertel, Altstadt und Gestaltungssatzungen im Blick, digitales Eigentümerportal.",
+    heroLead: "Bad Homburg grenzt im Süden an Frankfurt. Altstadt, Neustadt und das ab etwa 1840 angelegte Kurviertel stehen als Gesamtanlagen unter Denkmalschutz.",
+    heroSupport: "Dazu kommen Baugestaltungssatzungen für die Altstadt und mehrere Stadtteile. Für Eigentümergemeinschaften heißt das: Gestaltungsfragen gehören vor den Beschluss, nicht danach.",
+    kostenSatz: "Anlagen in den Gesamtanlagen oder im Geltungsbereich einer Gestaltungssatzung brauchen mehr Abstimmung – das sagen wir vor dem Angebot.",
+    wechselSatz: "Ein Verwalterwechsel in Bad Homburg läuft über den Beschluss der Gemeinschaft und eine geordnete Übergabe aller Unterlagen und Konten.",
+    leistungenSatz: "In Bad Homburg prüfen wir bei Maßnahmen an der Außenhülle vorab, ob Satzung oder Denkmalschutz greifen.",
+    nachbarn: [
+      { pfad: "weg-verwaltung-oberursel", slug: "oberursel", label: "in Oberursel" },
+      { slug: "nieder-eschbach", label: "in Frankfurt-Nieder-Eschbach" },
+      { slug: "kalbach", label: "in Frankfurt-Kalbach" },
+    ],
+    extraFaq: fa("Bad Homburg", "in Bad Homburg"),
+  }),
+  basis({
+    slug: "oberursel", ort: "Oberursel", ortVoll: "Oberursel (Taunus)", h1Ort: "Oberursel", stadt: "Oberursel (Taunus)",
+    eigenwert: "Altstadt und mehrere geschützte Straßenbereiche der Kernstadt.",
+    metaDesc: "WEG-Verwaltung in Oberursel (Taunus): zertifizierter Verwalter (§ 26a WEG) – Altstadt, geschützte Straßenbereiche, fester Ansprechpartner.",
+    heroLead: "Oberursel grenzt direkt an Frankfurt und ist mit U3 und S5 angebunden. Die Altstadt und mehrere Straßenbereiche der Kernstadt stehen als Gesamtanlagen unter Denkmalschutz.",
+    heroSupport: "Neben der Altstadt mit Häusern aus dem 17. Jahrhundert prägen Villen und Wohnhäuser des frühen 20. Jahrhunderts die Kernstadt – mit eigenen Fragen bei Dach, Fenstern und Leitungen.",
+    kostenSatz: "Altbau und Denkmalbereich bedeuten mehr Planung und Abstimmung – das sprechen wir vor dem Angebot offen an.",
+    wechselSatz: "Den Wechsel beschließt die Gemeinschaft in der Versammlung; danach übernehmen wir Unterlagen, Konten und laufende Vorgänge geordnet.",
+    leistungenSatz: "In Oberursel stimmen wir Arbeiten an Gebäuden in den Gesamtanlagen frühzeitig mit der Denkmalbehörde ab.",
+    nachbarn: [
+      { pfad: "weg-verwaltung-bad-homburg", slug: "bad-homburg", label: "in Bad Homburg" },
+      { slug: "niederursel", label: "in Frankfurt-Niederursel" },
+      { slug: "kalbach", label: "in Frankfurt-Kalbach" },
+    ],
+    extraFaq: fa("Oberursel", "in Oberursel"),
+  }),
+  basis({
+    slug: "eschborn", ort: "Eschborn", ortVoll: "Eschborn", h1Ort: "Eschborn", stadt: "Eschborn",
+    eigenwert: "Historische Ortskerne von Eschborn und Niederhöchstadt als Gesamtanlagen.",
+    metaDesc: "WEG-Verwaltung in Eschborn: zertifizierter Verwalter (§ 26a WEG) – historische Ortskerne in Eschborn und Niederhöchstadt, digitales Eigentümerportal.",
+    heroLead: "Eschborn grenzt an Sossenheim und Rödelheim und ist mit S3 und S4 direkt an die Frankfurter Innenstadt angebunden.",
+    heroSupport: "Die historischen Ortskerne von Eschborn und Niederhöchstadt stehen als Gesamtanlagen unter Denkmalschutz; außerhalb davon prägen Wohnanlagen verschiedener Jahrzehnte das Bild.",
+    kostenSatz: "Ob eine Anlage im Ortskern liegt oder ein jüngerer Bau ist, macht für den Aufwand einen Unterschied – das sagen wir vor dem Angebot.",
+    wechselSatz: "Auch in Eschborn wird der Wechsel in der Versammlung beschlossen; die Übergabe von Unterlagen, Konten und Verträgen organisieren wir.",
+    leistungenSatz: "In Eschborn achten wir bei Umbauten zusätzlich auf örtliche Vorgaben wie Stellplatzregeln.",
+    nachbarn: [
+      { slug: "sossenheim", label: "in Frankfurt-Sossenheim" },
+      { slug: "roedelheim", label: "in Frankfurt-Rödelheim" },
+      { pfad: "weg-verwaltung-oberursel", slug: "oberursel", label: "in Oberursel" },
+    ],
+    extraFaq: fa("Eschborn", "in Eschborn"),
+  }),
+  basis({
+    slug: "neu-isenburg", ort: "Neu-Isenburg", ortVoll: "Neu-Isenburg", h1Ort: "Neu-Isenburg", stadt: "Neu-Isenburg",
+    eigenwert: "Hugenotten-Planstadt Alter Ort mit Gestaltungssatzung und Großsiedlung Gravenbruch.",
+    metaDesc: "WEG-Verwaltung in Neu-Isenburg: zertifizierter Verwalter (§ 26a WEG) – Alter Ort mit Gestaltungssatzung, Gravenbruch und Zeppelinheim.",
+    heroLead: "Neu-Isenburg grenzt an Frankfurt und Offenbach. Prägend sind der Alte Ort, eine Hugenotten-Planstadt von 1699, und die ab 1959 entstandene Siedlung Gravenbruch.",
+    heroSupport: "Im Alten Ort gilt eine Gestaltungssatzung für Bebauung und Freiflächen; in den großen Anlagen von Gravenbruch geht es eher um Technik, Aufzüge und die langfristige Instandhaltungsplanung.",
+    kostenSatz: "Große Anlagen mit viel Technik und kleine Häuser im Alten Ort verursachen sehr unterschiedlichen Aufwand – das fließt ehrlich ins Angebot ein.",
+    wechselSatz: "Der Wechsel wird in der Versammlung beschlossen; danach übernehmen wir Unterlagen, Konten und laufende Vorgänge geordnet.",
+    leistungenSatz: "In Neu-Isenburg prüfen wir bei Maßnahmen im Alten Ort vorab die Vorgaben der Gestaltungssatzung.",
+    nachbarn: [
+      { pfad: "weg-verwaltung-offenbach", slug: "offenbach", label: "in Offenbach" },
+      { pfad: "weg-verwaltung-dreieich", slug: "dreieich", label: "in Dreieich" },
+      { slug: "sachsenhausen", label: "in Frankfurt-Sachsenhausen" },
+    ],
+    extraFaq: fa("Neu-Isenburg", "in Neu-Isenburg"),
+  }),
+  basis({
+    slug: "maintal", ort: "Maintal", ortVoll: "Maintal", h1Ort: "Maintal", stadt: "Maintal",
+    eigenwert: "Denkmalgeschützte Ortskerne in Hochstadt, Dörnigheim und Bischofsheim.",
+    metaDesc: "WEG-Verwaltung in Maintal: zertifizierter Verwalter (§ 26a WEG) – Bischofsheim, Dörnigheim, Hochstadt und Wachenbuchen, digitales Eigentümerportal.",
+    heroLead: "Maintal liegt am Main zwischen Frankfurt und Hanau und besteht aus Bischofsheim, Dörnigheim, Hochstadt und Wachenbuchen.",
+    heroSupport: "Die historischen Ortskerne mehrerer Stadtteile sind als Gesamtanlagen geschützt; daneben prägen Wohngebiete aus den 1930er und 1960er Jahren und um 2000 den Bestand.",
+    kostenSatz: "Ob Ortskern oder jüngeres Wohngebiet – der Aufwand ist unterschiedlich, und das sagen wir vor dem Angebot.",
+    wechselSatz: "Auch in Maintal beschließt die Gemeinschaft den Wechsel in der Versammlung; die geordnete Übergabe übernehmen wir.",
+    leistungenSatz: "In Maintal stimmen wir Arbeiten an Häusern in den Gesamtanlagen frühzeitig mit der Denkmalbehörde ab.",
+    nachbarn: [
+      { slug: "bergen-enkheim", label: "in Bergen-Enkheim" },
+      { slug: "fechenheim", label: "in Frankfurt-Fechenheim" },
+      { pfad: "weg-verwaltung-offenbach", slug: "offenbach", label: "in Offenbach" },
+    ],
+    extraFaq: fa("Maintal", "in Maintal"),
+  }),
+  basis({
+    slug: "dreieich", ort: "Dreieich", ortVoll: "Dreieich", h1Ort: "Dreieich", stadt: "Dreieich",
+    eigenwert: "Villenkolonie Buchschlag als Gesamtanlage und Altstadt Dreieichenhain mit Satzung.",
+    metaDesc: "WEG-Verwaltung in Dreieich: zertifizierter Verwalter (§ 26a WEG) – Sprendlingen, Buchschlag, Dreieichenhain, Götzenhain und Offenthal.",
+    heroLead: "Dreieich liegt südlich von Frankfurt und ist über die S6 in Buchschlag und die Dreieichbahn angebunden.",
+    heroSupport: "Die Villenkolonie Buchschlag steht als Gesamtanlage unter Denkmalschutz, für die Altstadt von Dreieichenhain gilt eine Gestaltungs- und Erhaltungssatzung – das betrifft Fassaden, Dächer und Vorgärten.",
+    kostenSatz: "Häuser in der Villenkolonie oder der Altstadt brauchen mehr Abstimmung als jüngere Anlagen – das sprechen wir vor dem Angebot offen an.",
+    wechselSatz: "Der Wechsel wird in der Versammlung beschlossen; danach übernehmen wir Unterlagen, Konten und Vorgänge geordnet.",
+    leistungenSatz: "In Dreieich prüfen wir bei Maßnahmen an Fassade, Dach oder Vorgarten vorab die geltenden Satzungen.",
+    nachbarn: [
+      { pfad: "weg-verwaltung-neu-isenburg", slug: "neu-isenburg", label: "in Neu-Isenburg" },
+      { pfad: "weg-verwaltung-offenbach", slug: "offenbach", label: "in Offenbach" },
+      { slug: "sachsenhausen", label: "in Frankfurt-Sachsenhausen" },
+    ],
+    extraFaq: fa("Dreieich", "in Dreieich"),
+  }),
+];

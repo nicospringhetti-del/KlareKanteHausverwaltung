@@ -90,7 +90,9 @@
         "name": "WEG-Verwaltung Frankfurt-Nied",
         "serviceType": "WEG-Verwaltung (Wohnungseigentumsverwaltung)",
         "provider": {
-          "@id": "https://klarekante-hausverwaltung.de/#business"
+          "@type": "LocalBusiness",
+          "@id": "https://klarekante-hausverwaltung.de/#business",
+          "name": "Klare Kante Hausverwaltung GmbH"
         },
         "areaServed": {
           "@type": "Place",
@@ -127,14 +129,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Sind Sie als WEG-Verwalter in Frankfurt-Nied tätig?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ja. Unser Büro liegt in der Rhönstraße im Ostend; Nied betreuen wir als Teil des westlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Wir sind nur acht Eigentümer und verwalten uns selbst. Brauchen wir überhaupt einen Verwalter?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -151,10 +145,18 @@
           },
           {
             "@type": "Question",
-            "name": "Wie läuft ein Verwalterwechsel für eine WEG in Nied ab?",
+            "name": "Was regelt die Erhaltungssatzung „Nied“?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Kommt die Gemeinschaft aus der Selbstverwaltung, begleiten wir zusätzlich die Einrichtung des Gemeinschaftskontos und die Ordnung der Unterlagen."
+              "text": "Die Satzung E37 dient laut planAS der Erhaltung der städtebaulichen Eigenart nach § 172 Abs. 1 Nr. 1 BauGB. In ihrem Geltungsbereich können der Rückbau, die Änderung, die Nutzungsänderung und die Errichtung baulicher Anlagen einer besonderen Genehmigung bedürfen. Ob ein Gebäude im Geltungsbereich liegt, lässt sich über planAS oder beim Stadtplanungsamt klären."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Worauf sollte eine Eigentümergemeinschaft in der Eisenbahnersiedlung achten?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Die Eisenbahnersiedlung ist als Kulturdenkmal verzeichnet. Maßnahmen, die die Substanz oder das Erscheinungsbild betreffen, können daher eine denkmalschutzrechtliche Genehmigung erfordern. Es empfiehlt sich, geplante Arbeiten frühzeitig mit der Denkmalbehörde abzustimmen, bevor die Gemeinschaft darüber beschließt."
             }
           }
         ]
@@ -213,6 +215,12 @@
 
   <main id="main" tabindex="-1">
 
+    <nav class="breadcrumb wrap" aria-label="Brotkrumenpfad">
+      <a href="/">Startseite</a> <span aria-hidden="true">›</span>
+      <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Nied</span>
+    </nav>
+
     <!-- ==================================================================
          HERO  ·  klare Aussage, Vertrauen, CTA (auch Ads-Landingpage)
          ================================================================== -->
@@ -252,6 +260,46 @@
     </section>
 
     <!-- ==================================================================
+         ORTSPROFIL  ·  belegte Ortsangaben (Quellen am Ende des Abschnitts)
+         ================================================================== -->
+    <section class="section ortsprofil" id="ortsprofil">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">Ortsprofil</p>
+          <h2 class="section-title">Nied im Überblick.</h2>
+          <p class="section-intro ortsprofil-kurz"><strong>Kurz gesagt:</strong> Nied reicht von der denkmalgeschützten Eisenbahnersiedlung über ein Villenviertel aus der Zeit um 1905 bis zu neuen Passivhaus-Wohnanlagen an der Mainzer Landstraße. Für Teile des Stadtteils gilt eine Erhaltungssatzung zur städtebaulichen Eigenart.</p>
+        </div>
+        <div class="ortsprofil-grid">
+          <dl class="ortsprofil-facts">
+            <dt>Ortsbezirk</dt><dd>Ortsbezirk 6 (West)</dd>
+            <dt>Lage</dt><dd>Nied liegt nördlich des Mains am Unterlauf der Nidda zwischen Höchst im Westen, Sossenheim im Norden und Griesheim im Osten; südlich gegenüber am Main liegt Schwanheim.</dd>
+            <dt>Nahverkehr</dt><dd>S-Bahn S1 und S2 am Bahnhof Frankfurt-Nied; Straßenbahnlinien 11 (Höchst–Fechenheim) und 21 (nach Niederrad); Buslinien 51, 54 und 59.</dd>
+          </dl>
+          <div>
+          <h3 class="ortsprofil-h">Wohnbestand</h3>
+          <ul class="ortsprofil-list">
+            <li>Eisenbahnersiedlung in Nied-Nord – nach 1918 im Zusammenhang mit dem Ausbesserungswerk Nied entstanden, Bauzeit laut Denkmalliste 1918–1930</li>
+            <li>Villenviertel – 1905 angelegt</li>
+            <li>Wohngebiet Alt-Nied/„Nieder Loch“ an der Mainzer Landstraße – um 2018 entstanden, geplant mit 131 Passivhauswohnungen</li>
+          </ul>
+          <h3 class="ortsprofil-h">Schutz- und Satzungsgebiete</h3>
+          <ul class="ortsprofil-list">
+            <li>Erhaltungssatzung E37 „Nied“: Erhaltung der städtebaulichen Eigenart (§ 172 Abs. 1 Nr. 1 BauGB), in Kraft seit 10.07.2001 (gilt für den festgelegten Teilbereich)</li>
+            <li>Eisenbahnersiedlung (Neumarkt, 1918–1930) als Kulturdenkmal nach dem Hessischen Denkmalschutzgesetz</li>
+          </ul>
+          </div>
+        </div>
+        <h3 class="ortsprofil-h">Worauf Eigentümergemeinschaften in Nied achten sollten</h3>
+        <ul class="advantage-list">
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Genehmigungsfragen bei Um- und Rückbau im Geltungsbereich der Erhaltungssatzung</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Instandhaltung denkmalgeschützter Siedlungsbauten der 1920er-Jahre mit einheitlichem Erscheinungsbild</li>
+          <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Betrieb und Wartung moderner Haustechnik in jüngeren Passivhaus-Neubauten</li>
+        </ul>
+        <p class="ortsprofil-quellen">Quellen: <a href="https://de.wikipedia.org/wiki/Frankfurt-Nied" rel="noopener" target="_blank">de.wikipedia.org: Frankfurt Nied</a> · <a href="https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Frankfurt-Nied" rel="noopener" target="_blank">de.wikipedia.org: Liste der Kulturdenkmäler in Frankfurt Nied</a> · <a href="https://planas.frankfurt.de/wfs/erhaltungssatzungen?SERVICE=WFS&amp;VERSION=1.1.0&amp;REQUEST=GetFeature&amp;TYPENAME=e-rv" rel="noopener" target="_blank">planas.frankfurt.de: erhaltungssatzungen</a> · <a href="https://planas.frankfurt.de/?t=bau_planungsrecht&amp;l=e_rv&amp;hc=true&amp;c=468903.09,5549796.54&amp;e=468721,5549626,469085,5549967" rel="noopener" target="_blank">planas.frankfurt.de</a> · <a href="https://planas.frankfurt.de/" rel="noopener" target="_blank">planas.frankfurt.de</a>. Stand: Dezember 2026.</p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
     <section class="section" id="bestand">
@@ -272,7 +320,6 @@
           <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Große Posten – Dach, Fassade, Heizung, Stränge – früh mit Zeithorizont benennen.</li>
           <li class="reveal" data-delay="2"><span class="a-mark" aria-hidden="true"></span>Sonderumlagen vermeiden, indem absehbare Maßnahmen über Jahre vorfinanziert werden.</li>
           <li class="reveal"><span class="a-mark" aria-hidden="true"></span>Höfe und Gärten: Sondernutzungsrechte und Pflichten eindeutig festhalten.</li>
-          <li class="reveal" data-delay="1"><span class="a-mark" aria-hidden="true"></span>Wir koordinieren geeignete Fachbetriebe und Dienstleister.</li>
         </ul>
       </div>
     </section>
@@ -321,10 +368,7 @@
           <p class="section-kicker">Kosten</p>
           <h2 class="section-title">Was es kostet –<br />und wovon es abhängt.</h2>
           <p class="section-intro">
-            Das Honorar bemisst sich <strong>je Einheit und Monat</strong>. Einen Festpreis für alle gibt es bei uns nicht, weil es ihn ehrlicherweise nicht geben kann: Zwei Häuser mit gleicher Einheitenzahl können sehr unterschiedlichen Aufwand bedeuten.
-          </p>
-          <p class="section-intro">
-            Maßgeblich sind vor allem die Zahl der Einheiten, der Zustand des Gebäudes und der tatsächliche Betreuungsaufwand. In kleinen Gemeinschaften liegt der Betrag je Einheit höher als in großen Anlagen, weil sich der Grundaufwand auf wenige Einheiten verteilt – das sagen wir vorher und nicht im Angebot zwischen den Zeilen. Was genau in den Betrag einfließt, steht unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
+            Das Honorar bemisst sich je Einheit und Monat und richtet sich nach Größe, Zustand und Betreuungsaufwand. In kleinen Gemeinschaften liegt der Betrag je Einheit höher als in großen Anlagen, weil sich der Grundaufwand auf wenige Einheiten verteilt – das sagen wir vorher und nicht im Angebot zwischen den Zeilen. Einzelheiten stehen unter <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>.
           </p>
           <div class="hero-actions">
             <a href="#kontakt-cta" class="btn btn-primary">Angebot für Ihre WEG anfragen</a>
@@ -342,10 +386,7 @@
           <p class="section-kicker">Verwalterwechsel</p>
           <h2 class="section-title">Unzufrieden mit der<br />bisherigen Verwaltung?</h2>
           <p class="section-intro">
-            Die Gründe ähneln sich über alle Stadtteile hinweg: Niemand geht ans Telefon, die Abrechnung kommt spät und ist nicht nachvollziehbar, Beschlüsse werden nicht umgesetzt, Handwerker nicht koordiniert. In Nied ist der häufigste Anlass ein anderer: Die Gemeinschaft hat sich bisher selbst verwaltet und möchte die Verantwortung in professionelle Hände geben.
-          </p>
-          <p class="section-intro">
-            Der Wechsel läuft geordnet ab: Bestellung des neuen Verwalters und Beschluss über den Verwaltervertrag in der Eigentümerversammlung, anschließend Übergabe von Unterlagen, Konten, Verträgen und offenen Vorgängen. Ablauf, Unterlagen und Fristen stehen auf der Seite <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>; welche Rolle der Beirat dabei spielt, erklären wir unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
+            In Nied ist der häufigste Anlass ein anderer: Die Gemeinschaft hat sich bisher selbst verwaltet und möchte die Verantwortung in professionelle Hände geben. Ablauf, Unterlagen und Fristen stehen unter <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>, die Rolle des Beirats unter <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>.
           </p>
         </div>
       </div>
@@ -360,13 +401,9 @@
           <p class="section-kicker">Leistungen</p>
           <h2 class="section-title">Was wir für Ihre<br />Gemeinschaft übernehmen.</h2>
           <p class="section-intro">
-            Wir übernehmen die Verwaltung Ihrer Gemeinschaft vollständig – kaufmännisch und technisch. Vom Wirtschaftsplan über die Buchhaltung bis zur Jahresabrechnung, einschließlich Erhaltungsrücklage, Eigentümerversammlung und Umsetzung der Beschlüsse. Gerade bei kleinen Gemeinschaften achten wir darauf, dass Einladung, Beschlusstext und Beschluss-Sammlung formal tragen. Ausführlich beschrieben ist das auf der Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>.
+            Gerade bei kleinen Gemeinschaften achten wir darauf, dass Einladung, Beschlusstext und Beschluss-Sammlung formal tragen. Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            Wovon das Honorar abhängt, steht unter
-            <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>. Was in der
-            Jahresabrechnung stehen muss, erklären wir unter
-            <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
             In der Nachbarschaft finden Sie
             <a href="/weg-verwaltung-frankfurt-hoechst">WEG-Verwaltung in Höchst</a>,
             <a href="/weg-verwaltung-frankfurt-griesheim">WEG-Verwaltung in Griesheim</a> und
@@ -389,13 +426,6 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Sind Sie als WEG-Verwalter in Frankfurt-Nied tätig?</summary>
-            <p>
-              Ja. Unser Büro liegt in der Rhönstraße im Ostend; Nied betreuen wir als Teil des westlichen Frankfurts. Objektbegehungen, Handwerkertermine und Eigentümerversammlungen in Präsenz sind selbstverständlich möglich.
-            </p>
-          </details>
-
-          <details class="faq-item">
             <summary>Wir sind nur acht Eigentümer und verwalten uns selbst. Brauchen wir überhaupt einen Verwalter?</summary>
             <p>
               Gesetzlich ist eine Verwaltung nicht in jedem Fall zwingend, und viele kleine Gemeinschaften kommen lange ohne aus. Die Frage ist eher, was passiert, wenn es schwierig wird: eine große Maßnahme, ein Zahlungsausfall, ein Streit über die Abrechnung oder ein Eigentümerwechsel. Dann zählt, ob Beschlüsse formal tragen und die Unterlagen vollständig sind. Wir sagen Ihnen in einem Erstgespräch ehrlich, ob sich eine Verwaltung für Ihre Gemeinschaft lohnt.
@@ -410,9 +440,16 @@
           </details>
 
           <details class="faq-item">
-            <summary>Wie läuft ein Verwalterwechsel für eine WEG in Nied ab?</summary>
+            <summary>Was regelt die Erhaltungssatzung „Nied“?</summary>
             <p>
-              Der Wechsel wird in der Eigentümerversammlung beschlossen: Die Gemeinschaft bestellt den neuen Verwalter und beschließt den Verwaltervertrag. Danach folgt die Übergabe von Unterlagen, Konten, Verträgen und laufenden Vorgängen. Kommt die Gemeinschaft aus der Selbstverwaltung, begleiten wir zusätzlich die Einrichtung des Gemeinschaftskontos und die Ordnung der Unterlagen.
+              Die Satzung E37 dient laut planAS der Erhaltung der städtebaulichen Eigenart nach § 172 Abs. 1 Nr. 1 BauGB. In ihrem Geltungsbereich können der Rückbau, die Änderung, die Nutzungsänderung und die Errichtung baulicher Anlagen einer besonderen Genehmigung bedürfen. Ob ein Gebäude im Geltungsbereich liegt, lässt sich über planAS oder beim Stadtplanungsamt klären.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Worauf sollte eine Eigentümergemeinschaft in der Eisenbahnersiedlung achten?</summary>
+            <p>
+              Die Eisenbahnersiedlung ist als Kulturdenkmal verzeichnet. Maßnahmen, die die Substanz oder das Erscheinungsbild betreffen, können daher eine denkmalschutzrechtliche Genehmigung erfordern. Es empfiehlt sich, geplante Arbeiten frühzeitig mit der Denkmalbehörde abzustimmen, bevor die Gemeinschaft darüber beschließt.
             </p>
           </details>
         </div>
@@ -446,13 +483,8 @@
               <span>Rhönstraße 121<br />60385 Frankfurt am Main</span>
             </li>
             <li>
-              <span class="c-label">Geschäftszeiten</span>
+              <span class="c-label">Erreichbar</span>
               <span>Mo–Fr 09:00–17:00 Uhr</span>
-            </li>
-            <li>
-              <span class="c-label">Notrufnummer</span>
-              <a href="tel:+496994945316">069 949 45 316</a>
-              <span class="c-note">außerhalb der Geschäftszeiten, für Schäden, die nicht warten können</span>
             </li>
           </ul>
 
@@ -596,7 +628,7 @@
           <button type="submit" class="btn btn-primary btn-block">Unverbindliches Erstgespräch anfragen</button>
 
           <p class="form-privacy-note">
-            Die Klare Kante Hausverwaltung GmbH verwendet Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.
+            Ihre Angaben verwenden wir ausschließlich zur Bearbeitung Ihrer Anfrage.
             Weitere Informationen finden Sie in unserer
             <a href="/datenschutz">Datenschutzerklärung</a>.
           </p>
@@ -626,6 +658,8 @@
         <a href="/weg-verwaltung-kosten">Kosten der WEG-Verwaltung</a>
         <a href="/verwaltungsbeirat-weg">Verwaltungsbeirat der WEG</a>
         <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>
+        <a href="/ratgeber/">Ratgeber</a>
+        <a href="/hausverwaltung-nachfolge">Hausverwaltung abgeben</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ueber">Über uns</a>
         <a href="#kontakt-cta">Kontakt</a>
@@ -639,7 +673,7 @@
       </nav>
     </div>
     <div class="wrap footer-bottom">
-      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung GmbH</p>
+      <p>© <span id="jahr">2026</span> Klare Kante Hausverwaltung · Nico Springhetti</p>
     </div>
   </footer>
 
