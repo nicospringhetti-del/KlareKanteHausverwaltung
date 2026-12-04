@@ -385,25 +385,26 @@ module.exports = [
                             "Historische Altstadt Dreieichenhain rund um die Burg Hayn (Turmburg aus dem 11. Jahrhundert)"
                         ],
         "schutz":  [
-                       "Gestaltungs- und Erhaltungssatzung für die historische Altstadt von Dreieichenhain (22.04.1999)",
+                       "Gestaltungs- und Erhaltungssatzung für die historische Altstadt von Dreieichenhain (Neufassung, gültig ab 26.11.2025; Vorgängerfassung vom 22.04.1999)",
+                       "Gestaltungs- und Erhaltungssatzung der Stadt Dreieich für die Villenkolonie Buchschlag (gültig ab 01.08.2025)",
                        "Denkmalschutz: Gesamtanlage Villenkolonie Buchschlag (frühes Beispiel der deutschen Gartenstadtbewegung)",
-                       "Vorgartensatzung der Stadt Dreieich für alle Ortsteile (2023)"
+                       "Vorgartensatzung der Stadt Dreieich für alle Ortsteile (14.08.2023)"
                    ],
         "oepnv":  "S6 ab Bahnhof Buchschlag nach Frankfurt; Dreieichbahn RB 61 im Stundentakt über Offenthal, Götzenhain, Dreieichenhain, Sprendlingen und Buchschlag bis Frankfurt Hauptbahnhof.",
         "weg_themen":  [
-                           "Gestaltungs- und Erhaltungssatzung Altstadt Dreieichenhain: Vorgaben vor Beschlüssen über Fassade, Dach oder Fenster prüfen",
-                           "Gesamtanlage Villenkolonie Buchschlag: Jugendstilbauten nur in Abstimmung mit der Denkmalschutzbehörde verändern",
+                           "Gestaltungs- und Erhaltungssatzung Altstadt Dreieichenhain: Vorgaben in der ab 26.11.2025 geltenden Fassung vor Beschlüssen über Fassade, Dach oder Fenster prüfen",
+                           "Villenkolonie Buchschlag: eigene Gestaltungs- und Erhaltungssatzung seit 01.08.2025, zusätzlich Denkmalschutz als Gesamtanlage",
                            "Stadtweite Vorgartensatzung: bei Neugestaltung von Außenanlagen und Stellplätzen berücksichtigen"
                        ],
         "kurzGesagt":  "Dreieich liegt südlich von Frankfurt und ist über die S6 in Buchschlag und die Dreieichbahn angebunden. Die Villenkolonie Buchschlag steht als Gesamtanlage unter Denkmalschutz, für die Altstadt von Dreieichenhain gilt eine Gestaltungs- und Erhaltungssatzung.",
         "faqNeu":  [
                        {
                            "q":  "Was gilt für Wohngebäude in der Altstadt von Dreieichenhain?",
-                           "a":  "Für die historische Altstadt besteht eine Gestaltungs- und Erhaltungssatzung (Stand 22.04.1999). Sie soll Ortsbild und Bausubstanz schützen und zugleich zeitgemäßes Wohnen ermöglichen. Welche Maßnahmen genehmigungspflichtig sind, ergibt sich aus dem Satzungstext; eine Abstimmung mit der Stadt vor dem Beschluss ist sinnvoll."
+                           "a":  "Für die historische Altstadt besteht eine Gestaltungs- und Erhaltungssatzung; das Stadtrecht führt dazu eine Neufassung, die ab dem 26.11.2025 gilt und die Fassung vom 22.04.1999 ablöst. Sie soll Ortsbild und Bausubstanz schützen und zugleich zeitgemäßes Wohnen ermöglichen. Welche Maßnahmen genehmigungspflichtig sind, ergibt sich aus dem Satzungstext; eine Abstimmung mit der Stadt vor dem Beschluss ist sinnvoll."
                        },
                        {
                            "q":  "Steht Buchschlag unter Denkmalschutz?",
-                           "a":  "Die Villenkolonie Buchschlag ist als Gesamtanlage in der Denkmalliste geführt. Sie wurde 1904 gegründet und nach einem Bebauungsplan von Friedrich Pützer aus dem Jahr 1905 angelegt. Bei Veränderungen an Gebäuden in der Gesamtanlage kann eine denkmalrechtliche Genehmigung erforderlich sein."
+                           "a":  "Die Villenkolonie Buchschlag ist als Gesamtanlage in der Denkmalliste geführt. Sie wurde 1904 gegründet und nach einem Bebauungsplan von Friedrich Pützer aus dem Jahr 1905 angelegt. Seit dem 01.08.2025 gilt für sie zusätzlich eine eigene Gestaltungs- und Erhaltungssatzung der Stadt Dreieich. Bei Veränderungen an Gebäuden in der Gesamtanlage kann außerdem eine denkmalrechtliche Genehmigung erforderlich sein."
                        },
                        {
                            "q":  "Gibt es in Dreieich Vorgaben für Vorgärten?",
@@ -414,7 +415,8 @@ module.exports = [
                         "https://de.wikipedia.org/wiki/Dreieich",
                         "https://de.wikipedia.org/wiki/Liste_der_Kulturdenkm%C3%A4ler_in_Dreieich",
                         "https://www.dreieich.de/rathaus-service/stadtpolitik-stadtrecht/stadtrecht/stadtrecht-satzung/6-bau-und-wohnungswesen/6.007-0-gestaltungs-und-erhaltungssatzung-fuer-die-historische-altstadt-von-dreieichenhain-22.04.1999.pdf?cid=101",
-                        "https://www.dreieich.de/rathaus-service/stadtpolitik-stadtrecht/stadtrecht/stadtrecht-satzung/6-bau-und-wohnungswesen/6.009-vorgartensatzung-der-stadt-dreieich-fuer-alle-ortsteile-2023.pdf?cid=1f7b"
+                        "https://www.dreieich.de/rathaus-service/stadtpolitik-stadtrecht/stadtrecht/stadtrecht-satzung/6-bau-und-wohnungswesen/6.009-vorgartensatzung-der-stadt-dreieich-fuer-alle-ortsteile-2023.pdf?cid=1f7b",
+                        "https://www.dreieich.de/rathaus-service/stadtpolitik-stadtrecht/stadtrecht/ (Satzungsverzeichnis Abschnitt 6, Stand der Satzungen geprüft am 04.12.2026)"
                     ],
         "stand":  "Dezember 2026"
     }

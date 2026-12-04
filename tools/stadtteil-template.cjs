@@ -378,7 +378,7 @@ ${breadcrumbHtml(d.ort, d.umland)}
         </div>
       </div>
     </section>
-${ortsprofilHtml(d.ort, d.orte)}${d.umland ? "" : `
+${ortsprofilHtml(d.ort, d.orte)}${(!d.s1Title || d.s1Title === "-") ? "" : `
     <!-- ==================================================================
          BAUBESTAND  ·  inhaltlicher Eigenwert dieser Seite
          ================================================================== -->
