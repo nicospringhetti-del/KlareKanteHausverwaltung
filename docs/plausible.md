@@ -1,3 +1,5 @@
+> **Historisch.** Abgelöst am 04.12.2026 durch `docs/reichweitenmessung.md`. Das Plausible-Konto ist am 03.12.2026 abgelaufen; ab 04.12.2026 wurde dort nicht mehr gezählt. Dieses Dokument bleibt als Nachweis des damaligen Stands erhalten.
+
 # Plausible Analytics – Einbindung und Inbetriebnahme
 
 Stand: 22.10.2026. Nur öffentliche Website; Portal und fremde Arbeitsstände bleiben unverändert.

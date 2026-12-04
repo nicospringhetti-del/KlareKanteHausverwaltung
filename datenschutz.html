@@ -226,34 +226,56 @@
       Dritte übertragen.
     </p>
 
-    <h2 id="plausible">9a. Reichweitenmessung mit Plausible Analytics</h2>
+    <h2 id="reichweitenmessung">9a. Reichweitenmessung</h2>
     <p>
-      Auf unserer öffentlichen Website nutzen wir Plausible Analytics der Plausible Insights OÜ,
-      Västriku tn 2, 50403 Tartu, Estland. Wir werten Seitenaufrufe, Herkunftsseiten, Browser-
-      und Gerätearten, ungefähre Regionen, Lesetiefe und Nutzungsdauer sowie Kontaktaktionen
-      aus, um unser Informationsangebot und die Kontaktmöglichkeiten zu verbessern.
-      Das interne Eigentümerportal wird hierüber nicht erfasst.
+      Auf unserer öffentlichen Website zählen wir Seitenaufrufe und einige Kontaktaktionen, um
+      unser Informationsangebot und die Erreichbarkeit zu verbessern. Technisch nutzen wir dafür
+      den Dienst PostHog in der EU-Ausführung („PostHog Cloud EU"); die Auswertungsdaten werden
+      in Frankfurt am Main verarbeitet. Wir binden kein Programm des Anbieters in unsere Seiten
+      ein, sondern übertragen die unten genannten Angaben mit einer eigenen, wenige Kilobyte
+      großen Funktion. Das interne Eigentümerportal wird hierüber nicht erfasst.
     </p>
     <p>
-      Plausible setzt hierfür keine Cookies oder dauerhaften Gerätekennungen. Nach Angaben
-      des Anbieters werden IP-Adresse und Browserinformationen für eine täglich wechselnde,
-      auf diese Website begrenzte Kennung verarbeitet; die IP-Adresse wird nicht gespeichert.
-      Die Verarbeitung der Besuchsdaten erfolgt laut Anbieter innerhalb der EU.
+      <strong>Was übertragen wird.</strong> Ausschließlich: die aufgerufene Seite in Form einer
+      feststehenden Adresse aus einer hinterlegten Liste unserer öffentlichen Seiten; ein
+      Ereignisname aus einer festen Liste (Seitenaufruf, Klick auf eine Telefonnummer, Klick auf
+      eine E-Mail-Adresse, Beginn einer Formulareingabe, vom Formulardienst bestätigte
+      Übermittlung des Kontakt- oder des Rückrufformulars); bei gedruckten QR-Codes eine von
+      vier feststehenden Kampagnenbezeichnungen; der Zeitpunkt.
     </p>
     <p>
-      Erfasst werden Telefon- und E-Mail-Klicks, der Beginn einer Formulareingabe und vom
-      Formulardienst bestätigte Übermittlungen. Formularinhalte und angeklickte Telefonnummern
-      oder E-Mail-Adressen übermitteln wir nicht an Plausible. Seitenadressen werden auf bekannte
-      öffentliche Seiten beschränkt; freie Parameter und Anker werden entfernt. Bekannte
-      Visitenkarten-Kennungen übersetzen wir in feste Quellenbezeichnungen. Bei Herkunftsseiten
-      übertragen wir nur den Ursprung (Domain), keine Pfade oder Parameter.
+      <strong>Was ausdrücklich nicht übertragen wird.</strong> Keine Herkunftsseite, keine
+      Angaben zu Gerät, Browser, Bildschirm, Sprache oder Zeitzone, keine Lesetiefe und keine
+      Verweildauer. Wir setzen keine Cookies und speichern nichts in Ihrem Browser, auch nicht
+      im Local Storage. Es wird keine wiedererkennbare Besucher- oder Sitzungskennung gebildet:
+      Jedes geladene Dokument erhält eine Zufallskennung, die nur im Arbeitsspeicher besteht und
+      beim Verlassen der Seite verfällt. Eine Wiedererkennung über Seiten, Besuche oder Geräte
+      hinweg ist damit nicht möglich; wir können deshalb keine Besucherzahlen ausweisen, sondern
+      nur Aufrufe zählen. Formularinhalte sowie angeklickte Telefonnummern und E-Mail-Adressen
+      übermitteln wir nicht. Freie Adressbestandteile wie Suchbegriffe, Parameter und Anker
+      entfernen wir vor der Übertragung.
     </p>
     <p>
-      Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist die
-      datensparsame Verbesserung der Website. Diese Messung erfolgt unabhängig von Ihrer
-      Entscheidung zur Google-Werbemessung. Weitere Informationen:
-      <a href="https://plausible.io/data-policy" target="_blank" rel="noopener noreferrer">Plausible-Datenrichtlinie</a>.
-      Ihr Widerspruchsrecht wird in Abschnitt 14 erläutert.
+      <strong>IP-Adresse.</strong> Wie bei jedem Abruf einer Internetadresse erhält der Anbieter
+      beim Empfang der Messung technisch bedingt Ihre IP-Adresse. In unserem Konto ist
+      eingestellt, dass die IP-Adresse verworfen und nicht zu den Auswertungsdaten gespeichert
+      wird; zusätzlich übertragen wir bei jedem Ereignis die Anweisung, keine Standortbestimmung
+      aus der IP-Adresse vorzunehmen. Eine kurzzeitige Speicherung in Betriebsprotokollen des
+      Anbieters ist nicht auszuschließen.
+    </p>
+    <p>
+      <strong>Auftragsverarbeitung und Drittland.</strong> Mit dem Anbieter besteht ein Vertrag
+      zur Auftragsverarbeitung nach Art. 28 DSGVO. Verarbeitungen außerhalb der EU – etwa für
+      Kontoverwaltung, Support und Betriebsprotokolle – stützt der Anbieter auf die
+      EU-Standardvertragsklauseln.
+    </p>
+    <p>
+      <strong>Rechtsgrundlage, Speicherdauer, Widerspruch.</strong> Rechtsgrundlage ist Art. 6
+      Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist die datensparsame Verbesserung
+      unserer Website. Da wir weder Cookies setzen noch Informationen aus Ihrem Endgerät
+      auslesen, ist für diese Messung keine Einwilligung erforderlich. Die Auswertungsdaten
+      werden nach einem Jahr gelöscht. Diese Messung erfolgt unabhängig von Ihrer Entscheidung
+      zur Google-Werbemessung. Ihr Widerspruchsrecht wird in Abschnitt 14 erläutert.
     </p>
 
     <h2>10. Digitales Eigentümerportal</h2>
@@ -309,11 +331,13 @@
       </li>
       <li>
         <strong>Supabase, Inc.</strong> – Datenbank- und Authentifizierungsdienst für das
-        Eigentümerportal. Laut der von Supabase veröffentlichten Datenschutzerklärung
-        verarbeitet Supabase Daten auch außerhalb der EU (u. a. in den USA) und stützt
-        entsprechende Übermittlungen auf die EU-Standardvertragsklauseln. Ob für das
-        konkret genutzte Projekt eine EU-Hosting-Region gewählt wurde, ist derzeit nicht
-        abschließend verifiziert.
+        Eigentümerportal. Das von uns genutzte Projekt ist in der EU-Region Frankfurt am Main
+        (eu-central-1) eingerichtet; die dort gespeicherten Datenbankinhalte liegen damit in
+        Deutschland.
+        Laut der von Supabase veröffentlichten Datenschutzerklärung verarbeitet Supabase
+        daneben Daten auch außerhalb der EU (u. a. in den USA) – etwa zur Verwaltung des
+        Kontos, für Support und Betriebsprotokolle – und stützt entsprechende Übermittlungen
+        auf die EU-Standardvertragsklauseln.
       </li>
       <li>
         <strong>Web3Forms</strong> – Verarbeitung und Weiterleitung von Anfragen über das
@@ -321,6 +345,13 @@
         Verarbeitung außerhalb der EU eingesetzten Garantien liegen uns derzeit keine
         verifizierten Angaben vor; eine Verarbeitung außerhalb der EU/des EWR ist nicht
         auszuschließen.
+      </li>
+      <li>
+        <strong>PostHog</strong> – Reichweitenmessung unserer öffentlichen Website (Abschnitt
+        9a). Die Auswertungsdaten werden in der EU-Ausführung des Dienstes in Frankfurt am Main
+        verarbeitet. Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28
+        DSGVO. Verarbeitungen außerhalb der EU – etwa für Kontoverwaltung, Support und
+        Betriebsprotokolle – stützt der Anbieter auf die EU-Standardvertragsklauseln.
       </li>
       <li>
         <strong>OpenAI Ireland Ltd.</strong> – Erstellung von Antwortentwürfen zu eingehenden

@@ -1,8 +1,26 @@
-/* Plausible: nur öffentliche Produktionsseiten; keine Formulardaten/freien URLs.
-   Konfiguration zentral, Einbindung einmal pro statischem HTML-Dokument im Head. */
+/* Reichweitenmessung der oeffentlichen Website. Ziel: PostHog Cloud EU, Region Frankfurt.
+   Konfiguration zentral, Einbindung einmal pro statischem HTML-Dokument im Head.
+
+   Bewusst OHNE das PostHog-Skript (rund 410 KB). Gesendet wird direkt an die oeffentliche
+   Schnittstelle, mit einem selbst zusammengestellten Rumpf. Vorteile: nichts wird aus dem
+   Endgeraet gelesen, die Seite bleibt schnell, und es kann nur das uebertragen werden,
+   was unten ausdruecklich aufgebaut wird.
+
+   Erfasst: bekannte oeffentliche Pfade, feste Ereignisnamen, die vier festen
+   Kampagnenwerte gedruckter QR-Codes.
+   Nicht erfasst: Referrer, Geraet, Browser, Bildschirm, Sprache, Zeitzone, Lesetiefe,
+   Verweildauer, Cookies, Local Storage, wiedererkennbare Besucher- oder Sitzungskennungen.
+   Grund: Pfad, Ereignis und Kampagnenkennung stehen in der vom Besucher selbst
+   aufgerufenen Adresse. Alles andere muesste aus dem Endgeraet gelesen werden und waere
+   nach strenger Auslegung von Paragraf 25 TDDDG einwilligungsnah. */
 (function () {
   "use strict";
   if (window.kkAnalytics) return;
+
+  /* Oeffentlicher Projekt-Token aus dem PostHog-Konto; steht ohnehin im Quelltext.
+     Vor dem Livegang durch den echten Wert ersetzen (beginnt mit phc_). */
+  var TOKEN = window.KK_ANALYTICS_TOKEN || "phc_PLATZHALTER_BITTE_ERSETZEN";
+  var ZIEL = "https://eu.i.posthog.com/i/v0/e/";
 
   var DOMAIN = "klarekante-hausverwaltung.de";
   var PAGES = ["/", "/404", "/datenschutz", "/impressum", "/support/", "/rueckruf",
@@ -37,7 +55,7 @@
   var CHANNELS = { f: "friseur-geschaefte", b: "briefkasten", p: "persoenlich", m: "multiplikator" };
   var EVENTS = ["Telefon_Klick", "Email_Klick", "Formular_Begonnen", "Anfrage_Gesendet", "Rueckruf_Gesendet"];
 
-  function publicUrl(value) {
+  function sauberesZiel(value) {
     try {
       var url = new URL(value);
       if (url.protocol !== "https:" || url.port ||
@@ -46,57 +64,82 @@
       if (path !== "/" && path !== "/support/") path = path.replace(/\/$/, "");
       if (path === "/support") path = "/support/";
       if (PAGES.indexOf(path) === -1) return null;
-      var key = (url.searchParams.get("k") || "").toLowerCase();
-      var channel = Object.prototype.hasOwnProperty.call(CHANNELS, key) ? CHANNELS[key] : null;
-      return "https://" + DOMAIN + path + (channel ?
-        "?utm_source=visitenkarte&utm_medium=qr&utm_campaign=" + channel : "");
+      return "https://" + DOMAIN + path;
     } catch (e) { return null; }
   }
 
-  if (!publicUrl(window.location.href)) return;
-
-  function referrer(value) {
+  function kampagne(value) {
     try {
-      var url = new URL(value);
-      return /^https?:$/.test(url.protocol) ? url.origin + "/" : null;
+      var key = (new URL(value).searchParams.get("k") || "").toLowerCase();
+      return Object.prototype.hasOwnProperty.call(CHANNELS, key) ? CHANNELS[key] : null;
     } catch (e) { return null; }
   }
 
-  window.plausible = window.plausible || function () {
-    (window.plausible.q = window.plausible.q || []).push(arguments);
-  };
-  window.plausible.init = window.plausible.init || function (options) { window.plausible.o = options || {}; };
-  window.plausible.init({
-    autoCapturePageviews: false,
-    /* Der Kontostandard zählt jeden Submit vor der Serverantwort. Stattdessen
-       unten nur feste Ereignisse und in script.js bestätigte Erfolge melden. */
-    formSubmissions: false,
-    outboundLinks: false,
-    fileDownloads: false,
-    transformRequest: function (payload) {
-      var url = publicUrl(payload.u);
-      if (!url || (payload.n !== "pageview" && payload.n !== "engagement" && EVENTS.indexOf(payload.n) === -1)) return null;
-      var safe = { n: payload.n, v: payload.v, d: DOMAIN, u: url, r: referrer(payload.r) };
-      if (payload.n === "engagement") {
-        if (typeof payload.sd === "number" && isFinite(payload.sd)) safe.sd = Math.max(0, Math.min(100, payload.sd));
-        if (typeof payload.e === "number" && isFinite(payload.e)) safe.e = Math.max(0, payload.e);
+  /* Eine Zufallskennung je geladenem Dokument, nur im Arbeitsspeicher. Die Schnittstelle
+     verlangt ein Feld "distinct_id"; ein fester Wert ist laut Anbieter unerwuenscht.
+     Die Kennung wird nirgends gespeichert und ueberlebt den Seitenwechsel nicht, es
+     entsteht also keine Wiedererkennung ueber Seiten oder Besuche hinweg. */
+  function kennung() {
+    try {
+      if (window.crypto && typeof window.crypto.randomUUID === "function") return window.crypto.randomUUID();
+      if (window.crypto && window.crypto.getRandomValues) {
+        var puffer = new Uint8Array(16);
+        window.crypto.getRandomValues(puffer);
+        return Array.prototype.map.call(puffer, function (b) {
+          return ("0" + b.toString(16)).slice(-2);
+        }).join("");
       }
-      var kind = payload.p && payload.p.formular;
-      if (payload.n === "Formular_Begonnen" && (kind === "kontakt" || kind === "rueckruf")) {
-        safe.p = { formular: kind };
-      }
-      return safe;
+    } catch (e) { /* weiter mit Rueckfallwert */ }
+    return "zz" + String(Math.random()).slice(2, 14) + String(Math.random()).slice(2, 8);
+  }
+  var KENNUNG = kennung();
+
+  function senden(name) {
+    var ziel = sauberesZiel(window.location.href);
+    if (!ziel) return;
+    var merkmale = {
+      $current_url: ziel,
+      /* Kein Personenprofil, keine Standortermittlung aus der IP-Adresse. */
+      $process_person_profile: false,
+      $geoip_disable: true,
+      $lib: "klare-kante-eigen"
+    };
+    var label = kampagne(window.location.href);
+    if (label) merkmale.kampagne = label;
+    if (arguments.length > 1 && (arguments[1] === "kontakt" || arguments[1] === "rueckruf")) {
+      merkmale.formular = arguments[1];
     }
-  });
-
-  window.kkAnalytics = function (name, kind) {
-    if (EVENTS.indexOf(name) === -1 || !publicUrl(window.location.href)) return;
+    var rumpf;
     try {
-      var options = { url: window.location.href };
-      if (name === "Formular_Begonnen") options.props = { formular: kind };
-      window.plausible(name, options);
-    } catch (e) { /* Messung darf weder Kontaktlinks noch Versand unterbrechen. */ }
+      rumpf = JSON.stringify({
+        api_key: TOKEN,
+        event: name,
+        distinct_id: KENNUNG,
+        properties: merkmale,
+        timestamp: new Date().toISOString()
+      });
+    } catch (e) { return; }
+    try {
+      if (navigator.sendBeacon && navigator.sendBeacon(ZIEL, new Blob([rumpf], { type: "text/plain" }))) return;
+    } catch (e) { /* weiter mit fetch */ }
+    try {
+      fetch(ZIEL, { method: "POST", headers: { "Content-Type": "text/plain" }, body: rumpf,
+        keepalive: true, mode: "cors", credentials: "omit", referrerPolicy: "no-referrer" })
+        .catch(function () {});
+    } catch (e) { /* Messung darf nichts unterbrechen. */ }
+  }
+
+  /* Oeffentliche Schnittstelle fuer script.js. Sie existiert immer, damit Kontaktlinks und
+     Formulare auch dann funktionieren, wenn gar nicht gemessen wird. */
+  var aktiv = false;
+  window.kkAnalytics = function (name, kind) {
+    if (!aktiv || EVENTS.indexOf(name) === -1) return;
+    try { senden(name, kind); } catch (e) { /* niemals weiterwerfen */ }
   };
+
+  aktiv = !!sauberesZiel(window.location.href) &&
+    /^phc_[A-Za-z0-9_-]{10,}$/.test(TOKEN) && TOKEN.indexOf("PLATZHALTER") === -1;
+  if (!aktiv) return;
 
   document.addEventListener("click", function (event) {
     var link = event.target.closest && event.target.closest("a[href]");
@@ -106,49 +149,40 @@
     if (/^mailto:/i.test(href)) window.kkAnalytics("Email_Klick");
   });
 
-  var started = [];
-  function formStarted(event) {
+  var begonnen = [];
+  function formularBegonnen(event) {
     var field = event.target;
     var form = field.form;
     if (!event.isTrusted || !form || field.disabled || field.readOnly ||
         !/^(INPUT|TEXTAREA|SELECT)$/.test(field.tagName) ||
         /^(hidden|submit|button|reset)$/.test(field.type) || field.name === "botcheck" ||
-        !String(field.value || "").trim() || started.indexOf(form) !== -1) return;
+        !String(field.value || "").trim() || begonnen.indexOf(form) !== -1) return;
     var kind = form.id === "kontaktformular" ? "kontakt" : form.id === "rueckrufformular" ? "rueckruf" : null;
     if (!kind) return;
-    started.push(form);
+    begonnen.push(form);
     window.kkAnalytics("Formular_Begonnen", kind);
   }
-  document.addEventListener("input", formStarted);
-  document.addEventListener("change", formStarted);
+  document.addEventListener("input", formularBegonnen);
+  document.addEventListener("change", formularBegonnen);
 
-  /* Eine gemeinsame Zählung für Laden, push/pop/replaceState und BFCache.
-     SDK-Automatik ist aus: keine konkurrierenden Pfad-Merklisten/Doppelzählung.
-     Anker und Query-Änderungen zählen nicht als neue Seite. */
-  var lastPath;
-  function pageview(force) {
-    var url = publicUrl(window.location.href);
-    var path = url ? new URL(url).pathname : null;
-    if (path && (force || path !== lastPath)) {
-      try { window.plausible("pageview", { url: window.location.href }); } catch (e) {}
-    }
-    lastPath = path;
+  /* Eine gemeinsame Zaehlung fuer Laden, push/pop/replaceState und Rueckkehr aus dem
+     Browser-Zwischenspeicher. Anker- und Parameteraenderungen zaehlen nicht neu. */
+  var letzterPfad;
+  function seitenaufruf(erzwingen) {
+    var ziel = sauberesZiel(window.location.href);
+    var pfad = ziel ? new URL(ziel).pathname : null;
+    if (pfad && (erzwingen || pfad !== letzterPfad)) senden("$pageview");
+    letzterPfad = pfad;
   }
   ["pushState", "replaceState"].forEach(function (method) {
     var original = window.history[method];
     window.history[method] = function () {
       var result = original.apply(this, arguments);
-      pageview(false);
+      seitenaufruf(false);
       return result;
     };
   });
-  window.addEventListener("popstate", function () { pageview(false); });
-  window.addEventListener("pageshow", function (event) { if (event.persisted) pageview(true); });
-  pageview(false);
-
-  var script = document.createElement("script");
-  script.async = true;
-  script.src = "https://plausible.io/js/pa-Hq0u0PME5BWAIW0bO0PDH.js";
-  script.referrerPolicy = "no-referrer";
-  document.head.appendChild(script);
+  window.addEventListener("popstate", function () { seitenaufruf(false); });
+  window.addEventListener("pageshow", function (event) { if (event.persisted) seitenaufruf(true); });
+  seitenaufruf(false);
 })();
