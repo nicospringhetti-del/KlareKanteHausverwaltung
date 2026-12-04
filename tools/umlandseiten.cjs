@@ -38,18 +38,25 @@ for (const d0 of DATEN) {
     fehler.push(`${d.slug}: falscher Ortsbezug „Frankfurt-…“`);
   }
 
-  if (!NUR_PRUEFEN) fs.writeFileSync(path.join(ROOT, `${d.pfad}.html`), html, "utf8");
+  /* Nur schreiben und lastmod fortschreiben, wenn sich die Seite wirklich
+     aendert. Sonst datiert jeder Lauf den gesamten Bestand um. */
+  const ziel = path.join(ROOT, `${d.pfad}.html`);
+  const alt = fs.existsSync(ziel) ? fs.readFileSync(ziel, "utf8") : null;
+  const seiteGeaendert = alt !== html;
+  if (!NUR_PRUEFEN && seiteGeaendert) fs.writeFileSync(ziel, html, "utf8");
 
   const loc = `https://klarekante-hausverwaltung.de/${d.pfad}`;
   if (sitemap.includes(`${loc}<`)) {
-    sitemap = sitemap.replace(new RegExp(`(${loc}</loc>\\s*<lastmod>)[^<]*(</lastmod>)`), `$1${heute}$2`);
+    if (seiteGeaendert) {
+      sitemap = sitemap.replace(new RegExp(`(${loc}</loc>\\s*<lastmod>)[^<]*(</lastmod>)`), `$1${heute}$2`);
+    }
   } else {
     sitemap = sitemap.replace(/\r?\n?<\/urlset>\s*$/, "\r\n" + [
       "  <url>", `    <loc>${loc}</loc>`, `    <lastmod>${heute}</lastmod>`,
       "    <changefreq>monthly</changefreq>", "    <priority>0.7</priority>", "  </url>",
     ].join("\r\n") + "\r\n</urlset>\r\n");
   }
-  console.log(`${NUR_PRUEFEN ? "geprueft" : "geschrieben"}: ${d.pfad}.html (${Buffer.byteLength(html)} Bytes)`);
+  console.log(`${NUR_PRUEFEN ? "geprueft" : seiteGeaendert ? "geschrieben" : "unveraendert"}: ${d.pfad}.html (${Buffer.byteLength(html)} Bytes)`);
 }
 
 if (fehler.length) { console.error("FEHLER:\n - " + fehler.join("\n - ")); process.exit(1); }

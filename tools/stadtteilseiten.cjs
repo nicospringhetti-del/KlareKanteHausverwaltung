@@ -102,6 +102,10 @@ if (fehler.length) {
 const crlf = (s) => s.replace(/\r?\n/g, "\r\n");
 
 const erzeugt = [];
+/* Slugs, deren Seite sich tatsaechlich geaendert hat. Nur fuer diese wird
+   spaeter das lastmod in der sitemap.xml fortgeschrieben - sonst datiert
+   jeder Lauf den gesamten Bestand um, ohne dass sich etwas geaendert hat. */
+const geaendert = new Set();
 for (const d of DATEN) {
   const html = crlf(render(d));
 
@@ -118,7 +122,11 @@ for (const d of DATEN) {
   }
 
   const datei = path.join(ROOT, `weg-verwaltung-frankfurt-${d.slug}.html`);
-  if (!NUR_PRUEFEN) fs.writeFileSync(datei, html, "utf8");
+  const alt = fs.existsSync(datei) ? fs.readFileSync(datei, "utf8") : null;
+  if (alt !== html) {
+    geaendert.add(d.slug);
+    if (!NUR_PRUEFEN) fs.writeFileSync(datei, html, "utf8");
+  }
   erzeugt.push({ slug: d.slug, ort: d.ort, bytes: Buffer.byteLength(html) });
 }
 
@@ -181,8 +189,11 @@ const neueEintraege = DATEN
 if (neueEintraege.length) {
   sitemap = sitemap.replace(/\r?\n?<\/urlset>\s*$/, "\r\n" + neueEintraege.join("\r\n") + "\r\n</urlset>\r\n");
 }
-/* lastmod der neu erzeugten Seiten auf heute setzen. */
+/* lastmod nur dort auf heute setzen, wo sich die Seite wirklich geaendert
+   hat. Frueher traf das jeden Lauf alle Seiten; damit stand in der
+   sitemap.xml ein Aenderungsdatum, an dem sich nichts geaendert hatte. */
 for (const d of DATEN) {
+  if (!geaendert.has(d.slug)) continue;
   const re = new RegExp(`(/weg-verwaltung-frankfurt-${d.slug}</loc>\\s*<lastmod>)[^<]*(</lastmod>)`);
   sitemap = sitemap.replace(re, `$1${heute}$2`);
 }
@@ -191,6 +202,7 @@ if (!NUR_PRUEFEN) fs.writeFileSync(sitemapPfad, sitemap, "utf8");
 /* ------------------------------------------------------------------ Bericht */
 console.log(NUR_PRUEFEN ? "PRUEFLAUF – nichts geschrieben" : "geschrieben:");
 console.log(`  Stadtteilseiten neu erzeugt: ${erzeugt.length}`);
+console.log(`  davon inhaltlich geaendert (lastmod fortgeschrieben): ${geaendert.size}`);
 console.log(`  Handgeschriebene Seiten unberuehrt: ${BESTEHEND.length}`);
 console.log(`  Stadtteilseiten gesamt: ${erzeugt.length + BESTEHEND.length}`);
 console.log(`  analytics.js PAGES-Eintraege: ${alleP.length}`);
