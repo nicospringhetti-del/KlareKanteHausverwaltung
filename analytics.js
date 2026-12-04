@@ -18,8 +18,9 @@
   if (window.kkAnalytics) return;
 
   /* Oeffentlicher Projekt-Token aus dem PostHog-Konto; steht ohnehin im Quelltext.
-     Vor dem Livegang durch den echten Wert ersetzen (beginnt mit phc_). */
-  var TOKEN = window.KK_ANALYTICS_TOKEN || "phc_PLATZHALTER_BITTE_ERSETZEN";
+     Projekt 382957 "klarekante-hausverwaltung.de", Organisation Klare Kante
+     Hausverwaltung GmbH, Region EU (Frankfurt am Main), eingetragen am 04.12.2026. */
+  var TOKEN = window.KK_ANALYTICS_TOKEN || "phc_sWxxQRPQQiNTXuxTcKQHNPNjVXeVnEdduBS493KQYBef";
   var ZIEL = "https://eu.i.posthog.com/i/v0/e/";
 
   var DOMAIN = "klarekante-hausverwaltung.de";

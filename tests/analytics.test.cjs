@@ -10,6 +10,9 @@ const ROOT = path.resolve(__dirname, '..');
 const ORIGIN = 'https://klarekante-hausverwaltung.de';
 const MESSZIEL = 'https://eu.i.posthog.com/i/v0/e/';
 const TESTTOKEN = 'phc_TESTTOKEN0000TESTTOKEN0000TESTTOKEN';
+/* Unersetzter Platzhalter: wird im Test aktiv gesetzt, damit die Pruefung
+   unabhaengig davon ist, was in der ausgelieferten Datei steht. */
+const PLATZHALTER = 'phc_PLATZHALTER_BITTE_ERSETZEN';
 /* Nur diese Merkmale darf ein Ereignis enthalten. Alles andere ist ein Fehler. */
 const ERLAUBTE_MERKMALE = ['$current_url', '$process_person_profile', '$geoip_disable', '$lib', 'kampagne', 'formular'];
 const pages = fs.readdirSync(ROOT).filter(f => f.endsWith('.html')).concat('support/index.html');
@@ -23,7 +26,8 @@ after(async () => { if (browser) await browser.close(); });
 async function open(url = ORIGIN + '/', opts = {}) {
   const context = await browser.newContext(opts.mobile ? devices['Pixel 7'] : {});
   const state = { events: [], forms: [], google: [], fremd: [], errors: [], mode: 'success' };
-  if (!opts.ohneToken) await context.addInitScript(token => { window.KK_ANALYTICS_TOKEN = token; }, TESTTOKEN);
+  await context.addInitScript(token => { window.KK_ANALYTICS_TOKEN = token; },
+    opts.ohneToken ? PLATZHALTER : TESTTOKEN);
   if (opts.ohneBeacon) await context.addInitScript(() => { navigator.sendBeacon = undefined; });
   await context.route('**/*', async route => {
     const req = route.request(), u = new URL(req.url());
@@ -124,6 +128,18 @@ test('Jedes HTML-Dokument: eine Einbindung im Head, ein Seitenaufruf, kein Fremd
       privateSafe(s);
     } finally { await s.close(); }
   }
+});
+
+test('Ausgelieferte Datei: EU-Endpunkt und echter Projekt-Token', () => {
+  const quelle = fs.readFileSync(path.join(ROOT, 'analytics.js'), 'utf8');
+  assert.ok(quelle.includes('var ZIEL = "' + MESSZIEL + '";'),
+    'Messziel muss die EU-Adresse sein, nicht die US-Adresse');
+  assert.ok(!/(us\.i\.posthog|app\.posthog|us\.posthog)/.test(quelle),
+    'Keine US-Adresse im Quelltext');
+  const treffer = quelle.match(/var TOKEN = window\.KK_ANALYTICS_TOKEN \|\| "(phc_[A-Za-z0-9_-]{10,})";/);
+  assert.ok(treffer, 'Projekt-Token fehlt oder hat ein unerwartetes Format');
+  assert.ok(treffer[1].indexOf('PLATZHALTER') === -1,
+    'Platzhalter darf nicht live gehen – echten Projekt-Token eintragen');
 });
 
 test('Ohne echten Token wird nichts gesendet', async () => {
