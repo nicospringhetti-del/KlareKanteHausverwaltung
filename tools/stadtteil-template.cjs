@@ -310,8 +310,6 @@ ${faqJson(d.faq, 10)}
         <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung</a>
         <a href="/mietverwaltung-frankfurt">Mietverwaltung</a>
         <a href="/#leistungen">Leistungen</a>
-        <a href="/#prinzipien">Prinzipien</a>
-        <a href="/#vorteile">Vorteile</a>
         <a href="/#ablauf">Ablauf</a>
         <a href="/#ueber">Über uns</a>
         <a href="/#faq">FAQ</a>

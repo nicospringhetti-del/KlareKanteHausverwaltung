@@ -112,7 +112,9 @@ main:focus { outline: none; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 92px; }
 
 /* Wortmarke */
-.brand { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; }
+/* flex: none - sonst staucht die Kopfzeile bei langer Navigation das
+   Logo zusammen (SVG mit width:auto gibt als erstes nach). */
+.brand { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; flex: none; }
 .brand-mark {
   width: 22px; height: 22px; flex: none; position: relative;
   background: var(--pine);
@@ -143,7 +145,7 @@ main:focus { outline: none; }
 }
 
 /* Navigation */
-.nav { display: flex; align-items: center; gap: clamp(1rem, 2.5vw, 2.25rem); }
+.nav { display: flex; align-items: center; gap: clamp(1rem, 1.8vw, 1.5rem); }
 .nav a {
   text-decoration: none; font-size: 0.9rem; font-weight: 500;
   position: relative; padding: 0.25rem 0; color: var(--ink);
@@ -574,10 +576,16 @@ main:focus { outline: none; }
 /* =====================================================================
    RESPONSIVE
    ===================================================================== */
-@media (max-width: 900px) {
+/* Die Kopfzeile ist auf 1200px begrenzt. Logo (284px) und Navigation
+   passen bis etwa 1200px Fensterbreite nebeneinander; darunter das
+   Burger-Menue, damit das Logo nicht gestaucht wird. */
+@media (max-width: 1200px) {
   .nav { display: none; }
   .nav-toggle { display: flex; }
   .mobile-nav.open { display: flex; }
+}
+
+@media (max-width: 900px) {
   .hero-grid { grid-template-columns: 1fr; }
   .hero-visual { display: none; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
