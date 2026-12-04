@@ -55,32 +55,64 @@ eigene „Person" – die Personen- und Sitzungsberichte von PostHog sind hier o
 die Ereigniszählung je Seite dagegen korrekt. Herkunft der Besucher: über die Google Search
 Console (Suchbegriffe, Klicks je Seite) und Google Ads, nicht über diese Messung.
 
+## Konto und Projekt (Stand 04.12.2026)
+
+- Organisation **Klare Kante Hausverwaltung GmbH**, Anmeldung über Google-SSO mit
+  `info@klarekante-hausverwaltung.de`. Dadurch existiert kein zusätzliches Passwort.
+- Region **EU**, `eu.posthog.com`, Projekt-ID **382957**, Projektname
+  `klarekante-hausverwaltung.de`. Kostenloser Tarif, keine Zahlungsmethode hinterlegt.
+- Im Projekt gesetzt und über die Schnittstelle zurückgelesen: `anonymize_ips=true`
+  („Discard client IP data" – deckt die Aussage in Abschnitt 9a der Datenschutzerklärung),
+  `timezone=Europe/Berlin` (sonst sind die Tageszahlen gegenüber dem Plausible-Bestand
+  verschoben), `session_recording_opt_in=false`, `autocapture_opt_out=true`,
+  `capture_console_log_opt_in=false`, `capture_performance_opt_in=false`.
+- **Bekannter Fremdkörper in den Daten:** ein einzelnes Ereignis
+  `Token_Pruefung_vor_Livegang` (distinct_id `pruefung-04-12-2026`, 04.12.2026 13:00 UTC)
+  aus der Prüfung vor dem Livegang. Es war zum Zeitpunkt des Livegangs das einzige Ereignis
+  im Projekt. Löschen ist nicht nötig, es ist als Prüfung erkennbar benannt.
+
 ## Vor dem Livegang zu erledigen
 
-1. **Projekt-Token einsetzen:** In `analytics.js` steht `phc_PLATZHALTER_BITTE_ERSETZEN`.
-   Solange dieser Platzhalter dort steht, sendet die Datei nichts (geprüft durch den Test
-   „Ohne echten Token wird nichts gesendet"). Den echten Token aus dem PostHog-Projekt
-   einsetzen; er ist öffentlich und darf im Quelltext stehen.
-2. **Im PostHog-Projekt einstellen:** „Discard client IP data" aktivieren (bei
-   EU-Organisationen laut Anbieter Standard, trotzdem prüfen); Ausgabengrenze setzen; keine
-   Zahlungsmethode hinterlegen; nur Product Analytics nutzen, keine weiteren Produkte
-   aktivieren (Session Replay, Surveys, Error Tracking, Logs haben eigene Kontingente und
-   eigene Kosten, Logs laut Preisseite sogar ohne Ausgabendeckel).
-3. **AVV abschließen:** im Konto erzeugen und unterschreiben, unterschriebene Fassung ablegen
-   unter `C:\KK\Arbeitsumgebung\04_Vertrieb_Marketing\31_Reichweitenmessung_PostHog\`.
+1. **Projekt-Token einsetzen:** erledigt am 04.12.2026. Solange dort
+   `phc_PLATZHALTER_BITTE_ERSETZEN` steht, sendet die Datei nichts (Test „Ohne echten Token
+   wird nichts gesendet"). Der Token ist ein öffentlicher Clientwert und darf im Quelltext
+   stehen. Der Test „Ausgelieferte Datei: EU-Endpunkt und echter Projekt-Token" sichert
+   zusätzlich ab, dass weder der Platzhalter noch eine US-Adresse live geht.
+2. **Im PostHog-Projekt einstellen:** „Discard client IP data" aktivieren – erledigt und
+   zurückgelesen, siehe oben. Offen bleiben: Ausgabengrenze setzen; keine Zahlungsmethode
+   hinterlegen (erledigt); nur Product Analytics nutzen, keine weiteren Produkte aktivieren
+   (Session Replay, Surveys, Error Tracking, Logs haben eigene Kontingente und eigene Kosten,
+   Logs laut Preisseite sogar ohne Ausgabendeckel).
+3. **AVV abschließen:** im Konto unter Organisation → Settings → „Data processing agreement"
+   erzeugen und unterschreiben, unterschriebene Fassung ablegen unter
+   `C:\KK\Arbeitsumgebung\04_Vertrieb_Marketing\31_Reichweitenmessung_PostHog\`.
    Rechtsform und Anschrift des Anbieters aus dem unterzeichneten AVV anschließend in
    `datenschutz.html`, Abschnitt 9a und Auftragsverarbeiterliste, ergänzen.
+   Der Vertrag ist nach Art. 28 Abs. 3 DSGVO Pflicht, sobald der Dienst mitläuft – unabhängig
+   davon, dass die Messung selbst ohne Einwilligung auskommt. Bis er vorliegt, darf die
+   Auftragsverarbeiterliste nicht live gehen, denn sie behauptet seinen Bestand.
 4. **Tests laufen lassen:** `npm test` (siehe unten), danach Freigabe durch Nico einholen.
 5. **Nach dem Livegang** einmal eine echte Seite aufrufen und im PostHog-Dashboard prüfen, ob
-   das Ereignis ankommt. HTTP 200 allein beweist nichts: Ein wohlgeformter, aber unbekannter
-   Token wird laut Anbieterdoku ebenfalls mit „ok" beantwortet, ohne zu speichern.
+   das Ereignis ankommt.
+
+### Warum „HTTP 200" nichts beweist
+
+Am 04.12.2026 empirisch festgestellt: Der Capture-Endpunkt antwortet mit
+`200 {"status":"Ok"}` **auch dann, wenn der Schlüssel in dieser Region unbekannt ist** – der
+gleiche Prüf-Ping lieferte auf `eu.i.posthog.com` und auf `us.i.posthog.com` dieselbe Antwort,
+gespeichert wurde er nur in der EU. Die Antwort bestätigt also ausschließlich die Annahme in
+die Warteschlange, nicht Schlüssel, Projekt oder Region. Wer sich darauf verlässt, prüft
+nichts. Der Nachweis muss im Projekt selbst erfolgen, etwa per HogQL
+`select count() from events` beziehungsweise
+`select event, distinct_id, toString(timestamp) from events order by timestamp desc limit 20`.
+So wurde der Schlüssel vor dem Livegang bestätigt.
 
 ## Prüfung
 
 `npm test` startet `tests/analytics.test.cjs` (Playwright, Chromium kopflos). Sämtliche
 Mess-, Google- und Web3Forms-Anfragen werden lokal abgefangen; es verlässt nichts den Rechner
-und es entstehen keine echten E-Mails oder Ereignisse. 12 Testgruppen, Stand 04.12.2026 alle
-bestanden, Dauer rund 54 Sekunden. Geprüft werden unter anderem:
+und es entstehen keine echten E-Mails oder Ereignisse. 13 Testgruppen, Stand 04.12.2026 alle
+bestanden, Dauer rund 55 Sekunden. Geprüft werden unter anderem:
 
 - jedes HTML-Dokument: genau eine Einbindung im Head, genau ein Seitenaufruf, **kein einziger
   Fremdaufruf** außer dem Messziel, kein Google-Aufruf vor Einwilligung, keine Cookies, kein
