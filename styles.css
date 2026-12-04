@@ -44,10 +44,16 @@ body {
   font-size: clamp(1rem, 0.95rem + 0.25vw, 1.075rem);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+  /* Lange Komposita wie "Wohnungseigentuemergemeinschaften" brechen um,
+     statt auf schmalen Handys die Seite breiter zu machen. */
+  overflow-wrap: break-word;
 }
 
 img { max-width: 100%; display: block; }
 a { color: inherit; }
+
+/* Trennung nur dort, wo die langen Woerter stehen - mit lang="de" */
+h1, h2, h3, summary { hyphens: auto; }
 
 /* Alles hat scharfe Kanten — "klare Kante". */
 * { border-radius: 0 !important; }
@@ -185,7 +191,16 @@ main:focus { outline: none; }
 .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
-.mobile-nav { display: none; flex-direction: column; border-top: 1px solid var(--line); background: var(--paper); }
+/* Die Kopfzeile klebt oben (sticky). Auf niedrigen Fenstern - Handy quer,
+   kleines Browserfenster - waeren die unteren Menuepunkte bis hin zu
+   "Kontakt" sonst nicht erreichbar, weil die Seite darunter wegscrollt.
+   Deshalb bekommt das Menue einen eigenen Scrollbereich. */
+.mobile-nav {
+  display: none; flex-direction: column; border-top: 1px solid var(--line); background: var(--paper);
+  max-height: calc(100vh - 92px);
+  max-height: calc(100dvh - 92px);
+  overflow-y: auto; overscroll-behavior: contain;
+}
 .mobile-nav a { padding: 1rem var(--pad); text-decoration: none; font-weight: 500; border-bottom: 1px solid var(--line-soft); }
 .mobile-nav a:hover { background: var(--paper-2); color: var(--sage); }
 
@@ -621,6 +636,14 @@ main:focus { outline: none; }
   .btn { width: 100%; }
   /* Feldzeilen einspaltig, damit die Eingaben nicht zu schmal werden */
   .field-row { grid-template-columns: 1fr; gap: 0; }
+}
+
+/* Sehr schmale Geraete (ab ca. 320px): Das Logo ist mit 74px Hoehe
+   284px breit und wuerde zusammen mit dem Burger-Knopf die Zeile
+   sprengen - die Seite liesse sich dann seitlich schieben. */
+@media (max-width: 420px) {
+  .site-header .brand-logo { height: 54px; }
+  .site-header .brand-logo-plate { padding: 0.4rem 0.6rem; }
 }
 
 /* Bewegung reduzieren, wenn gewünscht */

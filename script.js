@@ -48,10 +48,20 @@
     mobileNav.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", closeMenu);
     });
-    // Bei Größenwechsel auf Desktop zurücksetzen
-    window.addEventListener("resize", function () {
-      if (window.innerWidth > 900) closeMenu();
+    // Escape schliesst das Menue und gibt den Fokus zurueck
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape") return;
+      if (toggle.getAttribute("aria-expanded") !== "true") return;
+      closeMenu();
+      toggle.focus();
     });
+    // Bei Größenwechsel auf Desktop zurücksetzen. Die Grenze muss mit der
+    // Media Query in styles.css uebereinstimmen (Burger bis 1200px), sonst
+    // schliesst sich ein geoeffnetes Menue zwischen 901 und 1200px von selbst.
+    var desktop = window.matchMedia("(min-width: 1201px)");
+    var aufDesktop = function (e) { if (e.matches) closeMenu(); };
+    if (desktop.addEventListener) desktop.addEventListener("change", aufDesktop);
+    else if (desktop.addListener) desktop.addListener(aufDesktop);
   }
 
   /* ---------- Phone-Mockup: automatischer Wechsel der Portal-Ansichten ---------- */
