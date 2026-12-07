@@ -415,24 +415,24 @@ module.exports = [
     eigenwert: "Gestaltungssatzung mit vier Zonen über das gesamte Stadtgebiet, Denkmal-Gesamtanlagen und die neue Stellplatzsatzung von 2026.",
     metaDesc: "WEG-Verwaltung in Wiesbaden: zertifizierter Verwalter (§ 26a WEG) – Gestaltungszonen A bis D, Denkmal-Gesamtanlagen, Stellplatzsatzung 2026.",
     heroLead: "Wiesbaden ist Landeshauptstadt und Kurstadt – von den gewachsenen Kernen in Wiesbaden-Alt und Biebrich über die durchgrünten Villenviertel bis zu den Ortskernen der Vororte.",
-    heroSupport: "Die Gestaltungssatzung teilt das Stadtgebiet in vier Zonen; eine Adresse ohne Zone gibt es nicht. Wer Fassade, Fenster oder Dach anfasst, braucht den Vorlauf für die Genehmigung schon in der Zeitplanung.",
+    heroSupport: "Die Gestaltungssatzung teilt das Stadtgebiet in vier Zonen; ein Gebäude ohne Zone gibt es praktisch nicht. Wer Fassade, Fenster oder Dach anfasst, braucht den Vorlauf für die Genehmigung schon in der Zeitplanung.",
     s1Kicker: "Baubestand",
     s1Title: "Vier Zonen,<br />ein Stadtgebiet.",
     s1P1:
-      "Die Landeshauptstadt beschreibt ihren eigenen Bestand in der Gestaltungssatzung in vier Zonen: die gewachsenen Kernbereiche von Wiesbaden-Alt und Wiesbaden-Biebrich als Zone A, die für Wiesbaden charakteristischen durchgrünten Villen- und Wohnhausviertel in offener Bauweise als Zone B, die Vorortkernbereiche mit ihrem dörflichen Charakter als Zone C und das restliche Stadtgebiet als Zone D – dort nennt die Satzung ausdrücklich die Belange der Stadt als Kurstadt.",
+      "Die Landeshauptstadt beschreibt ihren eigenen Bestand in der Gestaltungssatzung in vier Zonen: die gewachsenen Kernbereiche von Wiesbaden-Alt und Wiesbaden-Biebrich als Zone A, die für Wiesbaden charakteristischen durchgrünten Villen- und Wohnhausviertel in offener Bauweise als Zone B, die Vorortkernbereiche mit ihrem dörflichen Charakter als Zone C und das restliche Stadtgebiet als Zone D – dort nennt die Satzung ausdrücklich die Belange der Stadt als Kurstadt. Ausgenommen sind allein die öffentlichen Straßen; welche Zone für ein Grundstück gilt, ergibt sich aus dem amtlichen Plan zur Satzung.",
     s1P2:
       "Für eine Eigentümergemeinschaft ist das mehr als Stadtgeschichte. In welcher Zone ein Haus liegt und ob es zu einer Denkmal-Gesamtanlage gehört, entscheidet darüber, wie frei die Gemeinschaft über das Äußere beschließen kann und wer vor dem Beschluss gefragt werden muss. Wir klären das zu Beginn der Verwaltung – nicht erst, wenn das Dach undicht ist.",
     s1Bullets: [
       "Gestaltungszone und Denkmalstatus des Gebäudes zu Beginn feststellen und schriftlich festhalten.",
       "Instandhaltungsbedarf nach Baualter planen: Altbau in den Kern- und Villenbereichen anders als Bestand der Nachkriegsjahrzehnte.",
-      "Erhaltungsrücklage am Bedarf des konkreten Gebäudes ausrichten, nicht an einer Faustformel je Quadratmeter.",
-      "Im Altbau Dach, Fassade, Fenster, Stränge und Feuchtigkeit getrennt betrachten.",
-      "Vor jeder Maßnahme am Äußeren prüfen, ob eine Genehmigung nötig ist – das kostet Vorlauf, nicht den Beschluss.",
+      "Erhaltungsrücklage am konkreten Gebäude ausrichten: In den Villenbereichen treiben Dach, Fenster und Putzfassade den Bedarf, nicht die Wohnfläche.",
+      "Genehmigungsfristen in den Versammlungszyklus einplanen – wer im Frühjahr bauen will, beschließt besser im Jahr davor.",
+      "Vor einem Ausbau- oder Umnutzungsbeschluss den Bedarf an Stellplätzen und Fahrradabstellplätzen nach der Satzung von 2026 prüfen.",
     ],
     s2Kicker: "Genehmigung und Vorlauf",
     s2Title: "Drei Monate vor<br />dem ersten Handgriff.",
     s2Intro:
-      "In Wiesbaden braucht eine Maßnahme am Äußeren oft zwei Freigaben, die nichts miteinander zu tun haben: den Beschluss der Gemeinschaft und die Genehmigung der Behörde. Über einen vollständigen Antrag ist nach § 20 Hessisches Denkmalschutzgesetz binnen drei Monaten zu entscheiden; entscheidet die Behörde nicht, gilt die Genehmigung als erteilt. Die Stadt bittet darum, Anträge mindestens drei Monate vor Baubeginn zu stellen. Für eine Gemeinschaft, die einmal im Jahr zusammenkommt, ist das ein Planungsfaktor und keine Randnotiz.",
+      "In Wiesbaden braucht eine Maßnahme am Äußeren oft zwei Freigaben, die nichts miteinander zu tun haben: den Beschluss der Gemeinschaft und die Genehmigung der Behörde. Über einen vollständigen Antrag ist nach dem Hessischen Denkmalschutzgesetz grundsätzlich binnen drei Monaten zu entscheiden. Die Behörde kann die Frist aus wichtigem Grund verlängern – bis Ende 2026 um bis zu drei Monate, ab Januar 2027 um bis zu zwei. Erst mit Ablauf der im Einzelfall geltenden Frist gilt die Genehmigung als erteilt. Die Stadt bittet darum, Anträge mindestens drei Monate vor Baubeginn zu stellen. Für eine Gemeinschaft, die einmal im Jahr zusammenkommt, ist das ein Planungsfaktor und keine Randnotiz.",
     s2Cards: [
       {
         h: "Genehmigung auch ohne Baugenehmigung",
@@ -440,20 +440,21 @@ module.exports = [
       },
       {
         h: "Steckersolar trifft Denkmalrecht",
-        p: "Seit Oktober 2024 nennt § 20 Abs. 2 Satz 1 Nr. 5 WEG Steckersolargeräte als privilegierte Maßnahme: Über das Ob kann die Gemeinschaft nicht mehr frei entscheiden, über das Wie – Montageort, Befestigung, Optik – beschließt sie weiter. Das Denkmalrecht bleibt davon unberührt. An Gebäuden in einer Gesamtanlage ist vorher eine denkmalrechtliche Genehmigung einzuholen. Wir bereiten beides zusammen vor, statt den Eigentümer zwischen zwei Rechtsgebieten stehen zu lassen.",
+        p: "Seit Oktober 2024 können Eigentümer nach § 20 Abs. 2 Satz 1 Nr. 5 WEG eine angemessene bauliche Veränderung für ein Steckersolargerät verlangen. Über das Ob entscheidet die Gemeinschaft damit nicht mehr frei; über die Durchführung – Montageort, Befestigung, Erscheinungsbild – beschließt sie weiter im Rahmen ordnungsmäßiger Verwaltung, und die Grenzen des § 20 Abs. 4 WEG bleiben. Das Denkmalrecht bleibt davon unberührt: An Gebäuden in einer Gesamtanlage ist vorher eine denkmalrechtliche Genehmigung einzuholen. Wir bereiten beides zusammen vor, statt den Eigentümer zwischen zwei Rechtsgebieten stehen zu lassen.",
       },
       {
         h: "Stellplätze: Satzung von 2026",
-        p: "Die Stellplatzsatzung der Landeshauptstadt wurde am 11. Februar 2026 beschlossen, am 13. April 2026 neu gefasst und gilt für das gesamte Stadtgebiet. Für Gemeinschaften zählt § 2 Abs. 2: Bei Änderungen und Nutzungsänderungen ist der ausgelöste Mehrbedarf an Stellplätzen und an Fahrradabstellplätzen herzustellen. Das betrifft Dachausbau, Anbau und Umnutzung. Eine Ablösung ist auf Antrag möglich, je Stellplatz jedoch bis zu 33.000 Euro; ein Verstoß ist eine Ordnungswidrigkeit mit Geldbuße bis zu 15.000 Euro.",
+        p: "Die Stellplatzsatzung der Landeshauptstadt wurde am 11. Februar 2026 beschlossen, am 13. April 2026 neu gefasst und gilt für das gesamte Stadtgebiet. Nach § 2 Abs. 2 ist bei Änderungen und Nutzungsänderungen der ausgelöste Mehrbedarf an Stellplätzen und an Fahrradabstellplätzen herzustellen. Wichtig für den Altbau: Entsteht durch nachträglichen Dachausbau eines rechtmäßig bestehenden Gebäudes zusätzlicher Wohnraum, erhöht sich die Zahl der notwendigen Kfz-Stellplätze nach § 52 Abs. 1 Satz 2 der Hessischen Bauordnung dadurch nicht – die Fahrradabstellplätze sind gesondert zu prüfen. Eine Ablösung ist auf Antrag möglich, je Kfz-Stellplatz bis zu 33.000 Euro; wer gegen die Stellplatzpflicht des § 2 verstößt, begeht eine Ordnungswidrigkeit mit Geldbuße bis zu 15.000 Euro.",
       },
     ],
-    kostenSatz: "Die Entfernung nach Frankfurt rechnen wir nicht in Fahrtkosten um, sondern in feste Termine – was das für Ihre Gemeinschaft bedeutet, steht vor dem Angebot auf dem Tisch.",
-    wechselSatz: "Ein Wechsel nach Wiesbaden läuft wie überall: Beschluss in der Versammlung, dann geordnete Übergabe von Unterlagen, Konten und laufenden Vorgängen – mit einer zusätzlichen Frage zu Beginn, nämlich der nach Gestaltungszone und Denkmalstatus.",
+    kostenSatz: "Vor dem Angebot klären wir, wie viele Vor-Ort-Termine Ihre Gemeinschaft braucht und wie sie im Honorar berücksichtigt werden – bei rund 40 Kilometern gehört das offen auf den Tisch.",
+    wechselSatz: "Beim Wechsel übernehmen wir zuerst die Genehmigungslage: welche Gestaltungszone, welcher Denkmalstatus, welche Anträge noch offen sind. Erst danach Unterlagen, Konten und laufende Vorgänge.",
     leistungenSatz: "In Wiesbaden gehört dazu, Genehmigungsfristen in die Zeitplanung der Versammlung einzurechnen und den Stellplatznachweis bei Ausbauvorhaben früh zu prüfen.",
+    nachbarnTitel: "Weitere Einsatzorte im Rhein-Main-Gebiet sind",
     nachbarn: [
-      { slug: "sindlingen", label: "in Frankfurt-Sindlingen" },
-      { slug: "hoechst", label: "in Frankfurt-Höchst" },
-      { pfad: "weg-verwaltung-eschborn", slug: "eschborn", label: "in Eschborn" },
+      { slug: "sindlingen", label: "Frankfurt-Sindlingen" },
+      { slug: "hoechst", label: "Frankfurt-Höchst" },
+      { pfad: "weg-verwaltung-eschborn", slug: "eschborn", label: "Eschborn" },
     ],
     extraFaq: {
       q: "Wiesbaden liegt rund 40 Kilometer von Ihrem Büro entfernt – wie funktioniert die Betreuung?",

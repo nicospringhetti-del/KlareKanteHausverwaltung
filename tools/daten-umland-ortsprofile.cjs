@@ -424,7 +424,7 @@ module.exports = [
         "slug": "wiesbaden",
         "ort": "Wiesbaden",
         "kreis": "kreisfreie Stadt, Landeshauptstadt des Landes Hessen",
-        "lage": "Wiesbaden liegt am rechten Rheinufer am Südhang des Taunus, rund 40 Kilometer westlich von Frankfurt am Main. Die Ortsbezirke Amöneburg, Kastel und Kostheim liegen auf der linken Rheinseite gegenüber Mainz und gehören dennoch zu Wiesbaden.",
+        "lage": "Wiesbaden liegt am rechten Rheinufer am Südhang des Taunus, rund 40 Kilometer westlich von Frankfurt am Main. Die Ortsbezirke Mainz-Amöneburg, Mainz-Kastel und Mainz-Kostheim liegen rechtsrheinisch gegenüber der Mainzer Innenstadt und gehören dennoch zu Wiesbaden.",
         "stadtteile": [
                           "Mitte",
                           "Westend/Bleichstraße",
@@ -455,9 +455,9 @@ module.exports = [
         "oepnv": "S-Bahn-Linien S1, S8 und S9 über den Hauptbahnhof Wiesbaden nach Frankfurt, dazu Regionalverkehr über Mainz; innerstädtisch das Busnetz von ESWE Verkehr. Mit dem Auto über die A 66 Richtung Frankfurt.",
         "weg_themen": [
                           "Gestaltungszone des Gebäudes (A bis D) vor Beschlüssen über Fassade, Fenster, Dach oder Werbeanlagen klären – eine Adresse ohne Zone gibt es im Stadtgebiet nicht",
-                          "Denkmalrechtliche Genehmigung mit Vorlauf planen: Über einen vollständigen Antrag ist nach § 20 Hessisches Denkmalschutzgesetz binnen drei Monaten zu entscheiden; die Stadt bittet, Anträge mindestens drei Monate vor Baubeginn zu stellen",
-                          "Steckersolargeräte sind nach § 20 Abs. 2 Satz 1 Nr. 5 WEG privilegiert; an Gebäuden in einer Gesamtanlage ist zusätzlich die denkmalrechtliche Genehmigung einzuholen",
-                          "Stellplatzsatzung 2026: Bei Änderungen und Nutzungsänderungen ist der ausgelöste Mehrbedarf an Stellplätzen und Fahrradabstellplätzen herzustellen (§ 2 Abs. 2) – relevant bei Dachausbau, Anbau und Umnutzung",
+                          "Denkmalrechtliche Genehmigung mit Vorlauf planen: Über einen vollständigen Antrag ist nach dem Hessischen Denkmalschutzgesetz grundsätzlich binnen drei Monaten zu entscheiden, verlängerbar aus wichtigem Grund (bis Ende 2026 um bis zu drei, ab Januar 2027 um bis zu zwei Monate). Die Stadt bittet, Anträge mindestens drei Monate vor Baubeginn zu stellen",
+                          "Steckersolargeräte: Anspruch auf Gestattung einer angemessenen baulichen Veränderung nach § 20 Abs. 2 Satz 1 Nr. 5 WEG; über die Durchführung beschließt die Gemeinschaft weiter, an Gebäuden in einer Gesamtanlage ist zusätzlich die denkmalrechtliche Genehmigung einzuholen",
+                          "Stellplatzsatzung 2026: Bei Änderungen und Nutzungsänderungen ist der ausgelöste Mehrbedarf an Stellplätzen und Fahrradabstellplätzen herzustellen (§ 2 Abs. 2). Beim nachträglichen Dachausbau eines rechtmäßig bestehenden Gebäudes erhöht zusätzlicher Wohnraum die Zahl der notwendigen Kfz-Stellplätze nach § 52 Abs. 1 Satz 2 HBO jedoch nicht; Fahrradabstellplätze sind gesondert zu prüfen",
                           "Steuervergünstigungen und städtische Zuschüsse für denkmalpflegerische Maßnahmen setzen voraus, dass die Genehmigung vor Beginn der Arbeiten vorlag"
                       ],
         "kurzGesagt": "Wiesbaden ist Landeshauptstadt und Kurstadt mit 26 Ortsbezirken. Die Gestaltungssatzung überzieht das gesamte Stadtgebiet mit vier Zonen, und große Teile der Stadt – Innenstadt, Kuranlagen, Villengebiete und die historischen Ortskerne der meisten Vororte – sind als Gesamtanlage denkmalgeschützt. Für Eigentümergemeinschaften heißt das: Maßnahmen am Äußeren brauchen neben dem Beschluss regelmäßig eine Genehmigung, und die braucht Vorlauf.",
@@ -471,23 +471,24 @@ module.exports = [
                           "a": "Das hängt vom Denkmalstatus ab, nicht von der Größe der Maßnahme. Liegt das Gebäude in einer Gesamtanlage oder ist es Kulturdenkmal, ist eine denkmalrechtliche Genehmigung nötig, sobald sich das Erscheinungsbild ändert – auch dann, wenn für das Vorhaben keine Baugenehmigung erforderlich wäre. Die Stadt nennt dafür ausdrücklich Dacheindeckung und Fensteraustausch, ebenso Fassadenanstrich und Wärmedämmung. Begonnen werden darf erst mit der Genehmigung."
                       },
                       {
-                          "q": "Ein Eigentümer möchte ein Balkonkraftwerk anbringen. Können wir das ablehnen?",
-                          "a": "Das Ob nicht mehr ohne Weiteres: Seit Oktober 2024 nennt § 20 Abs. 2 Satz 1 Nr. 5 WEG Steckersolargeräte als privilegierte Maßnahme, auf deren Gestattung ein Anspruch besteht. Über das Wie – Montageort, Befestigung, Erscheinungsbild – beschließt die Gemeinschaft weiter. Unabhängig davon bleibt das Denkmalrecht: Bei einem Gebäude in einer Gesamtanlage ist vorher eine denkmalrechtliche Genehmigung einzuholen. Beides sollte in einem Vorgang vorbereitet werden."
+                          "q": "Wir planen einen Dachgeschossausbau. Müssen wir Stellplätze nachweisen?",
+                          "a": "Für Kraftfahrzeuge meistens nicht – das wird häufig falsch angenommen. Die Stellplatzsatzung gilt seit 2026 in neuer Fassung für das gesamte Stadtgebiet, und nach § 2 Abs. 2 ist bei Änderungen der ausgelöste Mehrbedarf herzustellen. Für den nachträglichen Dachausbau eines rechtmäßig bestehenden Gebäudes bestimmt § 52 Abs. 1 Satz 2 der Hessischen Bauordnung jedoch ausdrücklich, dass zusätzlicher Wohnraum die Zahl der notwendigen Kfz-Stellplätze nicht erhöht. Die Fahrradabstellplätze sind davon nicht erfasst und gesondert zu prüfen. Bei Anbau oder Nutzungsänderung gilt das nicht; dort kann eine Ablösung nötig werden, je Kfz-Stellplatz bis zu 33.000 Euro. Geklärt werden sollte das vor dem Beschluss, nicht danach."
                       },
                       {
-                          "q": "Wir planen einen Dachgeschossausbau. Müssen wir Stellplätze nachweisen?",
-                          "a": "Möglicherweise ja. Die Stellplatzsatzung der Landeshauptstadt gilt seit 2026 in neuer Fassung für das gesamte Stadtgebiet. Nach § 2 Abs. 2 dürfen Änderungen und Nutzungsänderungen nur erfolgen, wenn der dadurch ausgelöste Mehrbedarf an Stellplätzen und an Fahrradabstellplätzen hergestellt wird. Eine Ablösung durch Geldzahlung ist auf Antrag möglich, je Stellplatz jedoch bis zu 33.000 Euro. Das sollte vor dem Beschluss über den Ausbau geklärt sein, nicht danach."
+                          "q": "Ein Eigentümer möchte ein Balkonkraftwerk anbringen. Können wir das ablehnen?",
+                          "a": "Das Ob nicht mehr ohne Weiteres: Seit Oktober 2024 können Eigentümer nach § 20 Abs. 2 Satz 1 Nr. 5 WEG eine angemessene bauliche Veränderung für ein Steckersolargerät verlangen. Über die Durchführung – Montageort, Befestigung, Erscheinungsbild – beschließt die Gemeinschaft weiter im Rahmen ordnungsmäßiger Verwaltung, und die Grenzen des § 20 Abs. 4 WEG bleiben. Unabhängig davon gilt das Denkmalrecht: Bei einem Gebäude in einer Gesamtanlage ist vorher eine denkmalrechtliche Genehmigung einzuholen. Beides sollte in einem Vorgang vorbereitet werden."
                       }
                   ],
         "quellen": [
                        "https://www.wiesbaden.de/rathaus/stadtrecht/gestaltungssatzung",
-                       "https://wiesbaden.de/medien/downloads/rathaus/6-1.3-Gestaltungssatzung.pdf (Satzungstext im Original gelesen am 07.12.2026)",
-                       "https://www.wiesbaden.de/medien/downloads/leben-wohnen/amt-63/2026_Stellplatzsatzung_mit_Anlagen.pdf (Satzungstext im Original gelesen am 07.12.2026)",
-                       "https://www.wiesbaden.de/medien/downloads/rathaus/1-1.1-Hauptsatzung.pdf (§ 3 Ortsbezirke, im Original gelesen am 07.12.2026)",
-                       "https://www1.wiesbaden.de/microsites/bauaufsicht/denkmalschutz/denkmalrechtliche-genehmigung.php",
-                       "https://www1.wiesbaden.de/microsites/bauaufsicht/denkmalschutz/beratung-service.php",
+                       "https://www.wiesbaden.de/medien/downloads/rathaus/6-1.3-Gestaltungssatzung.pdf",
+                       "https://www.wiesbaden.de/medien/downloads/rathaus/6-1.1-Stellplatzsatzung.pdf",
+                       "https://www.wiesbaden.de/medien/downloads/rathaus/1-1.1-Hauptsatzung.pdf",
+                       "https://www.wiesbaden.de/leben-wohnen/wohnen-bauen/bauaufsicht/denkmalschutz/denkmalrechtliche-genehmigung",
                        "https://www.wiesbaden.de/leben-in-wiesbaden/wohnen-bauen/bauaufsicht/denkmalschutz/solaranlagen-denkmalgeschuetzte-gebaeude",
-                       "https://www.wiesbaden.de/leben-in-wiesbaden/wohnen-bauen/bauaufsicht/denkmalschutz/steuerverguenstigungen"
+                       "https://www.wiesbaden.de/leben-in-wiesbaden/wohnen-bauen/bauaufsicht/denkmalschutz/steuerverguenstigungen",
+                       "https://denkmal.hessen.de/bau-und-kunstdenkmalpflege/denkmalerfassung-und-denkmalverzeichnis/denkmalverzeichnis",
+                       "https://www.wiesbaden.de/leben-wohnen/wohnen-bauen/bauaufsicht/kontakt/"
                    ],
         "stand": "Dezember 2026"
     }

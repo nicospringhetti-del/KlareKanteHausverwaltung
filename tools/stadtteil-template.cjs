@@ -465,7 +465,7 @@ ${cards(d.s2Cards)}
             ${d.leistungenSatz} Den vollständigen Leistungsumfang beschreibt die Seite zur <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung in Frankfurt am Main</a>, die Pflichtinhalte der Abrechnung die Seite <a href="/weg-jahresabrechnung">Jahresabrechnung der WEG</a>.
           </p>
           <p class="section-intro">
-            In der Nachbarschaft finden Sie
+            ${d.nachbarnTitel || "In der Nachbarschaft finden Sie"}
             ${nachbarLinks(d.nachbarn)}. Eine Übersicht aller Stadtteile steht auf der
             <a href="/weg-verwaltung-frankfurt#stadtteile">Seite zur WEG-Verwaltung in Frankfurt</a>.
           </p>
