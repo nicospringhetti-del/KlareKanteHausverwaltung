@@ -308,7 +308,7 @@ ${faqJson(d.faq, 10)}
 
       <nav class="nav" aria-label="Hauptnavigation">
         <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung</a>
-        <a href="/mietverwaltung-frankfurt">Mietverwaltung</a>
+        <a href="/hausverwaltung-wechseln">Verwalter wechseln</a>
         <a href="/#leistungen">Leistungen</a>
         <a href="/#ablauf">Ablauf</a>
         <a href="/#ueber">Über uns</a>
@@ -325,7 +325,6 @@ ${faqJson(d.faq, 10)}
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
       <a href="/#leistungen">Leistungen</a>
       <a href="/weg-verwaltung-frankfurt">WEG-Verwaltung Frankfurt</a>
-      <a href="/mietverwaltung-frankfurt">Mietverwaltung Frankfurt</a>
       <a href="/hausverwaltung-wechseln">Hausverwaltung wechseln</a>
       <a href="/#prinzipien">Prinzipien</a>
       <a href="/#vorteile">Vorteile</a>
@@ -500,6 +499,8 @@ ${faqHtml(d.faq)}
           <p class="contact-intro">
             Ein kurzes Erstgespräch kostet nichts und verpflichtet zu nichts. Danach wissen
             Sie, ob die Zusammenarbeit passt – und wir, was Ihre Gemeinschaft braucht.
+            <br /><strong>Hinweis für Wohnungssuchende:</strong> Wir vermitteln keine
+            Mietwohnungen und haben keine freien Wohnungen im Angebot.
           </p>
 
           <ul class="contact-list">
